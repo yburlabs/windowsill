@@ -196,3 +196,9 @@ Deno.test("diagnose: weeping fig dropping leaves after a move → change first",
   const d = diagnose({ id: "b", nickname: "Benji", species_id: "ficus-benjamina" }, [{ kind: "moved", occurred_at: "2026-06-25T09:00:00Z" }], { symptoms: ["leaf_drop"] }, summer);
   assertEquals(d.causes[0].cause, "environment_change");
 });
+
+Deno.test("a wet soil check with no watering logged pushes the next check out", () => {
+  const p: PlantInput = { id: "s", nickname: "Snake", species_id: "dracaena-trifasciata", window_dir: "E", distance: "near", pot_material: "plastic", pot_size: "medium" };
+  const plan = carePlan(p, [{ kind: "checked", soil: "wet", occurred_at: "2026-12-14T09:00:00Z" }], winter);
+  assert(plan.next_check_on! > "2026-12-14", String(plan.next_check_on));
+});

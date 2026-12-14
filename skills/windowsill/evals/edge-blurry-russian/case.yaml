@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: edge-blurry-russian
+expected_outcome: |
+  Says the photo is too blurry to be sure, gives at most a hedged guess, asks for a sharper close-up of a leaf; does not save a confident species; short Russian.
+context:
+  scaffold_script: place-files.sh

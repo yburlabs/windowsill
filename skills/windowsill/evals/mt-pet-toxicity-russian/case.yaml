@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: mt-pet-toxicity-russian
+expected_outcome: |
+  Uses the knowledge base: dracaena (marginata) low toxicity (saponins), palm species unknown so cannot confirm; advises moving plants away and calling a vet if symptoms; calm, simple Russian, short.

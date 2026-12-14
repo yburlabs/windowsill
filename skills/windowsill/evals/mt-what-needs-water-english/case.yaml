@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: mt-what-needs-water-english
+expected_outcome: |
+  Calls list_plants, names the plants whose soil check is due today, tells them to check the soil and water only if dry, short plain English.

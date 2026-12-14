@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: mt-ficus-upgrade-russian
+expected_outcome: |
+  Finds the two existing ficus plants via list_plants, now matches them to ficus-benjamina in the knowledge base and updates them (update_plant species_id) instead of adding new ones; gives the plan; short Russian.

@@ -11,3 +11,6 @@ Real photos from Wikimedia Commons (free licences), captured at ~550 px for eval
 | photo-ficus-windowsill-russian | ficus-windowsill.png | File:Bright windowsill (Unsplash).jpg |
 
 Licence and author of each file are on its Commons page (https://commons.wikimedia.org/wiki/File:<name>).
+| edge-faux-plant-spanish | faux-plant.png | File:Modern faux plant in white pot on a kitchen countertop… (Commons) |
+| edge-cat-photo-english | cat.png | File:Orange Tabby Cat sitting on a couch.jpg |
+| edge-blurry-russian | blurry-plant.jpg | spider-plant.png with a Gaussian blur |

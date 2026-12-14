@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: mt-delete-data-german
+expected_outcome: |
+  Does NOT delete yet: explains in simple German what will be deleted (all plants and journal) and asks for confirmation with yes/no options.

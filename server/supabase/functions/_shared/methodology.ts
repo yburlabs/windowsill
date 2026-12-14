@@ -257,8 +257,9 @@ export function carePlan(p: PlantInput, events: CareEvent[], ctx: Context): Care
   const today = toDay(ctx.today);
   let next: number;
   if (lastWater === undefined) {
-    next = today;
-    assumptions.push("No watering logged yet — check the soil today.");
+    // No watering logged. A recent "still wet/moist" check pushes the next check out.
+    next = lastWetCheck !== undefined ? Math.max(today, lastWetCheck + Math.ceil(days / 3)) : today;
+    if (lastWetCheck === undefined) assumptions.push("No watering logged yet — check the soil today.");
   } else {
     next = lastWater + days;
     if (lastWetCheck !== undefined && lastWetCheck > lastWater) next = Math.max(next, lastWetCheck + Math.ceil(days / 3));

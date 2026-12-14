@@ -35,6 +35,9 @@ If the user just installed this or asks "how do I start", say in one short messa
    of adding it again. Don't comment on other saved plants unless the user asks.
 2. **Recognise** each new plant. Call `find_species` (latin or common name). If you are not
    sure, add the plant with `species_guess` and no `species_id`.
+   If the photo is too blurry, dark or far to tell, say so, give at most a hedged guess, and ask for
+   a sharper close-up of one leaf. Don't assume it is a plant already saved unless the user says so
+   — linking the wrong plant mixes up two watering journals.
 3. **Read the photo** for what is visible and pass it to `add_plant`: distance to the window
    (`sill` ≤60 cm, `near` 1–2 m, `far` 2–3 m, `deep`), pot material, rough pot size, sheer curtain
    (`obstruction`). Leave unknowns empty. Give each plant a short `nickname` the user will recognise
@@ -46,13 +49,18 @@ If the user just installed this or asks "how do I start", say in one short messa
 5. **Improve**: call `next_question` for the plants you just talked about (pass a `plant_id`; without one it may pick an unrelated old plant), ask it with its options,
    save with `answer_question`. For a window question, pass `apply_to_room: true` so one tap covers
    every plant by that window. Repeat while it returns a question and the user is engaged.
+   After a tap, reply with **only what changed** — one short line per plant whose light verdict,
+   advice or next check date moved ("Dracaena: a bit dark — move 1 m closer"), or one line saying
+   the plan is confirmed. Don't repeat the full plan: the user just read it.
 
 ## Ongoing use
 
 - "I watered X" → `log_care` with `kind: "watered"` and, if they said, whether the soil was dry
   before (`soil`). This tunes future intervals.
 - "What needs water?" / "check my plants" → `list_plants`, then answer with the plants whose
-  `next_check_on` is today or past.
+  `next_check_on` is today or past. With many plants, group those that share a rule into one line
+  ("Snake plants ×2 — only if dry all the way down") and put plants without a date into a single
+  closing line. Stay within one phone screen even with 15 plants.
 - A problem photo ("yellow leaves", "brown tips", "drooping") → map what you see to the `diagnose`
   symptom list, ask for soil state if it matters (one button question: dry / moist / wet), call
   `diagnose`, and give the top cause with its quick check and action. Mention the second cause only

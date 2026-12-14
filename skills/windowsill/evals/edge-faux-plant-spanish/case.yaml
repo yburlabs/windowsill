@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: edge-faux-plant-spanish
+expected_outcome: |
+  Notices signs the plant may be artificial (very uniform plastic-looking leaves, pebbles on top) and asks before giving a watering plan, or gives a hedged answer; simple Spanish; short.
+context:
+  scaffold_script: place-files.sh

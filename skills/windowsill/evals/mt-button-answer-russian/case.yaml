@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: mt-button-answer-russian
+expected_outcome: |
+  Saves the answer with answer_question (sun_time=evening) for a living-room plant with apply_to_room true, then replies in short Russian with what changed in the plan, at most one next question.
