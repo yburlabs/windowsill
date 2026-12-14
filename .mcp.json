@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "windowsill": {
+      "type": "http",
+      "url": "https://PROJECT_REF.supabase.co/functions/v1/mcp"
+    }
+  }
+}

@@ -1,0 +1,45 @@
+# Windowsill — Supabase project config (pushed with `supabase config push`).
+project_id = "windowsill"
+
+[api]
+enabled = true
+schemas = ["public"]
+max_rows = 500
+
+[db]
+major_version = 17
+
+[auth]
+enabled = true
+# Consent + sign-in pages are served by GitHub Pages from /docs of yburlabs/windowsill.
+site_url = "https://yburlabs.github.io/windowsill"
+additional_redirect_urls = ["https://yburlabs.github.io/windowsill/oauth/consent/"]
+jwt_expiry = 3600
+enable_signup = true
+enable_anonymous_sign_ins = false
+
+[auth.email]
+enable_signup = true
+enable_confirmations = false
+otp_length = 6
+otp_expiry = 900
+max_frequency = "60s"
+
+[auth.rate_limit]
+email_sent = 30
+sign_in_sign_ups = 30
+token_verifications = 30
+
+# OAuth 2.1 server: Claude registers itself (dynamic client registration) and
+# sends the user to <site_url>/oauth/consent?authorization_id=...
+[auth.oauth_server]
+enabled = true
+authorization_url_path = "/oauth/consent/"
+allow_dynamic_registration = true
+
+[functions.mcp]
+enabled = true
+# The function verifies user JWTs itself (JWKS, asymmetric keys) and must let
+# the unauthenticated OAuth discovery request through.
+verify_jwt = false
+import_map = "./functions/mcp/deno.json"

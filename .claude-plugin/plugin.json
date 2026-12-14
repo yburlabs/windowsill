@@ -1,0 +1,10 @@
+{
+  "name": "windowsill",
+  "version": "0.1.0",
+  "description": "Houseplant care from a photo: species, light check, when to water and what's wrong — from fact-checked extension-service sources.",
+  "author": { "name": "Ybur AI Labs", "email": "hello@yburlabs.com", "url": "https://yburlabs.com" },
+  "homepage": "https://yburlabs.github.io/windowsill/",
+  "repository": "https://github.com/yburlabs/windowsill",
+  "license": "MIT",
+  "keywords": ["plants", "houseplants", "gardening", "home", "care"]
+}

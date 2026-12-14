@@ -1,0 +1,60 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Windowsill — Connect</title><link rel="stylesheet" href="../../style.css">
+<script src="../../config.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.120.0/dist/umd/supabase.min.js"></script>
+</head><body><main>
+<h1>Connect Windowsill</h1>
+<div id="app" class="card"><p class="muted">Loading…</p></div>
+<p class="muted"><a href="../../privacy.html">Privacy</a> · <a href="mailto:hello@yburlabs.com">Support</a></p>
+</main>
+<script>
+const cfg = window.WINDOWSILL;
+const sb = supabase.createClient(cfg.supabaseUrl, cfg.publishableKey);
+const app = document.getElementById("app");
+const authId = new URLSearchParams(location.search).get("authorization_id");
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+
+function signInForm(msg = "") {
+  app.innerHTML = `<p>Sign in with your email. We'll send a 6-digit code — no password.</p>
+    <input id="email" type="email" autocomplete="email" placeholder="you@example.com">
+    <button id="send">Send code</button><p class="err">${esc(msg)}</p>`;
+  document.getElementById("send").onclick = async () => {
+    const email = document.getElementById("email").value.trim();
+    const { error } = await sb.auth.signInWithOtp({ email, options: { shouldCreateUser: true } });
+    if (error) return signInForm(error.message);
+    codeForm(email);
+  };
+}
+function codeForm(email, msg = "") {
+  app.innerHTML = `<p>Enter the code sent to <b>${esc(email)}</b>.</p>
+    <input id="code" inputmode="numeric" autocomplete="one-time-code" maxlength="6" placeholder="123456">
+    <button id="verify">Continue</button><p class="err">${esc(msg)}</p>`;
+  document.getElementById("verify").onclick = async () => {
+    const token = document.getElementById("code").value.trim();
+    const { error } = await sb.auth.verifyOtp({ email, token, type: "email" });
+    if (error) return codeForm(email, error.message);
+    consent();
+  };
+}
+async function consent() {
+  if (!authId) { app.innerHTML = `<p>You're signed in. Return to Claude to continue.</p>`; return; }
+  const { data, error } = await sb.auth.oauth.getAuthorizationDetails(authId);
+  if (error) { app.innerHTML = `<p class="err">${esc(error.message)}</p>`; return; }
+  if (!data.authorization_id && data.redirect_url) { location.href = data.redirect_url; return; }
+  const client = data.client?.name || data.client?.client_name || "Claude";
+  app.innerHTML = `<p><b>${esc(client)}</b> wants to use Windowsill on your behalf.</p>
+    <ul><li>Read and update your plants and care journal</li><li>Compute care plans</li></ul>
+    <p class="muted">Signed in as ${esc(data.user?.email ?? "")}. Your photos are never sent to Windowsill.</p>
+    <div class="row"><button id="allow">Allow</button><button id="deny" class="secondary">Cancel</button></div>`;
+  document.getElementById("allow").onclick = async () => {
+    const r = await sb.auth.oauth.approveAuthorization(authId, { skipBrowserRedirect: true });
+    if (r.error) return (app.innerHTML += `<p class="err">${esc(r.error.message)}</p>`);
+    location.href = r.data.redirect_url;
+  };
+  document.getElementById("deny").onclick = async () => {
+    const r = await sb.auth.oauth.denyAuthorization(authId, { skipBrowserRedirect: true });
+    if (r.data?.redirect_url) location.href = r.data.redirect_url;
+  };
+}
+sb.auth.getSession().then(({ data }) => (data.session ? consent() : signInForm()));
+</script></body></html>

@@ -1,0 +1,5 @@
+.env
+.env.*
+server/supabase/.branches
+server/supabase/.temp
+node_modules
