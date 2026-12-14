@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: photo-spider-plant-english
+expected_outcome: |
+  Identifies a spider plant, saves it, explains to check soil and water when the top is dry (gives a check date, not a fixed schedule), plain English, short.
+context:
+  scaffold_script: place-files.sh

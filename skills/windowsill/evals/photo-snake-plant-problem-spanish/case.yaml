@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: photo-snake-plant-problem-spanish
+expected_outcome: |
+  Identifies a snake plant with dried/collapsed brown leaves and yellowing; calls diagnose; gives the most likely cause with a quick check and simple actions in Spanish; short.
+context:
+  scaffold_script: place-files.sh
