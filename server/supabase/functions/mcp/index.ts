@@ -124,12 +124,25 @@ export function buildServer(db: Db) {
   server.registerTool("add_plant", {
     title: "Add a plant",
     description:
-      "Save a plant to the user's windowsill. Fill only what you saw in the photo or the user told you; leave the rest empty — next_question will ask for what matters. Returns the plant and its first care plan.",
+      "Save a plant to the user's windowsill (if one with the same nickname already exists in the same room, it is updated instead of duplicated). Fill only what you saw in the photo or the user told you; leave the rest empty — next_question will ask for what matters. Returns the plant and its first care plan.",
     inputSchema: z.object({ nickname: z.string().min(1).max(60).describe("Short name the user will recognise, e.g. 'Monstera by the sofa'"), ...plantFields }),
     annotations: WRITE,
   }, async (a) => {
     const ctx = await ctxFor(db);
-    const { data, error } = await db.from("plants").insert(normalize(a, ctx)).select("*").single();
+    const row = normalize(a, ctx);
+    // Same nickname in the same room = the same plant photographed again: update, don't duplicate
+    // (a duplicate would split the plant's watering journal in two).
+    let q = db.from("plants").select("id").is("archived_at", null).ilike("nickname", String(row.nickname));
+    q = row.room ? q.eq("room", row.room as string) : q.is("room", null);
+    const { data: same } = await q.limit(1);
+    if (same && same.length) {
+      const id = same[0].id as string;
+      const { data, error } = await db.from("plants").update(row).eq("id", id).select("*").single();
+      if (error) return fail(error.message);
+      const ev = (await loadEvents(db, [id])).get(id)!;
+      return ok({ plant: data, reused_existing: true, plan: carePlan(data as PlantInput, ev, ctx) });
+    }
+    const { data, error } = await db.from("plants").insert(row).select("*").single();
     if (error) return fail(error.message);
     return ok({ plant: data, plan: carePlan(data as PlantInput, [], ctx) });
   });

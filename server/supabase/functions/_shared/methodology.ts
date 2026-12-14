@@ -88,7 +88,7 @@ export function estimateLight(p: Pick<PlantInput, "window_dir" | "distance" | "o
     notes.push(p.obstruction === "sheer" ? "Sheer curtain lowers light one step." : "Tree or building outside lowers light one step.");
   }
   if (dir === "W" && p.distance === "sill") notes.push("West sill gets hot afternoon sun.");
-  return { level: lvl, method: "window_table", sources: ["illinois:light", "costa:distance"], notes };
+  return { level: lvl, method: "window_table", sources: ["illinois:light"], notes };
 }
 
 export type LightVerdict = "ideal" | "ok" | "too_dark" | "too_bright" | "unknown";
@@ -592,6 +592,7 @@ export function diagnose(p: PlantInput, events: CareEvent[], input: DiagnoseInpu
     if (sp.tags.includes("fluoride_sensitive") && touched("tap_water_salts")) add("tap_water_salts", 2);
     if (sp.tags.includes("lower_leaves_age") && input.symptoms.includes("yellow_lower_leaves")) add("normal_aging", 1.5);
     if (sp.tags.includes("draft_sensitive") && touched("cold_or_draft")) add("cold_or_draft", 1);
+    if (sp.tags.includes("change_sensitive") && touched("environment_change")) add("environment_change", 1.5);
     if (sp.tags.includes("variegation_needs_light") && input.symptoms.includes("variegation_loss")) add("too_little_light", 1);
     notes.push(...sp.watchFor);
   }

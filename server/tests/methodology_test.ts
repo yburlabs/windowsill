@@ -181,3 +181,18 @@ Deno.test("diagnose: pests are unambiguous", () => {
   assertEquals(diagnose(base, [], { symptoms: ["fine_webbing"] }, summer).causes[0].cause, "spider_mites");
   assertEquals(diagnose(base, [], { symptoms: ["sticky_or_cottony"] }, summer).causes[0].cause, "mealybugs_or_scale");
 });
+
+Deno.test("new species are findable by Russian and English names", () => {
+  assertEquals(findSpecies("декабрист")[0].species.id, "schlumbergera-truncata");
+  assertEquals(findSpecies("калатея")[0].species.id, "goeppertia-makoyana");
+  assertEquals(findSpecies("фикус бенджамина")[0].species.id, "ficus-benjamina");
+  assertEquals(findSpecies("weeping fig")[0].species.id, "ficus-benjamina");
+  assertEquals(findSpecies("мужское счастье")[0].species.id, "anthurium-andraeanum");
+  assertEquals(findSpecies("areca palm")[0].species.id, "dypsis-lutescens");
+  assert(SPECIES.length >= 32);
+});
+
+Deno.test("diagnose: weeping fig dropping leaves after a move → change first", () => {
+  const d = diagnose({ id: "b", nickname: "Benji", species_id: "ficus-benjamina" }, [{ kind: "moved", occurred_at: "2026-06-25T09:00:00Z" }], { symptoms: ["leaf_drop"] }, summer);
+  assertEquals(d.causes[0].cause, "environment_change");
+});
