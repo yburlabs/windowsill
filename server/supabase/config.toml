@@ -1,5 +1,5 @@
 # Windowsill — Supabase project config (pushed with `supabase config push`).
-project_id = "windowsill"
+project_id = "alsgrrjdyvaeizrqvxkk"
 
 [api]
 enabled = true

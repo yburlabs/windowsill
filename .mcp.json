@@ -2,7 +2,7 @@
   "mcpServers": {
     "windowsill": {
       "type": "http",
-      "url": "https://PROJECT_REF.supabase.co/functions/v1/mcp"
+      "url": "https://alsgrrjdyvaeizrqvxkk.supabase.co/functions/v1/mcp"
     }
   }
 }
