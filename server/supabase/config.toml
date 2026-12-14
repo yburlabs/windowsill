@@ -32,7 +32,7 @@ secret = "env(GOOGLE_CLIENT_SECRET)"
 skip_nonce_check = false
 
 [auth.external.apple]
-enabled = false
+enabled = true
 client_id = "env(APPLE_SERVICES_ID)"
 secret = "env(APPLE_CLIENT_SECRET)"
 
