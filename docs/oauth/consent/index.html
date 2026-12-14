@@ -9,32 +9,23 @@
 </main>
 <script>
 const cfg = window.WINDOWSILL;
-const sb = supabase.createClient(cfg.supabaseUrl, cfg.publishableKey);
+const sb = supabase.createClient(cfg.supabaseUrl, cfg.publishableKey, { auth: { flowType: "pkce", detectSessionInUrl: true } });
 const app = document.getElementById("app");
 const authId = new URLSearchParams(location.search).get("authorization_id");
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 
 function signInForm(msg = "") {
-  app.innerHTML = `<p>Sign in with your email. We'll send a 6-digit code — no password.</p>
-    <input id="email" type="email" autocomplete="email" placeholder="you@example.com">
-    <button id="send">Send code</button><p class="err">${esc(msg)}</p>`;
-  document.getElementById("send").onclick = async () => {
-    const email = document.getElementById("email").value.trim();
-    const { error } = await sb.auth.signInWithOtp({ email, options: { shouldCreateUser: true } });
-    if (error) return signInForm(error.message);
-    codeForm(email);
-  };
-}
-function codeForm(email, msg = "") {
-  app.innerHTML = `<p>Enter the code sent to <b>${esc(email)}</b>.</p>
-    <input id="code" inputmode="numeric" autocomplete="one-time-code" maxlength="6" placeholder="123456">
-    <button id="verify">Continue</button><p class="err">${esc(msg)}</p>`;
-  document.getElementById("verify").onclick = async () => {
-    const token = document.getElementById("code").value.trim();
-    const { error } = await sb.auth.verifyOtp({ email, token, type: "email" });
-    if (error) return codeForm(email, error.message);
-    consent();
-  };
+  const labels = { google: "Continue with Google", apple: "Continue with Apple" };
+  const providers = (cfg.providers || ["google"]).filter((p) => labels[p]);
+  app.innerHTML = `<p>Sign in to keep your plants and care journal. No password, no newsletters.</p>
+    <div class="row" style="flex-direction:column">${providers.map((p) =>
+      `<button class="${p === "apple" ? "secondary" : ""}" data-p="${p}">${labels[p]}</button>`).join("")}</div>
+    <p class="err">${esc(msg)}</p>`;
+  app.querySelectorAll("button[data-p]").forEach((b) => (b.onclick = async () => {
+    // Come back to this exact page (keeps ?authorization_id=...) after the provider.
+    const { error } = await sb.auth.signInWithOAuth({ provider: b.dataset.p, options: { redirectTo: location.href } });
+    if (error) signInForm(error.message);
+  }));
 }
 async function consent() {
   if (!authId) { app.innerHTML = `<p>You're signed in. Return to Claude to continue.</p>`; return; }
@@ -56,5 +47,7 @@ async function consent() {
     if (r.data?.redirect_url) location.href = r.data.redirect_url;
   };
 }
+// After returning from Google/Apple, supabase-js exchanges ?code= for a session; then show consent.
+sb.auth.onAuthStateChange((event, session) => { if (event === "SIGNED_IN" && session) consent(); });
 sb.auth.getSession().then(({ data }) => (data.session ? consent() : signInForm()));
 </script></body></html>

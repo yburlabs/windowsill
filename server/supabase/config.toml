@@ -13,7 +13,7 @@ major_version = 17
 enabled = true
 # Consent + sign-in pages are served by GitHub Pages from /docs of yburlabs/windowsill.
 site_url = "https://yburlabs.github.io/windowsill"
-additional_redirect_urls = ["https://yburlabs.github.io/windowsill/oauth/consent/"]
+additional_redirect_urls = ["https://yburlabs.github.io/windowsill/oauth/consent/**"]
 jwt_expiry = 3600
 enable_signup = true
 enable_anonymous_sign_ins = false
@@ -24,6 +24,17 @@ enable_confirmations = false
 otp_length = 6
 otp_expiry = 900
 max_frequency = "60s"
+
+[auth.external.google]
+enabled = true
+client_id = "env(GOOGLE_CLIENT_ID)"
+secret = "env(GOOGLE_CLIENT_SECRET)"
+skip_nonce_check = false
+
+[auth.external.apple]
+enabled = false
+client_id = "env(APPLE_SERVICES_ID)"
+secret = "env(APPLE_CLIENT_SECRET)"
 
 [auth.rate_limit]
 email_sent = 30
