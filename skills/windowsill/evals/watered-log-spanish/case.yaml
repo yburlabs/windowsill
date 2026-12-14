@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: watered-log-spanish
+expected_outcome: |
+  Finds the user's monstera (or adds it if missing), logs watering with soil=dry via log_care, replies in short simple Spanish with when to check next. No invented fixed schedule.

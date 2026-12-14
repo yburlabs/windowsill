@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: yellow-leaves-english
+expected_outcome: |
+  Uses diagnose with yellow leaves + wet soil + no drainage; top cause is overwatering/root rot; gives a quick check and simple action (let it dry, pot with a hole); plain English; short.

@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: first-run-english
+expected_outcome: |
+  Short plain-English onboarding: send one photo of the room from the doorway with windows and plants visible; says what they get back. No questionnaire, no long text.

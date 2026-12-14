@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: room-photo-russian
+expected_outcome: |
+  Recognises aloe, monstera and peace lily, saves them with Windowsill tools, replies in simple Russian with a short per-plant plan (check soil date + watering rule + light fit), warns peace lily is toxic to pets, asks at most one question with button-like options.
