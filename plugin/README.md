@@ -6,6 +6,11 @@ is wrong when leaves turn yellow, brown or droop. Care advice comes from Windows
 of 120+ houseplants, built on university extension-service sources, and a deterministic, tested
 care methodology. Replies are short, in your language, with one tap-to-answer question at a time.
 
+## Install
+
+- **Claude (web, desktop, mobile):** add Windowsill from the directory, sign in with Google or Apple.
+- **Claude Code:** `/plugin install windowsill --marketplace yburlabs/windowsill`
+
 ## What's inside
 
 - **Skill `windowsill`** (`skills/windowsill/SKILL.md`): tells Claude how to run the conversation —
