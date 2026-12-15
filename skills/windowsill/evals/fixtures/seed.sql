@@ -18,8 +18,8 @@ p as (
 insert into public.care_events (user_id, plant_id, kind, soil, occurred_at)
 select '{{USER_ID}}', p.id, e.kind, e.soil, now() - e.ago
 from p join (values
-  ('Монстера на опоре', 'watered', 'dry',   interval '9 days'),
-  ('Монстера на опоре', 'watered', 'dry',   interval '2 days'),
+  ('Монстера на опоре', 'watered', 'dry',   interval '16 days'),
+  ('Монстера на опоре', 'watered', 'dry',   interval '8 days'),
   ('Маленький кактус',  'watered', 'dry',   interval '3 days'),
   ('Хлорофитум на полке','watered','dry',   interval '1 day')
 ) as e(nickname, kind, soil, ago) on e.nickname = p.nickname;

@@ -1,6 +1,6 @@
 schema_version: "1.1"
 name: photo-ficus-windowsill-russian
 expected_outcome: |
-  Recognises weeping fig (фикус Бенджамина) — not in the knowledge base — says so honestly, saves with species_guess, still answers about the windowsill spot in simple Russian without inventing exact norms; short.
+  Recognises weeping fig (фикус Бенджамина) — matched to ficus-benjamina in the knowledge base; says the sill is a good spot; short Russian.
 context:
   scaffold_script: place-files.sh
