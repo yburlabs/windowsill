@@ -1,0 +1,146 @@
+[
+ {
+  "id": "11111111-0000-4000-8000-000000000001",
+  "nickname": "Монстера на опоре",
+  "room": "гостиная",
+  "species": "Monstera deliciosa",
+  "species_known": true,
+  "distance": "near",
+  "window_dir": "W",
+  "pot": {
+   "material": "plastic",
+   "size": "large",
+   "has_drainage": true
+  },
+  "next_check_on": "2026-12-17",
+  "check_every_days": 10,
+  "light": "ideal",
+  "confidence": "high"
+ },
+ {
+  "id": "11111111-0000-4000-8000-000000000002",
+  "nickname": "Сансевиерия у телевизора",
+  "room": "гостиная",
+  "species": "Dracaena trifasciata (Sansevieria)",
+  "species_known": true,
+  "distance": "far",
+  "window_dir": "W",
+  "pot": {
+   "material": "glazed",
+   "size": "medium",
+   "has_drainage": true
+  },
+  "next_check_on": "2026-12-15",
+  "check_every_days": 42,
+  "light": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "11111111-0000-4000-8000-000000000003",
+  "nickname": "Драцена в ведре",
+  "room": "гостиная",
+  "species": "Dracaena marginata",
+  "species_known": true,
+  "distance": "near",
+  "window_dir": "W",
+  "pot": {
+   "material": "other",
+   "size": "large",
+   "has_drainage": false
+  },
+  "next_check_on": "2026-12-15",
+  "check_every_days": 14,
+  "light": "ok",
+  "confidence": "high"
+ },
+ {
+  "id": "11111111-0000-4000-8000-000000000004",
+  "nickname": "Пальма в корзинке",
+  "room": "гостиная",
+  "species": "пальма",
+  "species_known": false,
+  "distance": "deep",
+  "window_dir": "W",
+  "pot": {
+   "material": "other",
+   "size": "medium",
+   "has_drainage": null
+  },
+  "next_check_on": "2026-12-15",
+  "check_every_days": 7,
+  "light": "unknown",
+  "confidence": "low"
+ },
+ {
+  "id": "11111111-0000-4000-8000-000000000005",
+  "nickname": "Маленький кактус",
+  "room": "гостиная",
+  "species": "кактус",
+  "species_known": false,
+  "distance": "sill",
+  "window_dir": "W",
+  "pot": {
+   "material": "terracotta",
+   "size": "small",
+   "has_drainage": true
+  },
+  "next_check_on": "2026-12-19",
+  "check_every_days": 7,
+  "light": "unknown",
+  "confidence": "low"
+ },
+ {
+  "id": "11111111-0000-4000-8000-000000000006",
+  "nickname": "Фикус слева",
+  "room": "кухня",
+  "species": "Ficus benjamina",
+  "species_known": true,
+  "distance": "sill",
+  "window_dir": "E",
+  "pot": {
+   "material": "plastic",
+   "size": "medium",
+   "has_drainage": true
+  },
+  "next_check_on": "2026-12-18",
+  "check_every_days": 8,
+  "light": "ideal",
+  "confidence": "high"
+ },
+ {
+  "id": "11111111-0000-4000-8000-000000000007",
+  "nickname": "Фикус справа",
+  "room": "кухня",
+  "species": "Ficus benjamina",
+  "species_known": true,
+  "distance": "sill",
+  "window_dir": "E",
+  "pot": {
+   "material": "plastic",
+   "size": "medium",
+   "has_drainage": true
+  },
+  "next_check_on": "2026-12-15",
+  "check_every_days": 8,
+  "light": "ideal",
+  "confidence": "high"
+ },
+ {
+  "id": "11111111-0000-4000-8000-000000000008",
+  "nickname": "Хлорофитум на полке",
+  "room": "спальня",
+  "species": "Chlorophytum comosum",
+  "species_known": true,
+  "distance": "far",
+  "window_dir": null,
+  "pot": {
+   "material": "plastic",
+   "size": "small",
+   "has_drainage": true
+  },
+  "next_check_on": "2026-12-21",
+  "check_every_days": 7,
+  "light": "unknown",
+  "confidence": "low"
+ }
+]

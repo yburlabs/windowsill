@@ -14,6 +14,10 @@ the first-run message didn't ask for the window in view, and the pet answer had 
 if there are symptoms" line; both rules were added to the skill and the two cases re-run.
 Baseline without the skill was not re-run (0.2.0: 81%).
 
+Report skill (0.4.0, 4 cases, tool results from `fixtures` computed by the server's methodology for the
+seed account): 30/31; the plant-sitter sheet opened with visit tiles, which the skill now allows (up to
+three, about the visits only).
+
 ## Account state
 
 Each case has a `state-*` tag in `prompt.md`:

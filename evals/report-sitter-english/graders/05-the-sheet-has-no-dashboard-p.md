@@ -4,4 +4,4 @@ focus: trace
 weight: 1
 ---
 
-The sheet has no dashboard parts such as stat tiles or light meters
+The sheet has no plant-status dashboard or light meters; any summary tiles are about the visits only

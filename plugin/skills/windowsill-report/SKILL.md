@@ -55,7 +55,8 @@ Design rules:
   dates move when a watering is logged.
 - **Light map**: window on top, bands sill · near · far · deep, one dot per plant at its band.
 - **Plant-sitter sheet**: printable, checkboxes, the plant's name *and* where it stands, the rule in
-  everyday words, plus "water until it drains, then empty the saucer" once; leave out dashboards.
+  everyday words, plus "water until it drains, then empty the saucer" once. At most three tiles
+  about the visits (visit days, checks, first visit); no plant-status dashboard or light meters.
 - **Long reports**: one tab per room (CSS tabs from the template), or collapsible sections.
 - Interactive bits only with HTML/CSS (checkboxes, tabs, details). No scripts, no external
   fonts, images or links except the sources.
