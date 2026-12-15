@@ -8,15 +8,16 @@ extension-service sources, through a deterministic, tested methodology.
 **Docs:** https://yburlabs.github.io/windowsill/ · **Privacy:** https://yburlabs.github.io/windowsill/privacy.html · **Support:** hello@yburlabs.com
 
 ## Install
-- **Claude (web/desktop/mobile):** add the Windowsill connector from the directory, sign in with your email, then send a room photo.
+- **Claude (web/desktop/mobile):** add Windowsill from the directory (claude.ai/directory/connectors/windowsill), sign in with Google or Apple, then send a room photo.
 - **Claude Code:** `/plugin marketplace add yburlabs/windowsill` → `/plugin install windowsill@yburlabs`.
 
 ## Repo layout
 | Path | What |
 |---|---|
-| `.claude-plugin/`, `.mcp.json`, `skills/windowsill/` | Plugin: skill (onboarding UX) + reference to the remote MCP server |
+| `plugin/` | Plugin: skill (`plugin/skills/windowsill/`, with evals) + `.mcp.json` reference to the remote MCP server |
+| `.claude-plugin/marketplace.json` | Claude Code marketplace pointing at `plugin/` |
 | `docs/` | GitHub Pages: docs, privacy policy, OAuth sign-in/consent page |
-| `server/supabase/functions/_shared/kb.ts` | Species knowledge base with citations (20 species) |
+| `server/supabase/functions/_shared/kb.ts` | Species knowledge base with citations (120+ species) |
 | `server/supabase/functions/_shared/methodology.ts` | Deterministic care methodology: light, check interval, questions, diagnosis |
 | `server/supabase/functions/mcp/` | MCP server (Supabase Edge Function, OAuth 2.1 via Supabase Auth) |
 | `server/supabase/migrations/` | Postgres schema, RLS, caps, rate limit |
@@ -35,7 +36,7 @@ Automatic: the Supabase GitHub integration deploys migrations and the `mcp` Edge
 ### First-time setup (already done)
 1. Create the Supabase project; enable an asymmetric JWT signing key (Auth → Signing keys → ES256).
 2. `supabase link --project-ref <ref>` (from `server/`), then `supabase db push`, `supabase config push`, `supabase functions deploy mcp`.
-3. Put the project URL and publishable key into `docs/config.js`; replace `PROJECT_REF` in `.mcp.json`.
+3. Put the project URL and publishable key into `docs/config.js`; replace `PROJECT_REF` in `plugin/.mcp.json`.
 4. Turn on GitHub Pages: branch `main`, folder `/docs`.
 5. Set custom SMTP in Supabase Auth (built-in email is limited to a few emails per hour).
 6. Smoke test: `npx @modelcontextprotocol/inspector` → `https://<ref>.supabase.co/functions/v1/mcp`.

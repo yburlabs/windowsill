@@ -1,0 +1,20 @@
+{
+  "name": "windowsill",
+  "version": "0.2.0",
+  "description": "Houseplant care from a photo: Claude names your plants, checks the light and tells you when to check the soil and what's wrong, using Windowsill's sourced care plans.",
+  "author": {
+    "name": "Ybur AI Labs",
+    "email": "hello@yburlabs.com",
+    "url": "https://yburlabs.com"
+  },
+  "homepage": "https://yburlabs.github.io/windowsill/",
+  "repository": "https://github.com/yburlabs/windowsill",
+  "license": "MIT",
+  "keywords": [
+    "plants",
+    "houseplants",
+    "gardening",
+    "home",
+    "care"
+  ]
+}

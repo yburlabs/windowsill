@@ -1,10 +1,13 @@
 {
   "name": "yburlabs",
-  "owner": { "name": "Ybur AI Labs", "email": "hello@yburlabs.com" },
+  "owner": {
+    "name": "Ybur AI Labs",
+    "email": "hello@yburlabs.com"
+  },
   "plugins": [
     {
       "name": "windowsill",
-      "source": "./",
+      "source": "./plugin",
       "description": "Houseplant care from a photo: species, light check, when to water and what's wrong."
     }
   ]
