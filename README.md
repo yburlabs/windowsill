@@ -29,7 +29,10 @@ deno test --config supabase/functions/mcp/deno.json -A tests/
 deno check --config supabase/functions/mcp/deno.json supabase/functions/mcp/index.ts
 ```
 
-## Deploy (once)
+## Deploy
+Automatic: the Supabase GitHub integration deploys migrations and the `mcp` Edge Function on every push to `main` (working directory `server`). CI runs the tests.
+
+### First-time setup (already done)
 1. Create the Supabase project; enable an asymmetric JWT signing key (Auth → Signing keys → ES256).
 2. `supabase link --project-ref <ref>` (from `server/`), then `supabase db push`, `supabase config push`, `supabase functions deploy mcp`.
 3. Put the project URL and publishable key into `docs/config.js`; replace `PROJECT_REF` in `.mcp.json`.

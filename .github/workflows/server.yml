@@ -19,19 +19,5 @@ jobs:
       - run: deno test --config supabase/functions/mcp/deno.json -A tests/
       - run: deno check --config supabase/functions/mcp/deno.json supabase/functions/mcp/index.ts
 
-  deploy:
-    needs: test
-    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
-    runs-on: ubuntu-latest
-    defaults: { run: { working-directory: server } }
-    env:
-      SUPABASE_ACCESS_TOKEN: ${{ secrets.SUPABASE_ACCESS_TOKEN }}
-      SUPABASE_DB_PASSWORD: ${{ secrets.SUPABASE_DB_PASSWORD }}
-      PROJECT_REF: alsgrrjdyvaeizrqvxkk
-    steps:
-      - uses: actions/checkout@v4
-      - uses: supabase/setup-cli@v1
-        with: { version: latest }
-      - run: supabase link --project-ref "$PROJECT_REF"
-      - run: supabase db push
-      - run: supabase functions deploy mcp --project-ref "$PROJECT_REF" --no-verify-jwt
+# Deploys are done by the Supabase GitHub integration (Dashboard → Integrations → GitHub,
+# working directory `server`, deploy to production on `main`): migrations + Edge Functions.
