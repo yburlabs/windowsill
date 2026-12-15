@@ -8,14 +8,20 @@ on:
     paths: ["server/**"]
   workflow_dispatch:
 
+permissions: {}
+
 jobs:
   test:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
     defaults: { run: { working-directory: server } }
     steps:
-      - uses: actions/checkout@v4
-      - uses: denoland/setup-deno@v2
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+        with: { persist-credentials: false }
+      - uses: denoland/setup-deno@22d081ff2d3a40755e97629de92e3bcbfa7cf2ed # v2.0.5
         with: { deno-version: v2.x }
+      - run: deno lint supabase/functions tests
       - run: deno test --config supabase/functions/mcp/deno.json -A tests/
       - run: deno check --config supabase/functions/mcp/deno.json supabase/functions/mcp/index.ts
 

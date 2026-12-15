@@ -333,7 +333,7 @@ export function buildServer(db: Db) {
       language: z.string().max(20).optional().describe("The user's language, e.g. 'ru'"),
     }),
     annotations: WRITE,
-  }, async (args) => sendFeedback(db, args));
+  }, (args) => sendFeedback(db, args));
 
   server.registerTool("request_feature", {
     title: "Request a feature",
@@ -346,7 +346,7 @@ export function buildServer(db: Db) {
       language: z.string().max(20).optional().describe("The user's language, e.g. 'ru'"),
     }),
     annotations: WRITE,
-  }, async ({ species_name, ...args }) => sendFeedback(db, { kind: "feature", species_id: species_name, ...args }));
+  }, ({ species_name, ...args }) => sendFeedback(db, { kind: "feature", species_id: species_name, ...args }));
 
   server.registerTool("list_my_feedback", {
     title: "List my feedback",
