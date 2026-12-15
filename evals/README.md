@@ -7,11 +7,12 @@
 Cases run against the **live Windowsill connector**, signed in as a dedicated eval account.
 Never run them on an account with real plants: `fixtures/reset.sql` wipes it.
 
-## Last run (2026-12-15, before the directory submission)
+## Last run (2026-12-15, version 0.3.0)
 
-All 35 cases, each with and without the skill, live connector: **with skill 100%** of checks,
-without skill 81%. Without the skill Claude writes 2× longer replies, uses Latin names, gives
-"every N days" schedules, and sent feedback, a feature request and removed a plant without asking.
+All 36 cases with the skill, live connector: **188/188 checks**. The first pass scored 186/188:
+the first-run message didn't ask for the window in view, and the pet answer had no "call a vet
+if there are symptoms" line; both rules were added to the skill and the two cases re-run.
+Baseline without the skill was not re-run (0.2.0: 81%).
 
 ## Account state
 
