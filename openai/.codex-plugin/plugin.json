@@ -1,7 +1,7 @@
 {
   "name": "windowsill",
-  "version": "0.2.0",
-  "description": "Houseplant care from a photo: names your plants, checks the light and tells you when to check the soil and what's wrong, using sourced care plans.",
+  "version": "0.3.0",
+  "description": "Houseplant care from a photo: saves your plants with their condition and next watering date, answers care questions, and maps where their siblings grow worldwide.",
   "author": {
     "name": "Ybur AI Labs",
     "email": "hello@yburlabs.com",
@@ -22,7 +22,7 @@
   "interface": {
     "displayName": "Windowsill",
     "shortDescription": "Houseplant care from a photo",
-    "longDescription": "Windowsill keeps your houseplants alive. Send a photo of your plants and it identifies the species, asks a couple of quick questions about the window, and saves each plant with its spot. You get a care plan for all of them: when to check the soil (not a rigid watering schedule), what light each plant gets, and warnings such as pet toxicity. Log watering or symptoms in plain words, ask why leaves turn yellow or brown, and get a diagnosis based on the plant's history. Care norms come from university extension services and other published sources, with links. Your data stays yours: ask to delete everything at any time.",
+    "longDescription": "Windowsill keeps your houseplants alive. Send a photo of your plants: it identifies each one, tells you how it looks and anything wrong that's visible, and saves it with the date to check the soil next (not a rigid watering schedule). Pick names for your plants, ask care questions whenever you like, log watering in plain words, and ask why leaves turn yellow or brown. Tell it your city once and see an anonymous world map of where the same plants grow for other people. Care norms come from university extension services and other published sources, with links. Your data stays yours: ask to delete everything at any time.",
     "developerName": "Ybur AI Labs",
     "category": "Productivity",
     "capabilities": [
@@ -36,7 +36,7 @@
     "defaultPrompt": [
       "Here's a photo of my plants, set them up in Windowsill",
       "Which of my plants need a soil check today?",
-      "Why are my monstera's leaves turning yellow?"
+      "Show me where in the world my plants' siblings grow"
     ],
     "brandColor": "#3F7D4E",
     "composerIcon": "./assets/icon.png",
@@ -72,10 +72,10 @@
               "expected_behavior": "Calls diagnose with the yellow leaves and wet soil symptoms and explains the likely cause (overwatering or poor drainage) and what to check, citing the tool's sources."
             },
             {
-              "description": "Estimate light for a new spot",
-              "prompt": "Would a snake plant be happy two meters from a north window, behind a sheer curtain?",
-              "tools_triggered": "find_species, estimate_light, get_care_norms",
-              "expected_behavior": "Estimates the light level for that spot with estimate_light, compares it with the species norms from get_care_norms and gives a clear yes/no with a short reason."
+              "description": "Anonymous world map of plant siblings",
+              "prompt": "My plants live in Berlin, Germany. Show me where in the world my plants' siblings grow.",
+              "tools_triggered": "set_location, get_world_map",
+              "expected_behavior": "Saves the city with set_location (coordinates rounded to about 10 km), calls get_world_map and shows a short infographic (or a text version) with only the counts the tool returned: how many other growers have each of the user's species, by country. No other users are identified."
             }
           ],
           "negative": [

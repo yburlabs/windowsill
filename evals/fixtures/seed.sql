@@ -24,7 +24,3 @@ from p join (values
   ('Хлорофитум на полке','watered','dry',   interval '1 day')
 ) as e(nickname, kind, soil, ago) on e.nickname = p.nickname;
 
--- One earlier feature request, already planned by the team (for mt-feedback-status-russian).
-insert into public.feedback (user_id, kind, summary, details, language, status, created_at)
-values ('{{USER_ID}}', 'feature', 'Remind me in Telegram when to check the soil',
-        'Хочу напоминания в Телеграм', 'ru', 'planned', now() - interval '3 days');
