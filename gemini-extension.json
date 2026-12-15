@@ -1,0 +1,11 @@
+{
+  "name": "windowsill",
+  "version": "0.2.0",
+  "description": "Houseplant care from a photo: names your plants, checks the light, tells you when to check the soil and what's wrong, from university extension-service sources.",
+  "mcpServers": {
+    "windowsill": {
+      "httpUrl": "https://alsgrrjdyvaeizrqvxkk.supabase.co/functions/v1/mcp"
+    }
+  },
+  "contextFileName": "plugin/skills/windowsill/SKILL.md"
+}

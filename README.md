@@ -10,6 +10,8 @@ extension-service sources, through a deterministic, tested methodology.
 ## Install
 - **Claude (web/desktop/mobile):** add Windowsill from the directory (claude.ai/directory/connectors/windowsill), sign in with Google or Apple, then send a room photo.
 - **Claude Code:** `/plugin marketplace add yburlabs/windowsill` → `/plugin install windowsill@yburlabs`.
+- **Gemini CLI:** `gemini extensions install https://github.com/yburlabs/windowsill`.
+- **Any MCP client:** remote server `https://alsgrrjdyvaeizrqvxkk.supabase.co/functions/v1/mcp` (streamable HTTP, OAuth).
 
 ## Repo layout
 | Path | What |
