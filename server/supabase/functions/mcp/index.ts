@@ -32,10 +32,10 @@ const fail = (msg: string) => ({ content: [{ type: "text" as const, text: msg }]
 
 const plantFields = {
   room: z.string().max(60).optional().describe("Room name, e.g. 'living room'"),
-  species_id: z.string().optional().describe("Species id from find_species. Omit if unsure."),
+  species_id: z.string().optional().describe("Species id from the knowledge base (optional)."),
   species_guess: z.string().max(120).optional().describe("Free-text guess when species is unknown"),
   sun_time: z.enum(["morning", "midday", "evening", "rarely", "no_window"]).optional()
-    .describe("When the sun shines into the nearest window (preferred over compass side)"),
+    .describe("When the sun shines into the nearest window"),
   window_dir: z.enum(["N", "E", "S", "W", "none"]).optional().describe("Compass side of the nearest window, if the user knows it"),
   distance: z.enum(["sill", "near", "far", "deep"]).optional().describe("sill ≤60 cm, near 1–2 m, far 2–3 m, deep further/other room"),
   obstruction: z.enum(["none", "sheer", "tree_or_building"]).optional(),
@@ -196,7 +196,7 @@ export function buildServer(db: Db) {
     title: "Get care plan",
     description:
       "Deterministic care plan for one plant or all plants: when to check the soil, the species' watering rule, whether the light fits, warnings, confidence, and sources.",
-    inputSchema: z.object({ plant_id: z.string().uuid().optional().describe("Omit for all plants") }),
+    inputSchema: z.object({ plant_id: z.string().uuid().optional().describe("If absent, all plants") }),
     annotations: RO,
   }, async ({ plant_id }) => {
     const ctx = await ctxFor(db);
@@ -227,7 +227,7 @@ export function buildServer(db: Db) {
       plant_id: z.string().uuid(),
       field: z.enum(["sun_time", "distance", "pot_material", "pot_size", "has_drainage", "last_watered"]),
       value: z.string().max(30),
-      apply_to_room: z.boolean().optional().describe("For sun_time/distance-free fields of the same window: also apply to other plants in the same room"),
+      apply_to_room: z.boolean().optional().describe("Also apply the answer to the other plants in the same room (window-related fields)"),
     }),
     annotations: WRITE,
   }, async ({ plant_id, field, value, apply_to_room }) => {
