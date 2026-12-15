@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#F4F1EA"/>
+  <g transform="translate(0,52)">
+  <!-- window -->
+  <rect x="96" y="72" width="320" height="236" rx="18" fill="#DCE9F2"/>
+  <rect x="250" y="72" width="12" height="236" fill="#F4F1EA"/>
+  <rect x="96" y="184" width="320" height="12" fill="#F4F1EA"/>
+  <!-- sun -->
+  <circle cx="352" cy="128" r="30" fill="#F6C453"/>
+  <!-- sill -->
+  <rect x="64" y="308" width="384" height="26" rx="8" fill="#C9B8A0"/>
+  <!-- leaves -->
+  <path d="M256 236 C214 214 176 170 186 122 C228 132 258 176 256 236 Z" fill="#3E8E4F"/>
+  <path d="M258 236 C300 210 340 178 334 132 C292 138 260 178 258 236 Z" fill="#2F6B3A"/>
+  <path d="M256 250 C238 222 236 190 256 160 C276 190 274 222 256 250 Z" fill="#57A866"/>
+  <!-- pot -->
+  <path d="M196 246 H316 L302 308 H210 Z" fill="#C8613A"/>
+  <rect x="188" y="236" width="136" height="22" rx="6" fill="#B4542F"/>
+  </g>
+</svg>
