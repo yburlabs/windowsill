@@ -20,7 +20,19 @@ function signInForm(msg = "") {
   app.innerHTML = `<p>Sign in to keep your plants and care journal. No password, no newsletters.</p>
     <div class="row" style="flex-direction:column">${providers.map((p) =>
       `<button class="${p === "apple" ? "secondary" : ""}" data-p="${p}">${labels[p]}</button>`).join("")}</div>
+    <details style="margin-top:1em"><summary class="muted">App reviewer? Sign in with email</summary>
+      <form id="pw" class="row" style="flex-direction:column;margin-top:.5em">
+        <input name="email" type="email" autocomplete="username" placeholder="Email" required>
+        <input name="password" type="password" autocomplete="current-password" placeholder="Password" required>
+        <button type="submit" class="secondary">Sign in</button></form></details>
     <p class="err">${esc(msg)}</p>`;
+  // Email + password is only for the directory review account (created by us; no public sign-up form).
+  app.querySelector("#pw").onsubmit = async (ev) => {
+    ev.preventDefault();
+    const f = new FormData(ev.target);
+    const { error } = await sb.auth.signInWithPassword({ email: f.get("email"), password: f.get("password") });
+    if (error) signInForm(error.message);
+  };
   app.querySelectorAll("button[data-p]").forEach((b) => (b.onclick = async () => {
     // Come back to this exact page (keeps ?authorization_id=...) after the provider.
     const { error } = await sb.auth.signInWithOAuth({ provider: b.dataset.p, options: { redirectTo: location.href } });
