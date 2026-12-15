@@ -92,7 +92,8 @@
               "prompt": "Write a short poem about spring."
             }
           ]
-        }
+        },
+        "demo_recording_url": "https://yburlabs.github.io/windowsill/demo/windowsill-chatgpt-demo.mp4"
       }
     }
   }
