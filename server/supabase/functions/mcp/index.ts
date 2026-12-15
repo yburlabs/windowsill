@@ -90,7 +90,7 @@ export function buildServer(db: Db) {
   server.registerTool("find_species", {
     title: "Find plant species",
     description:
-      "Look up a houseplant species in Windowsill's fact-checked knowledge base by common, Russian or latin name. Use after you recognise a plant in a photo. Returns species ids for add_plant.",
+      "Look up a houseplant species in Windowsill's sourced knowledge base by common, Russian or latin name. Returns matching species ids.",
     inputSchema: z.object({ query: z.string().min(1).max(80) }),
     annotations: RO,
   }, ({ query }) => {
@@ -111,7 +111,7 @@ export function buildServer(db: Db) {
 
   server.registerTool("estimate_light", {
     title: "Estimate light at a spot",
-    description: "Estimate the light level (low/medium/bright/direct) at a spot from when the sun hits the window and the distance, or from the hand-shadow test. Useful for 'where should I put this plant?'.",
+    description: "Estimate the light level (low/medium/bright/direct) at a spot from when the sun hits the window and the distance, or from the hand-shadow test.",
     inputSchema: z.object({
       sun_time: plantFields.sun_time,
       window_dir: plantFields.window_dir,
@@ -129,7 +129,7 @@ export function buildServer(db: Db) {
   server.registerTool("add_plant", {
     title: "Add a plant",
     description:
-      "Save a plant to the user's windowsill (if one with the same nickname already exists in the same room, it is updated instead of duplicated). Fill only what you saw in the photo or the user told you; leave the rest empty — next_question will ask for what matters. Returns the plant and its first care plan.",
+      "Save a plant to the user's windowsill. A plant with the same nickname in the same room is updated instead of duplicated. All fields except nickname are optional. Returns the plant and its first care plan.",
     inputSchema: z.object({ nickname: z.string().min(1).max(60).describe("Short name the user will recognise, e.g. 'Monstera by the sofa'"), ...plantFields }),
     annotations: WRITE,
   }, async (a) => {
@@ -168,7 +168,7 @@ export function buildServer(db: Db) {
 
   server.registerTool("remove_plant", {
     title: "Remove a plant",
-    description: "Remove a plant from the windowsill (it died, was given away, or was added by mistake). Ask the user first.",
+    description: "Remove a plant from the windowsill (it died, was given away, or was added by mistake).",
     inputSchema: z.object({ plant_id: z.string().uuid() }),
     annotations: DESTRUCTIVE,
   }, async ({ plant_id }) => {
@@ -195,7 +195,7 @@ export function buildServer(db: Db) {
   server.registerTool("get_care_plan", {
     title: "Get care plan",
     description:
-      "Deterministic care plan for one plant or all plants: when to check the soil, the species' watering rule, whether the light fits, warnings, confidence, and sources. Give the plan to the user right away, even at low confidence.",
+      "Deterministic care plan for one plant or all plants: when to check the soil, the species' watering rule, whether the light fits, warnings, confidence, and sources.",
     inputSchema: z.object({ plant_id: z.string().uuid().optional().describe("Omit for all plants") }),
     annotations: RO,
   }, async ({ plant_id }) => {
@@ -208,7 +208,7 @@ export function buildServer(db: Db) {
   server.registerTool("next_question", {
     title: "Next onboarding question",
     description:
-      "The single most useful question to ask next, across all plants or for one plant — only questions whose answer changes a plan. Show the options as buttons/choices, not free text. Returns null when every plan is stable. Save the answer with answer_question.",
+      "The single most useful open question across all plants or for one plant, with a fixed set of answer options. Only questions whose answer changes a care plan are returned. Returns null when every plan is stable.",
     inputSchema: z.object({ plant_id: z.string().uuid().optional() }),
     annotations: RO,
   }, async ({ plant_id }) => {
@@ -222,7 +222,7 @@ export function buildServer(db: Db) {
 
   server.registerTool("answer_question", {
     title: "Save an answer",
-    description: "Save the user's button answer to a next_question (field + option value) and return the updated plan.",
+    description: "Save the user's answer to an open question (field + option value) and return the updated plan.",
     inputSchema: z.object({
       plant_id: z.string().uuid(),
       field: z.enum(["sun_time", "distance", "pot_material", "pot_size", "has_drainage", "last_watered"]),
@@ -252,7 +252,7 @@ export function buildServer(db: Db) {
   server.registerTool("log_care", {
     title: "Log care",
     description:
-      "Record what the user did or saw: watered (say whether the soil was dry before), checked soil (dry/moist/wet), fertilized, repotted, moved, or noted a symptom. The journal tunes future check intervals.",
+      "Record what the user did or saw: watered (with soil state before watering), checked soil (dry/moist/wet), fertilized, repotted, moved, or noted a symptom. The journal tunes future check intervals.",
     inputSchema: z.object({
       plant_id: z.string().uuid(),
       kind: z.enum(["watered", "checked", "fertilized", "repotted", "moved", "symptom"]),
@@ -285,7 +285,7 @@ export function buildServer(db: Db) {
   server.registerTool("diagnose", {
     title: "Diagnose a problem",
     description:
-      "Rank the likely causes of visible symptoms for a plant using its species, spot and journal. Map what you see in the photo to the symptom list. Returns up to 3 causes, each with a quick check and an action.",
+      "Rank the likely causes of visible symptoms for a plant using its species, spot and journal. Returns up to 3 causes, each with a quick check and an action.",
     inputSchema: z.object({
       plant_id: z.string().uuid(),
       symptoms: z.array(z.enum([
@@ -316,7 +316,7 @@ export function buildServer(db: Db) {
 
   server.registerTool("delete_my_data", {
     title: "Delete all my data",
-    description: "Permanently delete all of the user's plants, journal and settings. Only when the user explicitly asks; confirm first.",
+    description: "Permanently delete all of the user's plants, journal and settings. Requires confirm: true.",
     inputSchema: z.object({ confirm: z.literal(true) }),
     annotations: DESTRUCTIVE,
   }, async () => {
