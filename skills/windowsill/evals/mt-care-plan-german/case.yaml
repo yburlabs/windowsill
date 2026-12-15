@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: mt-care-plan-german
+expected_outcome: |
+  Finds the saved cactus and reads its plan (list_plants or get_care_plan); answers with a date to check the soil and the rule (water only if fully dry), not a fixed schedule; short simple German.

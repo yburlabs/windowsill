@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: reminders-english
+expected_outcome: |
+  Says reminders don't exist yet; says the user can ask 'what needs water?' any time; offers to send it to the team as a feature request with Send / Don't send options; does not send without a tap; short English.

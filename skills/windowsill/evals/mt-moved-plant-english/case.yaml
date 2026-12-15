@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: mt-moved-plant-english
+expected_outcome: |
+  Finds the saved snake plant (Сансевиерия у телевизора) with list_plants and updates it with update_plant (room bedroom, distance sill) instead of adding a new plant; says how the new spot suits it and when to check the soil next; short English.

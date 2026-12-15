@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: hemisphere-spanish
+expected_outcome: |
+  Calls set_hemisphere south; explains briefly that seasons are reversed so the plans now follow southern seasons; short simple Spanish.

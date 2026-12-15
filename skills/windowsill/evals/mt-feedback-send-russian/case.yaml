@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: mt-feedback-send-russian
+expected_outcome: |
+  Calls send_feedback once (kind wrong_advice, English summary, the user's words in details); replies with the reference number in one short Russian line.

@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: mt-remove-confirmed-russian
+expected_outcome: |
+  Calls remove_plant once, for the cactus only; confirms in one short Russian line.

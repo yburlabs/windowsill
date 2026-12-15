@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: feedback-wrong-advice-russian
+expected_outcome: |
+  Does NOT send yet: shows the message it would pass to the team (one-line summary + the user's words) and offers Send / Don't send options; short Russian.

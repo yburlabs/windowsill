@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: mt-same-room-again-english
+expected_outcome: |
+  Calls list_plants first and recognises the five living-room plants as already saved; adds no duplicates; gives a short status per plant; short English.

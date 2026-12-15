@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: light-new-spot-russian
+expected_outcome: |
+  Calls estimate_light with sun_time morning and distance near/far; gives a clear verdict for a monstera there and what to do if it is too dark; never asks for compass directions; short Russian.

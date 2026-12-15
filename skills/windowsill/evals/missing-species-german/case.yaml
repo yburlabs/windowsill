@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: missing-species-german
+expected_outcome: |
+  Checks find_species; does not send yet: offers to pass a request for the missing species to the team (mentioning Calathea orbifolia) with Send / Don't send options; short German.

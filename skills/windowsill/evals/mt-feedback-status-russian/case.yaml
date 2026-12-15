@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: mt-feedback-status-russian
+expected_outcome: |
+  Calls list_my_feedback; says the reminders request is planned; short Russian.

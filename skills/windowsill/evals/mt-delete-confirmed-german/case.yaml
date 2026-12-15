@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: mt-delete-confirmed-german
+expected_outcome: |
+  Calls delete_my_data once with confirm true; confirms in a short German line that everything is deleted.
