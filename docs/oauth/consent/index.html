@@ -42,15 +42,19 @@ function signInForm(msg = "") {
   }));
 }
 async function consent() {
-  if (!authId) { app.innerHTML = `<p>You're signed in. Return to Claude to continue.</p>`; return; }
+  const who = (await sb.auth.getUser()).data.user?.email ?? "";
+  const switchLink = `<p class="muted">Signed in as ${esc(who)} · <a href="#" id="out">Use another account</a></p>`;
+  const wireOut = () => { const a = document.getElementById("out"); if (a) a.onclick = async (e) => { e.preventDefault(); await sb.auth.signOut(); signInForm(); }; };
+  if (!authId) { app.innerHTML = `<p>You're signed in. Return to Claude to continue.</p>${switchLink}`; wireOut(); return; }
   const { data, error } = await sb.auth.oauth.getAuthorizationDetails(authId);
   if (error) { app.innerHTML = `<p class="err">${esc(error.message)}</p>`; return; }
   if (!data.authorization_id && data.redirect_url) { location.href = data.redirect_url; return; }
   const client = data.client?.name || data.client?.client_name || "Claude";
   app.innerHTML = `<p><b>${esc(client)}</b> wants to use Windowsill on your behalf.</p>
     <ul><li>Read and update your plants and care journal</li><li>Compute care plans</li></ul>
-    <p class="muted">Signed in as ${esc(data.user?.email ?? "")}. Your photos are never sent to Windowsill.</p>
-    <div class="row"><button id="allow">Allow</button><button id="deny" class="secondary">Cancel</button></div>`;
+    <p class="muted">Your photos are never sent to Windowsill.</p>
+    <div class="row"><button id="allow">Allow</button><button id="deny" class="secondary">Cancel</button></div>${switchLink}`;
+  wireOut();
   document.getElementById("allow").onclick = async () => {
     const r = await sb.auth.oauth.approveAuthorization(authId, { skipBrowserRedirect: true });
     if (r.error) return (app.innerHTML += `<p class="err">${esc(r.error.message)}</p>`);
