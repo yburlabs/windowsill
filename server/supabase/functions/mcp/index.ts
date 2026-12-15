@@ -48,6 +48,13 @@ const plantFields = {
 
 type Db = SupabaseClient;
 
+async function sendFeedback(db: Db, row: Record<string, unknown>) {
+  for (const k of Object.keys(row)) if (row[k] === undefined) delete row[k];
+  const { data, error } = await db.from("feedback").insert(row).select("id").single();
+  if (error) return fail(error.message.includes("limit") ? "Daily feedback limit reached (20). Please try again tomorrow." : error.message);
+  return ok({ received: true, reference: `WS-${data.id}`, status: "new" });
+}
+
 async function ctxFor(db: Db): Promise<Context> {
   const { data } = await db.from("user_settings").select("hemisphere").maybeSingle();
   return { today: new Date().toISOString().slice(0, 10), hemisphere: (data?.hemisphere ?? "north") as Hemisphere };
@@ -312,6 +319,44 @@ export function buildServer(db: Db) {
   }, async ({ hemisphere }) => {
     const { error } = await db.from("user_settings").upsert({ hemisphere });
     return error ? fail(error.message) : ok({ hemisphere });
+  });
+
+  server.registerTool("send_feedback", {
+    title: "Send feedback",
+    description:
+      "Send feedback to the Windowsill team: a bug, advice that looked wrong, praise, or anything else. Stored with the user's account and read by the team; the user can see their own messages with list_my_feedback. Returns a reference number.",
+    inputSchema: z.object({
+      kind: z.enum(["bug", "wrong_advice", "praise", "other"]),
+      summary: z.string().min(3).max(120).describe("One line in plain English, e.g. 'Plan says water the cactus every 5 days'"),
+      details: z.string().max(1500).optional().describe("The user's own words (any language) and what they expected instead"),
+      plant_id: z.string().uuid().optional().describe("The plant it is about, if any"),
+      language: z.string().max(20).optional().describe("The user's language, e.g. 'ru'"),
+    }),
+    annotations: WRITE,
+  }, async (args) => sendFeedback(db, args));
+
+  server.registerTool("request_feature", {
+    title: "Request a feature",
+    description:
+      "Send a request for a new feature or a change in how Windowsill works (e.g. reminders, a missing plant species, another unit system). Stored with the user's account and read by the team. Returns a reference number.",
+    inputSchema: z.object({
+      summary: z.string().min(3).max(120).describe("The feature in one line of plain English, e.g. 'Remind me in Telegram when to check the soil'"),
+      details: z.string().max(1500).optional().describe("Why the user wants it and how they would use it, in their own words (any language)"),
+      species_name: z.string().max(80).optional().describe("For a missing species: its name as the user knows it"),
+      language: z.string().max(20).optional().describe("The user's language, e.g. 'ru'"),
+    }),
+    annotations: WRITE,
+  }, async ({ species_name, ...args }) => sendFeedback(db, { kind: "feature", species_id: species_name, ...args }));
+
+  server.registerTool("list_my_feedback", {
+    title: "List my feedback",
+    description: "The user's own feedback and feature requests with their status (new, seen, planned, done, wont_do).",
+    inputSchema: z.object({}),
+    annotations: RO,
+  }, async () => {
+    const { data, error } = await db.from("feedback").select("id, kind, summary, status, created_at")
+      .order("created_at", { ascending: false }).limit(50);
+    return error ? fail(error.message) : ok((data ?? []).map((f) => ({ ...f, reference: `WS-${f.id}` })));
   });
 
   server.registerTool("delete_my_data", {
