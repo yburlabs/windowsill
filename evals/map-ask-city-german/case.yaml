@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: map-ask-city-german
+expected_outcome: |
+  Calls get_world_map; since no city is saved, asks once which city the plants live in before drawing; short German.

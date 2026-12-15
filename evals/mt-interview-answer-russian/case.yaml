@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: mt-interview-answer-russian
+expected_outcome: |
+  Saves sun_time=evening with update_plant for the living-room plants by that window, then replies in short Russian with only what changed, at most one next question.

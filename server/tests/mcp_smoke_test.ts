@@ -19,13 +19,18 @@ async function rpc(method: string, params: unknown, id = 1) {
 
 Deno.test("every tool has a title and read-only/destructive annotations", async () => {
   const r = await rpc("tools/list", {});
-  const tools = r.result.tools as { name: string; title?: string; annotations?: Record<string, boolean | string> }[];
-  assert(tools.length >= 18, `tools: ${tools.length}`);
+  const tools = r.result.tools as { name: string; title?: string; description?: string; annotations?: Record<string, boolean | string> }[];
+  assertEquals(tools.map((t) => t.name).sort(), [
+    "add_plant", "delete_my_data", "diagnose", "estimate_light", "find_species", "get_care_norms", "get_care_plan",
+    "get_world_map", "list_plants", "log_care", "remove_plant", "request_feature", "send_feedback", "set_location", "update_plant",
+  ]);
   for (const t of tools) {
     assert(t.title, `${t.name} title`);
     assertEquals(t.annotations?.title, t.title, `${t.name} annotations.title`);
     assert(typeof t.annotations?.readOnlyHint === "boolean", `${t.name} readOnlyHint`);
     assert(typeof t.annotations?.destructiveHint === "boolean", `${t.name} destructiveHint`);
+    // ChatGPT review flags descriptions that name other assistants.
+    assert(!/\b(claude|chatgpt|openai|anthropic|gemini)\b/i.test(t.description ?? ""), `${t.name} names an assistant`);
   }
   const destructive = tools.filter((t) => t.annotations?.destructiveHint).map((t) => t.name).sort();
   assertEquals(destructive, ["delete_my_data", "remove_plant"]);

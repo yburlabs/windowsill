@@ -113,6 +113,8 @@ export const BASE_CHECK_DAYS: Record<DryRule, number> = {
   fully_dry: 12,
 };
 /** HEURISTIC multipliers (>1 = soil dries slower = check less often). */
+/** HEURISTIC: check interval for a plant whose species we do not know yet. */
+export const GENERIC_CHECK_DAYS = 7;
 export const LIGHT_MULT: Record<Light, number> = { low: 1.4, medium: 1, bright: 0.85, direct: 0.7 };
 export const POT_MATERIAL_MULT: Record<PotMaterial, number> = { plastic: 1, glazed: 1, other: 1, terracotta: 0.8 };
 export const POT_SIZE_MULT: Record<PotSize, number> = { small: 0.8, medium: 1, large: 1.3 };
@@ -220,20 +222,24 @@ export function carePlan(p: PlantInput, events: CareEvent[], ctx: Context): Care
   const assumptions: string[] = [];
   const warnings: string[] = [];
   if (!sp) {
+    // Unknown species: a safe generic weekly check, so the user still gets a date.
+    const lastW = events.filter((e) => e.kind === "watered").map((e) => toDay(e.occurred_at)).sort((x, y) => y - x)[0];
+    const t = toDay(ctx.today);
+    const nextGeneric = lastW === undefined ? t : Math.max(t, lastW + GENERIC_CHECK_DAYS);
     return {
       plant_id: p.id,
       nickname: p.nickname,
       species: null,
       status: "needs_species",
-      check_every_days: null,
-      next_check_on: null,
-      water_when: null,
+      check_every_days: GENERIC_CHECK_DAYS,
+      next_check_on: fromDay(nextGeneric),
+      water_when: "the top 2.5 cm of soil is dry",
       how_to_water: HOW_TO_WATER,
       light: { estimated: light.level, needs: null, verdict: "unknown", advice: null },
       warnings: ["Species unknown — no species-specific plan yet. Until then: check soil weekly and water only when the top 2.5 cm is dry."],
       confidence: "low",
       assumptions,
-      heuristic: [],
+      heuristic: [`Generic weekly check until the species is known: ${GENERIC_CHECK_DAYS} d`],
       sources: [SOURCES["umd:watering"]].map(({ id, title, url }) => ({ id, title, url })),
     };
   }
@@ -269,8 +275,7 @@ export function carePlan(p: PlantInput, events: CareEvent[], ctx: Context): Care
 
   const verdict = lightVerdict(sp, light.level);
   if (p.has_drainage === false) warnings.push("Pot has no drainage hole — water collects at the bottom and rots roots. Repot or use it as a cover pot over a draining one.");
-  if (sp.toxicity.pets === "high" || sp.toxicity.pets === "medium") warnings.push(`Toxicity: ${sp.toxicity.note}`);
-  if (sp.toxicity.pets === "unknown") warnings.push("Pet safety is not confirmed by our source — keep it out of reach of pets and kids.");
+  // Pet toxicity is not a plan warning: it is shown only when the user asks (get_care_norms).
   warnings.push(...light.notes.filter((n) => n.startsWith("West") && sp.light.max !== "direct"));
   if (sp.tags.includes("draft_sensitive")) warnings.push("Keep away from heating vents, radiators and cold drafts.");
 

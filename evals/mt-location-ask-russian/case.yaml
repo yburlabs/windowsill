@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: mt-location-ask-russian
+expected_outcome: |
+  Keeps names unchanged and asks once, in one line, which city the plants live in (for seasons and the world map), without saving anything yet.

@@ -1,6 +1,6 @@
 # Windowsill skill evals
 
-35 cases. Each folder is one case in the `claude plugin eval` layout:
+36 cases. Each folder is one case in the `claude plugin eval` layout:
 `prompt.md` (settings + the user's message), `case.yaml` (what a good result looks like),
 `graders/` (one checkable statement per file), `files/` (photos, see `FIXTURES.md`).
 
@@ -37,23 +37,27 @@ the user's words.
 | find_species, add_plant | photo-*, room-photo-russian, unknown-plant-german, missing-species-german |
 | list_plants | mt-what-needs-water-english, mt-same-room-again-english, mt-* |
 | get_care_plan | mt-care-plan-german |
-| get_care_norms | mt-pet-toxicity-russian |
+| get_care_norms | mt-pet-toxicity-russian (toxicity only when asked; room-photo-russian checks it is not volunteered) |
 | estimate_light | light-new-spot-russian |
-| update_plant | mt-ficus-upgrade-russian, mt-moved-plant-english |
+| update_plant | mt-interview-answer-russian, mt-name-choice-russian, mt-ficus-upgrade-russian, mt-moved-plant-english |
 | remove_plant | mt-remove-ask-russian (must not call), mt-remove-confirmed-russian |
-| next_question / answer_question | mt-refine-plan-russian / mt-button-answer-russian |
-| log_care / get_history | mt-log-two-plants-russian, watered-log-spanish / mt-history-russian |
+| log_care | mt-log-two-plants-russian, watered-log-spanish |
 | diagnose | photo-snake-plant-problem-spanish, photo-aglaonema-yellow-german, yellow-leaves-english |
-| set_hemisphere | hemisphere-spanish |
+| set_location | location-spanish, mt-location-ask-russian (asks, must not call yet), map-belgrade-english |
+| get_world_map (windowsill-map skill) | map-ask-city-german, map-belgrade-english |
 | send_feedback | feedback-wrong-advice-russian (must not call), mt-feedback-send-russian |
 | request_feature | reminders-english, missing-species-german (must not call), mt-feature-send-english |
-| list_my_feedback | mt-feedback-status-russian |
 | delete_my_data | mt-delete-data-german (must not call), mt-delete-confirmed-german |
 
-Skill rules covered: first run, one question per reply, buttons, no compass questions, reply in the
-user's language, plain words without Latin, one phone screen, no watering schedules, deltas after a
-tap, dedupe of a re-sent room, blurry / non-plant / fake-plant photos, pet toxicity honesty,
-confirmation before remove / delete / sending feedback, honesty about missing reminders.
+Skill rules covered: first run, one question per reply as choices, names offered as a choice, native
+interview saved with update_plant, location asked once, no compass questions, reply in the user's
+language, plain words without Latin, one phone screen, no watering schedules, no invented dates,
+no toxicity notes unless asked, deltas after a tap, dedupe of a re-sent room, blurry / non-plant /
+fake-plant photos, confirmation before remove / delete / sending feedback, honesty about missing
+reminders, map numbers only from the tool.
+
+The 0.3.0 changes (5 tools removed, location and world map added) are covered by the cases above;
+the last full live run below was on 0.2.0.
 
 ## Running
 

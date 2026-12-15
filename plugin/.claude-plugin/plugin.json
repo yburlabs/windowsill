@@ -1,7 +1,7 @@
 {
   "name": "windowsill",
-  "version": "0.2.0",
-  "description": "Houseplant care from a photo: Claude names your plants, checks the light and tells you when to check the soil and what's wrong, using Windowsill's sourced care plans.",
+  "version": "0.3.0",
+  "description": "Houseplant care from a photo, plus a world map of where your plants' siblings grow. Send a photo: Windowsill names your plants, says how each one is doing and when to water it next, and spots problems; ask anything about care.",
   "author": {
     "name": "Ybur AI Labs",
     "email": "hello@yburlabs.com",
@@ -20,6 +20,6 @@
   "privacyPolicyUrl": "https://yburlabs.github.io/windowsill/privacy.html",
   "icon": ".claude-plugin/icon.png",
   "displayName": "Windowsill",
-  "supportUrl": "mailto:hello@yburlabs.com",
+  "supportUrl": "https://yburlabs.github.io/windowsill/support.html",
   "documentationUrl": "https://yburlabs.github.io/windowsill/"
 }

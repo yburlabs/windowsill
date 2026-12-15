@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: map-belgrade-english
+expected_outcome: |
+  Saves the location with set_location, calls get_world_map, then shows an infographic (or its text version when no visual tool exists) using only the counts returned.

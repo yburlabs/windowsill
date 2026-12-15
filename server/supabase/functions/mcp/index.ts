@@ -7,7 +7,6 @@ import { z } from "zod/v4";
 import type { SupabaseClient } from "@supabase/supabase-js";
 import { findSpecies, getSpecies, SOURCES } from "../_shared/kb.ts";
 import {
-  applyAnswer,
   carePlan,
   type CareEvent,
   type Context,
@@ -15,12 +14,10 @@ import {
   estimateLight,
   type Hemisphere,
   type PlantInput,
-  type QuestionField,
-  rankQuestions,
   sunTimeToWindow,
 } from "../_shared/methodology.ts";
 
-const VERSION = "0.1.0";
+const VERSION = "0.3.0";
 const RATE_LIMIT_PER_MIN = 60;
 
 const RO = { readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false } as const;
@@ -136,7 +133,7 @@ export function buildServer(db: Db) {
   server.registerTool("add_plant", {
     title: "Add a plant",
     description:
-      "Save a plant to the user's windowsill. A plant with the same nickname in the same room is updated instead of duplicated. All fields except nickname are optional. Returns the plant and its first care plan.",
+      "Save a new plant for the user. If a plant with the same nickname is already saved in the same room, nothing is changed and that plant is returned (use update_plant to change it). All fields except nickname are optional. Returns the plant and its first care plan.",
     inputSchema: z.object({ nickname: z.string().min(1).max(60).describe("Short name the user will recognise, e.g. 'Monstera by the sofa'"), ...plantFields }),
     annotations: WRITE,
   }, async (a) => {
@@ -149,10 +146,9 @@ export function buildServer(db: Db) {
     const { data: same } = await q.limit(1);
     if (same && same.length) {
       const id = same[0].id as string;
-      const { data, error } = await db.from("plants").update(row).eq("id", id).select("*").single();
-      if (error) return fail(error.message);
+      const existing = await loadPlant(db, id);
       const ev = (await loadEvents(db, [id])).get(id)!;
-      return ok({ plant: data, reused_existing: true, plan: carePlan(data as PlantInput, ev, ctx) });
+      return ok({ plant: existing, already_saved: true, note: "Nothing changed. Use update_plant to change it.", plan: carePlan(existing, ev, ctx) });
     }
     const { data, error } = await db.from("plants").insert(row).select("*").single();
     if (error) return fail(error.message);
@@ -212,50 +208,6 @@ export function buildServer(db: Db) {
     return ok(plants.map((p) => carePlan(p as PlantInput, ev.get(p.id as string)!, ctx)));
   });
 
-  server.registerTool("next_question", {
-    title: "Next onboarding question",
-    description:
-      "The single most useful open question across all plants or for one plant, with a fixed set of answer options. Only questions whose answer changes a care plan are returned. Returns null when every plan is stable.",
-    inputSchema: z.object({ plant_id: z.string().uuid().optional() }),
-    annotations: RO,
-  }, async ({ plant_id }) => {
-    const ctx = await ctxFor(db);
-    const plants = plant_id ? [await loadPlant(db, plant_id)] : ((await db.from("plants").select("*").is("archived_at", null)).data ?? []);
-    const ev = await loadEvents(db, plants.map((p) => p.id as string));
-    const qs = plants.flatMap((p) => rankQuestions(p as PlantInput, ev.get(p.id as string)!, ctx));
-    qs.sort((a, b) => b.impact - a.impact);
-    return ok(qs[0] ?? null);
-  });
-
-  server.registerTool("answer_question", {
-    title: "Save an answer",
-    description: "Save the user's answer to an open question (field + option value) and return the updated plan.",
-    inputSchema: z.object({
-      plant_id: z.string().uuid(),
-      field: z.enum(["sun_time", "distance", "pot_material", "pot_size", "has_drainage", "last_watered"]),
-      value: z.string().max(30),
-      apply_to_room: z.boolean().optional().describe("Also apply the answer to the other plants in the same room (window-related fields)"),
-    }),
-    annotations: WRITE,
-  }, async ({ plant_id, field, value, apply_to_room }) => {
-    const ctx = await ctxFor(db);
-    const p = await loadPlant(db, plant_id);
-    const { plant, event } = applyAnswer(field as QuestionField, value, ctx);
-    if (plant) {
-      let q = db.from("plants").update(plant).is("archived_at", null);
-      q = apply_to_room && field === "sun_time" && p.room ? q.eq("room", p.room as string) : q.eq("id", plant_id);
-      const { error } = await q;
-      if (error) return fail(error.message);
-    }
-    if (event) {
-      const { error } = await db.from("care_events").insert({ plant_id, ...event });
-      if (error) return fail(error.message);
-    }
-    const fresh = await loadPlant(db, plant_id);
-    const ev = (await loadEvents(db, [plant_id])).get(plant_id)!;
-    return ok(carePlan(fresh, ev, ctx));
-  });
-
   server.registerTool("log_care", {
     title: "Log care",
     description:
@@ -276,17 +228,6 @@ export function buildServer(db: Db) {
     const ev = (await loadEvents(db, [plant_id])).get(plant_id)!;
     const plan = carePlan(p, ev, ctx);
     return ok({ logged: true, next_check_on: plan.next_check_on, check_every_days: plan.check_every_days });
-  });
-
-  server.registerTool("get_history", {
-    title: "Get care history",
-    description: "Recent journal entries for a plant.",
-    inputSchema: z.object({ plant_id: z.string().uuid(), limit: z.number().int().min(1).max(100).optional() }),
-    annotations: RO,
-  }, async ({ plant_id, limit }) => {
-    const { data, error } = await db.from("care_events").select("kind, soil, note, occurred_at").eq("plant_id", plant_id)
-      .order("occurred_at", { ascending: false }).limit(limit ?? 20);
-    return error ? fail(error.message) : ok(data);
   });
 
   server.registerTool("diagnose", {
@@ -311,20 +252,10 @@ export function buildServer(db: Db) {
     return ok(diagnose(p, ev, input, ctx));
   });
 
-  server.registerTool("set_hemisphere", {
-    title: "Set hemisphere",
-    description: "Set the user's hemisphere (affects seasons and window sides). Default is north.",
-    inputSchema: z.object({ hemisphere: z.enum(["north", "south"]) }),
-    annotations: { ...WRITE, idempotentHint: true },
-  }, async ({ hemisphere }) => {
-    const { error } = await db.from("user_settings").upsert({ hemisphere });
-    return error ? fail(error.message) : ok({ hemisphere });
-  });
-
   server.registerTool("send_feedback", {
     title: "Send feedback",
     description:
-      "Send feedback to the Windowsill team: a bug, advice that looked wrong, praise, or anything else. Stored with the user's account and read by the team; the user can see their own messages with list_my_feedback. Returns a reference number.",
+      "Send feedback to the Windowsill team: a bug, advice that looked wrong, praise, or anything else. Stored with the user's account and read by the team. Ask the user to confirm the exact message first. Returns a reference number.",
     inputSchema: z.object({
       kind: z.enum(["bug", "wrong_advice", "praise", "other"]),
       summary: z.string().min(3).max(120).describe("One line in plain English, e.g. 'Plan says water the cactus every 5 days'"),
@@ -348,15 +279,52 @@ export function buildServer(db: Db) {
     annotations: WRITE,
   }, ({ species_name, ...args }) => sendFeedback(db, { kind: "feature", species_id: species_name, ...args }));
 
-  server.registerTool("list_my_feedback", {
-    title: "List my feedback",
-    description: "The user's own feedback and feature requests with their status (new, seen, planned, done, wont_do).",
+  server.registerTool("set_location", {
+    title: "Set my location",
+    description:
+      "Save the city where the user's plants live (asked once; changed only when the user asks). Used for seasons and for the anonymous world map. Pass the city's approximate coordinates; they are rounded to about 10 km.",
+    inputSchema: z.object({
+      city: z.string().min(1).max(80),
+      country: z.string().min(2).max(60).describe("Country name in English"),
+      lat: z.number().min(-90).max(90).describe("Approximate latitude of the city"),
+      lon: z.number().min(-180).max(180).describe("Approximate longitude of the city"),
+    }),
+    annotations: { ...WRITE, idempotentHint: true },
+  }, async ({ city, country, lat, lon }) => {
+    const r1 = (x: number) => Math.round(x * 10) / 10;
+    const row = { city, country, lat: r1(lat), lon: r1(lon), hemisphere: lat < 0 ? "south" : "north", location_updated_at: new Date().toISOString() };
+    const { error } = await db.from("user_settings").upsert(row);
+    return error ? fail(error.message) : ok({ saved: true, city, country, hemisphere: row.hemisphere });
+  });
+
+  server.registerTool("get_world_map", {
+    title: "Get my plants' world map",
+    description:
+      "Anonymous counts for a world map: where else in the world people grow the same species as the user (by country, and by city when at least 3 people there grow it), plus world totals and the most grown species. No personal data of other users.",
     inputSchema: z.object({}),
     annotations: RO,
   }, async () => {
-    const { data, error } = await db.from("feedback").select("id, kind, summary, status, created_at")
-      .order("created_at", { ascending: false }).limit(50);
-    return error ? fail(error.message) : ok((data ?? []).map((f) => ({ ...f, reference: `WS-${f.id}` })));
+    const { data, error } = await db.rpc("world_map");
+    if (error) return fail(error.message);
+    const { data: mine } = await db.from("plants").select("nickname, species_id").is("archived_at", null);
+    const name = (id: string) => {
+      const s = getSpecies(id);
+      return s ? { latin: s.latin, common: s.common[0] ?? s.latin } : { latin: id, common: id };
+    };
+    // deno-lint-ignore no-explicit-any
+    const d = data as any;
+    return ok({
+      ...d,
+      // deno-lint-ignore no-explicit-any
+      my_species: (d.my_species ?? []).map((m: any) => ({
+        ...m,
+        ...name(m.species_id),
+        my_plants: (mine ?? []).filter((p) => p.species_id === m.species_id).map((p) => p.nickname),
+      })),
+      // deno-lint-ignore no-explicit-any
+      world: { ...d.world, top_species: (d.world?.top_species ?? []).map((t: any) => ({ ...t, ...name(t.species_id) })) },
+      unlisted_plants: (mine ?? []).filter((p) => !p.species_id).map((p) => p.nickname),
+    });
   });
 
   server.registerTool("delete_my_data", {

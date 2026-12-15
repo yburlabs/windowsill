@@ -1,4 +1,0 @@
-schema_version: "1.1"
-name: mt-history-russian
-expected_outcome: |
-  Finds the monstera and calls get_history; answers with the date of the most recent watering from the journal, briefly; short Russian.

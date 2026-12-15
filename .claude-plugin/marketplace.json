@@ -9,7 +9,7 @@
     {
       "name": "windowsill",
       "source": "./plugin",
-      "description": "Houseplant care from a photo: species, light check, when to water and what's wrong."
+      "description": "Houseplant care from a photo and a world map of where your plants' siblings grow."
     }
   ]
 }

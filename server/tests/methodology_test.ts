@@ -1,5 +1,5 @@
 import { deepStrictEqual as assertEquals, ok as assert } from "node:assert/strict";
-import { findSpecies, SOURCES, SPECIES } from "../supabase/functions/_shared/kb.ts";
+import { findSpecies, getSpecies, SOURCES, SPECIES } from "../supabase/functions/_shared/kb.ts";
 import {
   applyAnswer,
   carePlan,
@@ -69,7 +69,13 @@ Deno.test("unknown species → needs_species and the first question asks for it"
   const plan = carePlan(p, [], summer);
   assertEquals(plan.status, "needs_species");
   assertEquals(plan.confidence, "low");
+  assertEquals(plan.next_check_on, "2026-07-01"); // generic weekly check, still gives a date
   assertEquals(rankQuestions(p, [], summer)[0].field, "species");
+});
+
+Deno.test("unknown species after a watering: next check a week later", () => {
+  const plan = carePlan({ id: "x", nickname: "?" }, [{ kind: "watered", occurred_at: "2026-06-29T10:00:00Z" }], summer);
+  assertEquals(plan.next_check_on, "2026-07-06");
 });
 
 Deno.test("snake plant in winter is checked about monthly (source: every 1–2 months)", () => {
@@ -129,10 +135,10 @@ Deno.test("next check: after last watering; a later wet check pushes it out; nev
   assertEquals(none.next_check_on, "2026-07-01");
 });
 
-Deno.test("no drainage and high toxicity produce warnings", () => {
+Deno.test("no drainage is a plan warning; pet toxicity is not (shown only when asked)", () => {
   const plan = carePlan({ id: "d", nickname: "Dief", species_id: "dieffenbachia-seguine", has_drainage: false }, [], summer);
   assert(plan.warnings.some((w) => w.includes("drainage")));
-  assert(plan.warnings.some((w) => w.includes("fatal")));
+  assert(!plan.warnings.some((w) => /toxic|fatal|pet/i.test(w)), JSON.stringify(plan.warnings));
 });
 
 Deno.test("confidence grows with known inputs", () => {
@@ -225,7 +231,7 @@ Deno.test("Russian everyday names find the extended species", () => {
   }
 });
 
-Deno.test("unknown pet toxicity is flagged, never presented as safe", () => {
-  const plan = carePlan({ id: "x", nickname: "x", species_id: "adiantum-raddianum" }, [], summer);
-  assert(JSON.stringify(plan).toLowerCase().includes("pet safety is not confirmed"), "plan should flag unknown pet safety");
+Deno.test("unknown pet toxicity is never presented as safe in the norms", () => {
+  const s = getSpecies("adiantum-raddianum")!;
+  assertEquals(s.toxicity.pets, "unknown");
 });
