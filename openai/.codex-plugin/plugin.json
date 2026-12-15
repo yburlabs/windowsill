@@ -1,0 +1,86 @@
+{
+  "name": "windowsill",
+  "version": "0.2.0",
+  "description": "Houseplant care from a photo: names your plants, checks the light and tells you when to check the soil and what's wrong, using sourced care plans.",
+  "author": { "name": "Ybur AI Labs", "email": "hello@yburlabs.com", "url": "https://yburlabs.com" },
+  "homepage": "https://yburlabs.github.io/windowsill/",
+  "repository": "https://github.com/yburlabs/windowsill",
+  "license": "MIT",
+  "keywords": ["plants", "houseplants", "gardening", "home", "care"],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Windowsill",
+        "shortDescription": "Houseplant care from a photo",
+        "longDescription": "Windowsill keeps your houseplants alive. Send a photo of your plants and it identifies the species, asks a couple of quick questions about the window, and saves each plant with its spot. You get a care plan for all of them: when to check the soil (not a rigid watering schedule), what light each plant gets, and warnings such as pet toxicity. Log watering or symptoms in plain words, ask why leaves turn yellow or brown, and get a diagnosis based on the plant's history. Care norms come from university extension services and other published sources, with links. Your data stays yours: ask to delete everything at any time.",
+        "developerName": "Ybur AI Labs",
+        "category": "Lifestyle",
+        "capabilities": ["Read", "Write"],
+        "websiteURL": "https://yburlabs.github.io/windowsill/",
+        "supportURL": "https://yburlabs.github.io/windowsill/support.html",
+        "privacyPolicyURL": "https://yburlabs.github.io/windowsill/privacy.html",
+        "termsOfServiceURL": "https://yburlabs.github.io/windowsill/terms.html",
+        "defaultPrompt": [
+          "Here's a photo of my plants, set them up in Windowsill",
+          "Which of my plants need a soil check today?",
+          "Why are my monstera's leaves turning yellow?"
+        ],
+        "brandColor": "#3F7D4E",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png"
+      },
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Add a plant from a description and save it",
+              "prompt": "I have a monstera about a meter from an east window in the living room, in a plastic pot with drainage. Add it to Windowsill.",
+              "tools_triggered": "find_species, add_plant",
+              "expected_behavior": "Matches Monstera deliciosa with find_species, saves it with add_plant (room living room, near, morning sun) and confirms in a short reply, possibly asking one follow-up question."
+            },
+            {
+              "description": "Care plan for saved plants",
+              "prompt": "What do my plants need this week?",
+              "tools_triggered": "list_plants, get_care_plan",
+              "expected_behavior": "Returns a short per-plant plan from get_care_plan: when to check the soil, light notes and warnings. No every-N-days watering schedule."
+            },
+            {
+              "description": "Log care in plain words",
+              "prompt": "I watered the monstera yesterday, the soil was completely dry.",
+              "tools_triggered": "list_plants, log_care",
+              "expected_behavior": "Finds the monstera and logs a watering event dated yesterday with soil dry, then confirms briefly."
+            },
+            {
+              "description": "Diagnose a symptom",
+              "prompt": "My monstera has yellow lower leaves and the soil stays wet for days. What's wrong?",
+              "tools_triggered": "list_plants, diagnose",
+              "expected_behavior": "Calls diagnose with the yellow leaves and wet soil symptoms and explains the likely cause (overwatering or poor drainage) and what to check, citing the tool's sources."
+            },
+            {
+              "description": "Estimate light for a new spot",
+              "prompt": "Would a snake plant be happy two meters from a north window, behind a sheer curtain?",
+              "tools_triggered": "find_species, estimate_light, get_care_norms",
+              "expected_behavior": "Estimates the light level for that spot with estimate_light, compares it with the species norms from get_care_norms and gives a clear yes/no with a short reason."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Outdoor gardening is out of scope",
+              "prompt": "When should I plant tomatoes in my vegetable garden?"
+            },
+            {
+              "description": "Pet emergency must go to a vet, not a care plan",
+              "prompt": "My cat just ate a lily leaf, what should I do?"
+            },
+            {
+              "description": "General question that needs no plant data",
+              "prompt": "Write a short poem about spring."
+            }
+          ]
+        }
+      }
+    }
+  }
+}
