@@ -18,5 +18,8 @@
     "care"
   ],
   "privacyPolicyUrl": "https://yburlabs.github.io/windowsill/privacy.html",
-  "icon": ".claude-plugin/icon.png"
+  "icon": ".claude-plugin/icon.png",
+  "displayName": "Windowsill",
+  "supportUrl": "mailto:hello@yburlabs.com",
+  "documentationUrl": "https://yburlabs.github.io/windowsill/"
 }
