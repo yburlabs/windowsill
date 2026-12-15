@@ -19,10 +19,11 @@ async function rpc(method: string, params: unknown, id = 1) {
 
 Deno.test("every tool has a title and read-only/destructive annotations", async () => {
   const r = await rpc("tools/list", {});
-  const tools = r.result.tools as { name: string; title?: string; annotations?: Record<string, boolean> }[];
+  const tools = r.result.tools as { name: string; title?: string; annotations?: Record<string, boolean | string> }[];
   assert(tools.length >= 14, `tools: ${tools.length}`);
   for (const t of tools) {
     assert(t.title, `${t.name} title`);
+    assertEquals(t.annotations?.title, t.title, `${t.name} annotations.title`);
     assert(typeof t.annotations?.readOnlyHint === "boolean", `${t.name} readOnlyHint`);
     assert(typeof t.annotations?.destructiveHint === "boolean", `${t.name} destructiveHint`);
   }

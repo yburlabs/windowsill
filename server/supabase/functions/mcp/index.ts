@@ -81,6 +81,11 @@ function normalize(args: Record<string, unknown>, ctx: Context) {
 
 export function buildServer(db: Db) {
   const server = new McpServer({ name: "windowsill", version: VERSION });
+  // Mirror each tool's title into annotations.title too (the directory reads it from there).
+  const register = server.registerTool.bind(server);
+  // deno-lint-ignore no-explicit-any
+  (server as any).registerTool = (name: string, cfg: any, cb: any) =>
+    register(name, { ...cfg, annotations: { ...cfg.annotations, title: cfg.title } }, cb);
 
   server.registerTool("find_species", {
     title: "Find plant species",
