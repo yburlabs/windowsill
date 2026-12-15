@@ -16,7 +16,7 @@ export type DryRule =
   | "orchid_bark";
 
 export type WinterReduce = "none" | "some" | "strong";
-export type Level = "none" | "low" | "medium" | "high";
+export type Level = "none" | "low" | "medium" | "high" | "unknown";
 
 export interface Source {
   id: string;
@@ -41,6 +41,10 @@ export interface Species {
   tags: SpeciesTag[];
   watchFor: string[];
   sources: string[];
+  /** Fields the source page does not state; filled by plant type (shown to the user as an assumption). */
+  inferred?: string[];
+  /** Short quotes from the source backing light / water / toxicity. */
+  evidence?: Record<string, string>;
 }
 
 export type SpeciesTag =
@@ -86,7 +90,7 @@ export const GENERAL_SOURCES: Source[] = [
   },
 ];
 
-export const SPECIES: Species[] = [
+const CORE_SPECIES: Species[] = [
   {
     id: "monstera-deliciosa",
     latin: "Monstera deliciosa",
@@ -540,6 +544,13 @@ export const SPECIES: Species[] = [
     watchFor: ["Root and stem rot from overwatering."],
     sources: ["ncsu:alocasia-x-amazonica"],
   },
+];
+
+import extra from "./kb-extra.json" with { type: "json" };
+
+export const SPECIES: Species[] = [
+  ...CORE_SPECIES,
+  ...(extra as { species: Species[] }).species.filter((e) => !CORE_SPECIES.some((c) => c.id === e.id)),
 ];
 
 export const SOURCES: Record<string, Source> = Object.fromEntries(

@@ -1,0 +1,4767 @@
+{
+ "species": [
+  {
+   "id": "adiantum-raddianum",
+   "latin": "Adiantum raddianum",
+   "common": [
+    "delta maidenhair",
+    "maidenhair fern",
+    "pacific maidenhair"
+   ],
+   "ru": [
+    "адиантум",
+    "венерин волос"
+   ],
+   "light": {
+    "best": "medium",
+    "min": "medium",
+    "max": "bright",
+    "note": "Light shade. Too much shade or full sun makes it weak."
+   },
+   "water": {
+    "rule": "keep_moist",
+    "winter": "some",
+    "note": "Keep soil moist. Never let the roots dry out."
+   },
+   "humidity": "high",
+   "toxicity": {
+    "pets": "unknown",
+    "note": "The page gives no poison information."
+   },
+   "pests": [
+    "mealybugs",
+    "soft scale",
+    "fern caterpillar"
+   ],
+   "tags": [],
+   "watchFor": [
+    "Do not let the roots dry out",
+    "Too much sun can burn the leaves",
+    "Likes humid rooms like a bathroom"
+   ],
+   "inferred": [
+    "winter"
+   ],
+   "sources": [
+    "ncsu:adiantum-raddianum"
+   ],
+   "evidence": {
+    "light": "needs partial shade to shade but loses vitality in too much shade or full sun",
+    "water": "needs moist to wet soil and the roots should not be allowed to dry out",
+    "toxicity": "not stated"
+   }
+  },
+  {
+   "id": "asplenium-nidus",
+   "latin": "Asplenium nidus",
+   "common": [
+    "bird's nest fern",
+    "birds nest fern",
+    "nest fern"
+   ],
+   "ru": [
+    "асплениум",
+    "асплениум гнездовой",
+    "птичье гнездо"
+   ],
+   "light": {
+    "best": "bright",
+    "min": "medium",
+    "max": "bright",
+    "note": "Bright light or light shade, like a north window. Too much sun turns it yellow."
+   },
+   "water": {
+    "rule": "keep_moist",
+    "winter": "some",
+    "note": "Keep soil moist. It does not like to dry out."
+   },
+   "humidity": "high",
+   "coldLimitC": 4,
+   "temperature": "16–21 °C",
+   "toxicity": {
+    "pets": "unknown",
+    "note": "The page gives no poison information."
+   },
+   "pests": [
+    "slugs",
+    "snails",
+    "scale",
+    "mealybugs",
+    "bacterial leaf disease",
+    "leaf nematodes"
+   ],
+   "tags": [],
+   "watchFor": [
+    "Too much sun can turn leaves yellow or stop growth",
+    "Leaves are fragile, handle gently",
+    "A pebble tray with water may be needed for humidity"
+   ],
+   "inferred": [
+    "winter"
+   ],
+   "sources": [
+    "ncsu:asplenium-nidus"
+   ],
+   "evidence": {
+    "light": "Bright light or light shade, such as a north-facing window, is suitable.",
+    "water": "This plant does not tolerate dry conditions; does best in rich, moist, porous soil",
+    "toxicity": "not stated"
+   }
+  },
+  {
+   "id": "aspidistra-elatior",
+   "latin": "Aspidistra elatior",
+   "common": [
+    "cast iron plant",
+    "iron plant",
+    "bar room plant",
+    "barroom plant",
+    "haran",
+    "variegated cast iron plant"
+   ],
+   "ru": [
+    "аспидистра",
+    "чугунное растение"
+   ],
+   "light": {
+    "best": "medium",
+    "min": "low",
+    "max": "bright",
+    "note": "Shade or low light is fine. Keep out of direct sun."
+   },
+   "water": {
+    "rule": "top_inch_dry",
+    "winter": "some",
+    "note": "Water regularly spring to autumn. Water less in winter."
+   },
+   "toxicity": {
+    "pets": "none",
+    "note": "Non-toxic for cats and dogs."
+   },
+   "pests": [],
+   "tags": [],
+   "watchFor": [
+    "Direct sun can harm the leaves"
+   ],
+   "inferred": [
+    "water"
+   ],
+   "sources": [
+    "ncsu:aspidistra-elatior"
+   ],
+   "evidence": {
+    "light": "partial to full shade and are intolerant of direct sun",
+    "water": "Water regularly spring to autumn, during droughts, sparingly in winter.",
+    "toxicity": "non-toxic for cats, non-toxic for dogs, pet friendly"
+   }
+  },
+  {
+   "id": "asparagus-setaceus",
+   "latin": "Asparagus setaceus",
+   "common": [
+    "asparagus fern",
+    "climbing asparagus",
+    "common asparagus fern",
+    "feathered asparagus fern",
+    "ferny asparagus",
+    "lace fern",
+    "plumosa fern"
+   ],
+   "ru": [
+    "аспарагус перистый",
+    "аспарагус"
+   ],
+   "light": {
+    "best": "bright",
+    "min": "medium",
+    "max": "bright",
+    "note": "Bright light without direct sun."
+   },
+   "water": {
+    "rule": "top_inch_dry",
+    "winter": "some",
+    "note": "Water regularly spring to autumn. Water less in winter. Too much water rots the roots."
+   },
+   "humidity": "high",
+   "coldLimitC": 13,
+   "temperature": "13–21 °C",
+   "toxicity": {
+    "pets": "medium",
+    "note": "Harmful to cats and dogs."
+   },
+   "pests": [
+    "slugs",
+    "mealybugs",
+    "spider mites",
+    "aphids"
+   ],
+   "tags": [],
+   "watchFor": [
+    "Roots rot if watered too much",
+    "Strong light can harm it",
+    "Needs humid air, use a pebble tray or humidifier"
+   ],
+   "inferred": [
+    "water"
+   ],
+   "sources": [
+    "ncsu:asparagus-setaceus"
+   ],
+   "evidence": {
+    "light": "Dappled Sunlight; Partial Shade; intolerant of high light intensity",
+    "water": "regular watering in spring to autumn and sparingly in winter",
+    "toxicity": "Poison Severity: Medium; Poison Toxic Principle: Sapogenins; problem for cats, problem for dogs"
+   }
+  },
+  {
+   "id": "asparagus-densiflorus-sprengeri-group",
+   "latin": "Asparagus densiflorus Sprengeri Group",
+   "common": [
+    "sprengeri fern",
+    "asparagus fern",
+    "emerald fern",
+    "emerald feather",
+    "lace fern",
+    "racemose asparagus"
+   ],
+   "ru": [
+    "аспарагус шпренгера",
+    "аспарагус густоцветковый",
+    "аспарагус"
+   ],
+   "light": {
+    "best": "bright",
+    "min": "low",
+    "max": "bright",
+    "note": "Bright light without direct sun. In deep shade it grows but turns pale."
+   },
+   "water": {
+    "rule": "top_inch_dry",
+    "winter": "some",
+    "note": "Water regularly spring to autumn. Water less in winter. Does not like wet soil."
+   },
+   "toxicity": {
+    "pets": "low",
+    "note": "Harmful to cats and dogs."
+   },
+   "pests": [
+    "mites",
+    "slugs",
+    "aphids",
+    "mealybugs"
+   ],
+   "tags": [
+    "afternoon_sun_burns"
+   ],
+   "watchFor": [
+    "Does not like wet soil",
+    "Watch for leaf spot and root rot",
+    "Afternoon sun can turn leaves yellow"
+   ],
+   "inferred": [
+    "water"
+   ],
+   "sources": [
+    "ncsu:asparagus-densiflorus-sprengeri-group"
+   ],
+   "evidence": {
+    "light": "It is intolerant of direct sunlight and wet soils.",
+    "water": "regular watering in spring to autumn and sparingly in winter",
+    "toxicity": "Poison Severity: Low; Poison Toxic Principle: Unknown; problem for cats, problem for dogs"
+   }
+  },
+  {
+   "id": "phlebodium-aureum",
+   "latin": "Phlebodium aureum",
+   "common": [
+    "blue star fern",
+    "cabbage palm fern",
+    "golden polypody",
+    "gold foot fern",
+    "hare foot fern",
+    "rabbits foot fern"
+   ],
+   "ru": [
+    "флебодиум",
+    "полиподиум"
+   ],
+   "light": {
+    "best": "medium",
+    "min": "low",
+    "max": "bright",
+    "note": "Light shade is best. Avoid strong sun."
+   },
+   "water": {
+    "rule": "dry_between",
+    "winter": "some",
+    "note": "Keep soil lightly moist, never soggy. It can handle drying out between waterings."
+   },
+   "humidity": "high",
+   "toxicity": {
+    "pets": "unknown",
+    "note": "The page gives no poison information."
+   },
+   "pests": [
+    "spider mites",
+    "thrips",
+    "fern caterpillar",
+    "fungus gnats"
+   ],
+   "tags": [],
+   "watchFor": [
+    "Brown leaves usually mean the air is too dry",
+    "Curling leaves can mean dry air or too little water",
+    "Too much water can rot the crown and roots"
+   ],
+   "inferred": [
+    "winter"
+   ],
+   "sources": [
+    "ncsu:phlebodium-aureum"
+   ],
+   "evidence": {
+    "light": "Dappled Sunlight, Deep shade, Partial Shade; ideal conditions include partial sun",
+    "water": "tolerates drying out between waterings; moist but not soggy (paraphrase)",
+    "toxicity": "not stated"
+   }
+  },
+  {
+   "id": "davallia-fejeensis",
+   "latin": "Davallia fejeensis",
+   "common": [
+    "rabbits foot fern",
+    "dainty rabbits-foot fern",
+    "fijian hare's foot fern",
+    "lacy hare's foot",
+    "lacy paw"
+   ],
+   "ru": [
+    "даваллия",
+    "заячья лапка"
+   ],
+   "light": {
+    "best": "bright",
+    "min": "medium",
+    "max": "bright",
+    "note": "Good indirect light."
+   },
+   "water": {
+    "rule": "top_inch_dry",
+    "winter": "some",
+    "note": "Keep soil moist, but let the top 1 cm dry before watering."
+   },
+   "humidity": "medium",
+   "coldLimitC": 13,
+   "temperature": "above 13 °C",
+   "toxicity": {
+    "pets": "none",
+    "note": "Non-toxic for cats and dogs."
+   },
+   "pests": [
+    "spider mites",
+    "mealybugs",
+    "scale"
+   ],
+   "tags": [],
+   "watchFor": [
+    "Does not like cold",
+    "Looks better in humid air"
+   ],
+   "inferred": [
+    "winter"
+   ],
+   "sources": [
+    "ncsu:davallia-fejeensis"
+   ],
+   "evidence": {
+    "light": "good indirect lighting",
+    "water": "Water enough to keep the potting mixture moist but allow the top 1/2 inch to dry out between waterings.",
+    "toxicity": "non-toxic for cats, non-toxic for dogs"
+   }
+  },
+  {
+   "id": "maranta-leuconeura",
+   "latin": "Maranta leuconeura",
+   "common": [
+    "prayer plant",
+    "herringbone plant",
+    "cathedral windows",
+    "rabbit tracks",
+    "red-veined prayer plant"
+   ],
+   "ru": [
+    "маранта",
+    "молитвенное растение"
+   ],
+   "light": {
+    "best": "bright",
+    "min": "low",
+    "max": "bright",
+    "note": "Bright indirect light. Too much sun fades the leaf colors."
+   },
+   "water": {
+    "rule": "keep_moist",
+    "winter": "some",
+    "note": "Keep soil evenly moist in the growing season. In winter let it dry a little more."
+   },
+   "humidity": "high",
+   "toxicity": {
+    "pets": "unknown",
+    "note": "The page gives no poison information."
+   },
+   "pests": [
+    "spider mites",
+    "mealybugs"
+   ],
+   "tags": [
+    "draft_sensitive"
+   ],
+   "watchFor": [
+    "Too much sun fades the leaf colors",
+    "Does not like cold or cold drafts",
+    "Roots can rot in soil that does not drain"
+   ],
+   "inferred": [],
+   "sources": [
+    "ncsu:maranta-leuconeura"
+   ],
+   "evidence": {
+    "light": "place in bright, indirect light",
+    "water": "evenly moist throughout the growing season; in winter allow soil to dry (paraphrase)",
+    "toxicity": "not stated"
+   }
+  },
+  {
+   "id": "ctenanthe-lubbersiana",
+   "latin": "Ctenanthe lubbersiana",
+   "common": [
+    "never-never plant",
+    "bamburanta",
+    "ctenanthe"
+   ],
+   "ru": [
+    "ктенанте",
+    "ктенанта"
+   ],
+   "light": {
+    "best": "bright",
+    "min": "bright",
+    "max": "bright",
+    "note": "Bright indirect light."
+   },
+   "water": {
+    "rule": "top_inch_dry",
+    "winter": "some",
+    "note": "Water when the top 2–3 cm of soil feel dry."
+   },
+   "humidity": "high",
+   "coldLimitC": 16,
+   "temperature": "16–29 °C",
+   "toxicity": {
+    "pets": "unknown",
+    "note": "The page gives no poison information."
+   },
+   "pests": [
+    "mealybugs",
+    "spider mites",
+    "aphids"
+   ],
+   "tags": [],
+   "watchFor": [
+    "Does not like temperatures below 16 °C",
+    "Needs medium to high humidity"
+   ],
+   "inferred": [
+    "winter"
+   ],
+   "sources": [
+    "ncsu:ctenanthe-lubbersiana"
+   ],
+   "evidence": {
+    "light": "bright, indirect light",
+    "water": "watered when the top inch of the soil feels dry",
+    "toxicity": "not stated"
+   }
+  },
+  {
+   "id": "hypoestes-phyllostachya",
+   "latin": "Hypoestes phyllostachya",
+   "common": [
+    "polka dot plant",
+    "freckle face",
+    "measles plant",
+    "pink splash",
+    "flamingo plant"
+   ],
+   "ru": [
+    "гипоэстес"
+   ],
+   "light": {
+    "best": "bright",
+    "min": "medium",
+    "max": "bright",
+    "note": "Bright filtered light for the best color. Strong direct sun curls the leaves."
+   },
+   "water": {
+    "rule": "top_inch_dry",
+    "winter": "some",
+    "note": "Water when the top of the soil feels dry. Too much water rots the roots."
+   },
+   "toxicity": {
+    "pets": "none",
+    "note": "Non-toxic for cats and dogs."
+   },
+   "pests": [
+    "aphids",
+    "mealybugs",
+    "whiteflies"
+   ],
+   "tags": [
+    "variegation_needs_light"
+   ],
+   "watchFor": [
+    "Too much direct sun makes leaves crinkle and curl",
+    "Needs bright light to keep its color",
+    "Root rot and powdery mildew can happen"
+   ],
+   "inferred": [
+    "water",
+    "winter"
+   ],
+   "sources": [
+    "ncsu:hypoestes-phyllostachya"
+   ],
+   "evidence": {
+    "light": "bright, filtered lighting",
+    "water": "not stated",
+    "toxicity": "non-toxic for cats, non-toxic for dogs"
+   }
+  },
+  {
+   "id": "pilea-cadierei",
+   "latin": "Pilea cadierei",
+   "common": [
+    "aluminum plant",
+    "watermelon pilea",
+    "watermelon plant"
+   ],
+   "ru": [
+    "пилея кадье",
+    "пилея"
+   ],
+   "light": {
+    "best": "bright",
+    "min": "low",
+    "max": "bright",
+    "note": "Bright indirect light. Avoid full sun."
+   },
+   "water": {
+    "rule": "top_inch_dry",
+    "winter": "some",
+    "note": "Water moderately in spring and summer. Water less from fall to late winter."
+   },
+   "humidity": "high",
+   "toxicity": {
+    "pets": "none",
+    "note": "Tagged non-toxic for cats and dogs, but the page also has a 'poisonous' tag."
+   },
+   "pests": [
+    "mealybugs",
+    "scale",
+    "aphids",
+    "spider mites"
+   ],
+   "tags": [],
+   "watchFor": [
+    "Roots rot with too much water or poor drainage",
+    "Powdery mildew in damp, still air"
+   ],
+   "inferred": [
+    "water"
+   ],
+   "sources": [
+    "ncsu:pilea-cadierei"
+   ],
+   "evidence": {
+    "light": "bright, indirect light; avoid full sun (paraphrase)",
+    "water": "water moderately during the growing season and reduce from fall through late winter (paraphrase)",
+    "toxicity": "non-toxic for cats, non-toxic for dogs (page also tagged poisonous)"
+   }
+  },
+  {
+   "id": "pilea-involucrata",
+   "latin": "Pilea involucrata",
+   "common": [
+    "friendship plant",
+    "panamiga"
+   ],
+   "ru": [
+    "пилея обёрточная",
+    "пилея"
+   ],
+   "light": {
+    "best": "bright",
+    "min": "medium",
+    "max": "bright",
+    "note": "Bright indirect light."
+   },
+   "water": {
+    "rule": "top_inch_dry",
+    "winter": "some",
+    "note": "Water moderately in spring and summer. Water less from fall to late winter."
+   },
+   "humidity": "high",
+   "toxicity": {
+    "pets": "none",
+    "note": "Non-toxic for cats and dogs."
+   },
+   "pests": [
+    "mealybugs",
+    "spider mites",
+    "aphids"
+   ],
+   "tags": [],
+   "watchFor": [
+    "Leaf spot and stem rot can happen",
+    "Likes warm, humid air"
+   ],
+   "inferred": [
+    "water"
+   ],
+   "sources": [
+    "ncsu:pilea-involucrata"
+   ],
+   "evidence": {
+    "light": "grow indoors in bright indirect light (paraphrase)",
+    "water": "water moderately during the growing season and less from fall through late winter (paraphrase)",
+    "toxicity": "non-toxic for cats, non-toxic for dogs, pet friendly"
+   }
+  },
+  {
+   "id": "fittonia-albivenis",
+   "latin": "Fittonia albivenis",
+   "common": [
+    "nerve plant",
+    "mosaic plant",
+    "jewel plant",
+    "silver fittonia",
+    "silver nerve",
+    "silver nerve plant",
+    "silver threads"
+   ],
+   "ru": [
+    "фиттония"
+   ],
+   "light": {
+    "best": "bright",
+    "min": "medium",
+    "max": "bright",
+    "note": "Bright to medium light, no direct sun. Grows well under lamps."
+   },
+   "water": {
+    "rule": "keep_moist",
+    "winter": "some",
+    "note": "About twice a week. It droops a lot when dry but comes back after water."
+   },
+   "humidity": "medium",
+   "toxicity": {
+    "pets": "none",
+    "note": "Non-toxic for cats and dogs."
+   },
+   "pests": [
+    "mealybugs",
+    "scale",
+    "spider mites",
+    "slugs"
+   ],
+   "tags": [
+    "wilts_when_dry",
+    "draft_sensitive"
+   ],
+   "watchFor": [
+    "Leaves dry up and fall in dry air, drafts or direct sun",
+    "Yellow leaves can mean too much water",
+    "Too much water rots the roots",
+    "Very humid air can make leaves wither"
+   ],
+   "inferred": [
+    "winter"
+   ],
+   "sources": [
+    "ncsu:fittonia-albivenis"
+   ],
+   "evidence": {
+    "light": "thrives in bright to medium light",
+    "water": "Recommend watering two times a week; will dramatically wilt but it comes back after getting a drink",
+    "toxicity": "non-toxic for cats, non-toxic for dogs"
+   }
+  },
+  {
+   "id": "streptocarpus",
+   "latin": "Streptocarpus",
+   "common": [
+    "cape primrose",
+    "streptocarpus"
+   ],
+   "ru": [
+    "стрептокарпус"
+   ],
+   "light": {
+    "best": "bright",
+    "min": "low",
+    "max": "bright",
+    "note": "Bright to medium light. Avoid direct afternoon sun."
+   },
+   "water": {
+    "rule": "dry_between",
+    "winter": "some",
+    "note": "Water well, then let it dry before the next watering. Water less in winter."
+   },
+   "humidity": "high",
+   "toxicity": {
+    "pets": "none",
+    "note": "Non-toxic for cats and dogs."
+   },
+   "pests": [
+    "aphids",
+    "mealybugs",
+    "thrips"
+   ],
+   "tags": [
+    "afternoon_sun_burns"
+   ],
+   "watchFor": [
+    "Brown leaf edges can mean too much water",
+    "Wet roots can rot",
+    "Gray mold can happen",
+    "Too much fertilizer browns the leaves",
+    "Do not let the pot stand in water"
+   ],
+   "inferred": [],
+   "sources": [
+    "ncsu:streptocarpus"
+   ],
+   "evidence": {
+    "light": "Deep shade; Partial Shade; bright to moderate light, avoid direct afternoon sun (paraphrase)",
+    "water": "water thoroughly and let dry out between waterings; reduce in winter (paraphrase)",
+    "toxicity": "non-toxic for cats, non-toxic for dogs, pet friendly"
+   }
+  },
+  {
+   "id": "caladium-bicolor",
+   "latin": "Caladium bicolor",
+   "common": [
+    "caladium",
+    "angel wings",
+    "elephant's ears",
+    "fancy-leaved caladium"
+   ],
+   "ru": [
+    "каладиум"
+   ],
+   "light": {
+    "best": "medium",
+    "min": "low",
+    "max": "medium",
+    "note": "Light shade to full shade."
+   },
+   "water": {
+    "rule": "keep_moist",
+    "winter": "strong",
+    "note": "Keep soil moist, mostly in summer. It rests in winter; keep tubers dry."
+   },
+   "toxicity": {
+    "pets": "medium",
+    "note": "Harmful to cats and dogs (calcium oxalate)."
+   },
+   "pests": [
+    "slugs",
+    "snails"
+   ],
+   "tags": [],
+   "watchFor": [
+    "Leaves are fragile and break easily",
+    "Store resting tubers dry and above 7 °C"
+   ],
+   "inferred": [],
+   "sources": [
+    "ncsu:caladium-bicolor"
+   ],
+   "evidence": {
+    "light": "Plant in partial shade to full; tolerates deep shade",
+    "water": "Keep soils moist, especially throughout the summer; store tubers in a dry location at 45 F or warmer",
+    "toxicity": "Poison Severity: Medium; Calcium oxalate crystals and unidentified compounds; problem for cats, problem for dogs"
+   }
+  },
+  {
+   "id": "colocasia-esculenta",
+   "latin": "Colocasia esculenta",
+   "common": [
+    "elephant ears",
+    "taro",
+    "green taro",
+    "dasheen",
+    "malanga"
+   ],
+   "ru": [
+    "колоказия",
+    "таро"
+   ],
+   "light": {
+    "best": "bright",
+    "min": "medium",
+    "max": "direct",
+    "note": "Grows best in light shade or filtered sun."
+   },
+   "water": {
+    "rule": "keep_moist",
+    "winter": "some",
+    "note": "Keep soil moist. Do not let it dry out."
+   },
+   "toxicity": {
+    "pets": "medium",
+    "note": "Harmful to cats and dogs (calcium oxalate)."
+   },
+   "pests": [],
+   "tags": [],
+   "watchFor": [
+    "Do not let the soil dry out"
+   ],
+   "inferred": [
+    "winter"
+   ],
+   "sources": [
+    "ncsu:colocasia-esculenta"
+   ],
+   "evidence": {
+    "light": "grows best in part shade or filtered sun",
+    "water": "It should not be allowed to dry out",
+    "toxicity": "Poison Severity: Medium; Calcium oxalate crystals; problem for cats, problem for dogs"
+   }
+  },
+  {
+   "id": "epipremnum-pinnatum",
+   "latin": "Epipremnum pinnatum",
+   "common": [
+    "Cebu Blue",
+    "Dragon-Tail Plant",
+    "Centipede Tongavine",
+    "Silver Vine",
+    "Taro Vine"
+   ],
+   "ru": [
+    "эпипремнум перистый",
+    "эпипремнум себу блю",
+    "сциндапсус"
+   ],
+   "light": {
+    "best": "bright",
+    "min": "medium",
+    "max": "bright",
+    "note": "Likes bright light without direct sun. A few hours of sun is OK."
+   },
+   "water": {
+    "rule": "top_inch_dry",
+    "winter": "some",
+    "note": "Likes moist, well-drained soil. Water when the top 2-3 cm is dry; never leave it soggy."
+   },
+   "humidity": "medium",
+   "toxicity": {
+    "pets": "medium",
+    "note": "Poisonous if eaten: mouth pain, drooling, vomiting in cats and dogs."
+   },
+   "pests": [
+    "mealybugs",
+    "scale",
+    "thrips",
+    "spider mites"
+   ],
+   "tags": [
+    "draft_sensitive"
+   ],
+   "watchFor": [
+    "Too much water leads to root rot",
+    "Keep away from drafts and cold air"
+   ],
+   "inferred": [
+    "winter",
+    "water"
+   ],
+   "sources": [
+    "ncsu:epipremnum-pinnatum"
+   ],
+   "evidence": {
+    "light": "Partial Shade ... prefers bright, indirect light",
+    "water": "soil should be moist and well-drained",
+    "toxicity": "Poison Severity: Medium; calcium oxalate crystals"
+   }
+  },
+  {
+   "id": "philodendron-bipinnatifidum",
+   "latin": "Philodendron bipinnatifidum",
+   "common": [
+    "Tree Philodendron",
+    "Split Leaf Philodendron",
+    "Lacy Tree Philodendron",
+    "Horsehead Philodendron"
+   ],
+   "ru": [
+    "филодендрон селлоум",
+    "филодендрон дваждыперистый"
+   ],
+   "light": {
+    "best": "bright",
+    "min": "low",
+    "max": "bright",
+    "note": "Best in bright light. Survives low light but leaves get smaller with fewer cuts."
+   },
+   "water": {
+    "rule": "top_inch_dry",
+    "winter": "some",
+    "note": "Likes moist, well-drained soil. Water when the top 2-3 cm is dry; never leave it soggy."
+   },
+   "humidity": "medium",
+   "coldLimitC": 16,
+   "toxicity": {
+    "pets": "low",
+    "note": "Mild poison: mouth pain, swelling, drooling. Sap can irritate skin."
+   },
+   "pests": [
+    "aphids",
+    "mealybugs",
+    "scale",
+    "thrips",
+    "spider mites"
+   ],
+   "tags": [],
+   "watchFor": [
+    "Does not tolerate drought",
+    "Full sun can scorch leaves",
+    "Root rot in soggy soil",
+    "Flush soil now and then to remove salt build-up"
+   ],
+   "inferred": [
+    "winter",
+    "water"
+   ],
+   "sources": [
+    "ncsu:philodendron-bipinnatifidum"
+   ],
+   "evidence": {
+    "light": "prefers high light and moderate humidity but tolerates low light conditions",
+    "water": "moist, well-drained soil",
+    "toxicity": "Poison Severity: Low; calcium oxalate crystals"
+   }
+  },
+  {
+   "id": "philodendron-birkin",
+   "latin": "Philodendron 'Birkin'",
+   "common": [
+    "Birkin Philodendron",
+    "White Wave"
+   ],
+   "ru": [
+    "филодендрон биркин"
+   ],
+   "light": {
+    "best": "bright",
+    "min": "bright",
+    "max": "bright",
+    "note": "Bright filtered light. Too much sun burns leaves; too little loses the white stripes."
+   },
+   "water": {
+    "rule": "top_inch_dry",
+    "winter": "some",
+    "note": "Likes moist, well-drained soil. Water when the top 2-3 cm is dry; never leave it soggy."
+   },
+   "humidity": "medium",
+   "temperature": "18–29 °C",
+   "toxicity": {
+    "pets": "low",
+    "note": "Mild poison: mouth pain, swelling, drooling. Sap can irritate skin."
+   },
+   "pests": [
+    "spider mites",
+    "mealybugs",
+    "aphids",
+    "scale"
+   ],
+   "tags": [
+    "variegation_needs_light",
+    "draft_sensitive"
+   ],
+   "watchFor": [
+    "Brown leaf tips mean the air is too dry",
+    "Low light makes it lose its white stripes and get leggy",
+    "Wet leaves can get leaf spots",
+    "Keep away from cold drafts"
+   ],
+   "inferred": [
+    "winter",
+    "water"
+   ],
+   "sources": [
+    "ncsu:philodendron-birkin"
+   ],
+   "evidence": {
+    "light": "Dappled Sunlight ... prefers bright, filtered sunlight",
+    "water": "thrives in moist, well-drained soil",
+    "toxicity": "Poison Severity: Low; calcium oxalate crystals"
+   }
+  },
+  {
+   "id": "philodendron-erubescens",
+   "latin": "Philodendron erubescens",
+   "common": [
+    "Blushing Philodendron",
+    "Red-Leaf Philodendron"
+   ],
+   "ru": [
+    "филодендрон краснеющий",
+    "филодендрон эрубесценс"
+   ],
+   "light": {
+    "best": "medium",
+    "min": "medium",
+    "max": "bright",
+    "note": "Likes part shade or soft light. Keep out of direct sun."
+   },
+   "water": {
+    "rule": "top_inch_dry",
+    "winter": "some",
+    "note": "Likes moist, well-drained soil. Water when the top 2-3 cm is dry; never leave it soggy."
+   },
+   "humidity": "high",
+   "temperature": "18–29 °C",
+   "toxicity": {
+    "pets": "low",
+    "note": "Mild poison: mouth and stomach irritation. Sap can irritate skin."
+   },
+   "pests": [
+    "spider mites",
+    "mealybugs",
+    "aphids",
+    "scale"
+   ],
+   "tags": [
+    "draft_sensitive"
+   ],
+   "watchFor": [
+    "Overwatering causes root rot",
+    "Water at the base to avoid leaf spots",
+    "Protect from cold drafts"
+   ],
+   "inferred": [
+    "winter",
+    "water"
+   ],
+   "sources": [
+    "ncsu:philodendron-erubescens"
+   ],
+   "evidence": {
+    "light": "Dappled Sunlight; Partial Shade ... Direct sunlight should also be avoided",
+    "water": "moist, well-drained soil rich in organic matter",
+    "toxicity": "Poison Severity: Low; Calcium oxalate crystals"
+   }
+  },
+  {
+   "id": "philodendron-xanadu",
+   "latin": "Philodendron xanadu",
+   "common": [
+    "Xanadu Philodendron",
+    "Winterbourn Philodendron"
+   ],
+   "ru": [
+    "филодендрон ксанаду"
+   ],
+   "light": {
+    "best": "bright",
+    "min": "medium",
+    "max": "direct",
+    "note": "Indoors it likes bright light without direct sun."
+   },
+   "water": {
+    "rule": "top_inch_dry",
+    "winter": "some",
+    "note": "Likes moist, well-drained soil. Water when the top 2-3 cm is dry; never leave it soggy."
+   },
+   "humidity": "medium",
+   "temperature": "18–24 °C",
+   "toxicity": {
+    "pets": "low",
+    "note": "Mild poison: lip, tongue and mouth swelling, drooling. Sap can irritate skin."
+   },
+   "pests": [
+    "aphids",
+    "mealybugs",
+    "scale",
+    "thrips",
+    "spider mites"
+   ],
+   "tags": [],
+   "watchFor": [
+    "Yellow leaves mean too much water",
+    "Can get fungal leaf spots"
+   ],
+   "inferred": [
+    "winter",
+    "water"
+   ],
+   "sources": [
+    "ncsu:philodendron-xanadu"
+   ],
+   "evidence": {
+    "light": "Full sun; Partial Shade ... prefers bright but indirect light",
+    "water": "moist, rich, well-drained soils; Yellowing of the leaves will occur if overwatered",
+    "toxicity": "Poison Severity: Low; Calcium oxalate"
+   }
+  },
+  {
+   "id": "philodendron-hastatum",
+   "latin": "Philodendron hastatum",
+   "common": [
+    "Silver Sword Philodendron"
+   ],
+   "ru": [
+    "филодендрон хастатум",
+    "филодендрон серебряный меч",
+    "филодендрон копьевидный"
+   ],
+   "light": {
+    "best": "bright",
+    "min": "medium",
+    "max": "bright",
+    "note": "Bright light without direct sun. Direct sun scorches leaves."
+   },
+   "water": {
+    "rule": "top_inch_dry",
+    "winter": "some",
+    "note": "Likes moist, well-drained soil. Water when the top 2-3 cm is dry; never leave it soggy."
+   },
+   "humidity": "high",
+   "temperature": "18–29 °C",
+   "toxicity": {
+    "pets": "low",
+    "note": "Mild poison: mouth and stomach irritation. Sap can irritate skin."
+   },
+   "pests": [
+    "spider mites",
+    "mealybugs",
+    "aphids",
+    "scale"
+   ],
+   "tags": [
+    "draft_sensitive"
+   ],
+   "watchFor": [
+    "Direct sun scorches leaves",
+    "Overwatering causes root rot",
+    "Keep leaves dry when watering to avoid leaf spots",
+    "Avoid cold drafts and sudden temperature drops"
+   ],
+   "inferred": [
+    "winter",
+    "water"
+   ],
+   "sources": [
+    "ncsu:philodendron-hastatum"
+   ],
+   "evidence": {
+    "light": "Partial Shade ... prefers bright, indirect sunlight. Avoid direct sunlight",
+    "water": "moist, well-drained, rich soil",
+    "toxicity": "Poison Severity: Low; Calcium oxalate crystals"
+   }
+  },
+  {
+   "id": "anthurium-scherzerianum",
+   "latin": "Anthurium scherzerianum",
+   "common": [
+    "Flamingo Flower",
+    "Pigtail Plant",
+    "Tail Flower",
+    "Painted Tongue"
+   ],
+   "ru": [
+    "антуриум шерцера",
+    "антуриум",
+    "мужское счастье"
+   ],
+   "light": {
+    "best": "bright",
+    "min": "medium",
+    "max": "bright",
+    "note": "Medium to bright light without direct sun. Too little light means fewer flowers."
+   },
+   "water": {
+    "rule": "top_inch_dry",
+    "winter": "some",
+    "note": "Water when the soil surface feels dry."
+   },
+   "humidity": "high",
+   "coldLimitC": 16,
+   "temperature": "above 16 °C",
+   "toxicity": {
+    "pets": "low",
+    "note": "Mild poison: mouth swelling, drooling, vomiting. Sap can irritate skin and eyes."
+   },
+   "pests": [
+    "aphids",
+    "scale",
+    "mealybugs",
+    "thrips",
+    "fungus gnats"
+   ],
+   "tags": [],
+   "watchFor": [
+    "Overwatering causes root rot",
+    "Direct sun scorches leaves",
+    "Low light reduces flowering"
+   ],
+   "inferred": [
+    "winter"
+   ],
+   "sources": [
+    "ncsu:anthurium-scherzerianum"
+   ],
+   "evidence": {
+    "light": "Partial Shade ... prefers medium to high indirect light",
+    "water": "dry to the touch",
+    "toxicity": "Poison Severity: Low; insoluble calcium oxalates"
+   }
+  },
+  {
+   "id": "dracaena-fragrans",
+   "latin": "Dracaena fragrans",
+   "common": [
+    "Corn Plant",
+    "Janet Craig Plant",
+    "Striped Dracaena",
+    "Warneckii"
+   ],
+   "ru": [
+    "драцена душистая",
+    "драцена фрагранс",
+    "драцена массангеана"
+   ],
+   "light": {
+    "best": "bright",
+    "min": "low",
+    "max": "bright",
+    "note": "Bright to medium filtered light. Direct sun burns leaves; low light makes leaves narrow."
+   },
+   "water": {
+    "rule": "keep_moist",
+    "winter": "some",
+    "note": "Keep soil moist in the growing season. Water less in winter."
+   },
+   "humidity": "medium",
+   "coldLimitC": 10,
+   "temperature": "21–27 °C",
+   "toxicity": {
+    "pets": "low",
+    "note": "Poisonous if eaten by cats and dogs: vomiting, drooling, loss of appetite."
+   },
+   "pests": [
+    "thrips",
+    "mealybugs"
+   ],
+   "tags": [
+    "fluoride_sensitive"
+   ],
+   "watchFor": [
+    "Sensitive to fluoride and salt: brown leaves mean use non-fluoridated water and flush soil monthly",
+    "Leaf tips brown in dry air",
+    "Direct sun burns leaves"
+   ],
+   "inferred": [],
+   "sources": [
+    "ncsu:dracaena-fragrans"
+   ],
+   "evidence": {
+    "light": "Keep it in bright to moderate, filtered light",
+    "water": "Keep the soil moist during the growing season but cut back on the water in the winter",
+    "toxicity": "Poison Severity: Low; Saponin"
+   }
+  },
+  {
+   "id": "dracaena-sanderiana",
+   "latin": "Dracaena sanderiana",
+   "common": [
+    "Lucky Bamboo",
+    "Friendship Bamboo",
+    "Ribbon Plant",
+    "Water Bamboo"
+   ],
+   "ru": [
+    "драцена сандера",
+    "бамбук счастья",
+    "лаки бамбук"
+   ],
+   "light": {
+    "best": "bright",
+    "min": "low",
+    "max": "bright",
+    "note": "Bright light without direct sun, all year."
+   },
+   "water": {
+    "rule": "keep_moist",
+    "winter": "some",
+    "note": "Keep the mix moist, or grow in chlorine-free water changed weekly."
+   },
+   "humidity": "medium",
+   "toxicity": {
+    "pets": "low",
+    "note": "Poisonous to cats and dogs: vomiting, drooling, loss of appetite."
+   },
+   "pests": [
+    "mealybugs",
+    "spider mites",
+    "scale"
+   ],
+   "tags": [],
+   "watchFor": [
+    "Leaf tips brown in dry air",
+    "Overwatering causes yellow leaves and stem rot",
+    "If in water, change it weekly"
+   ],
+   "inferred": [
+    "winter"
+   ],
+   "sources": [
+    "ncsu:dracaena-sanderiana"
+   ],
+   "evidence": {
+    "light": "bright but indirect light indoors all year",
+    "water": "requires a moist potting mix, or it can be grown in chlorine-free water",
+    "toxicity": "Poison Severity: Low; Saponins"
+   }
+  },
+  {
+   "id": "dracaena-surculosa",
+   "latin": "Dracaena surculosa",
+   "common": [
+    "Gold Dust Dracaena",
+    "Spotted Dracaena",
+    "Florida Beauty"
+   ],
+   "ru": [
+    "драцена годсефа",
+    "драцена сурколоза"
+   ],
+   "light": {
+    "best": "bright",
+    "min": "low",
+    "max": "bright",
+    "note": "Bright light but not direct sun. Too much light browns leaves; too little fades the spots."
+   },
+   "water": {
+    "rule": "keep_moist",
+    "winter": "some",
+    "note": "Keep soil moist in the growing season. No standing water."
+   },
+   "humidity": "high",
+   "coldLimitC": 10,
+   "toxicity": {
+    "pets": "low",
+    "note": "Poisonous to cats and dogs: vomiting, drooling, loss of appetite."
+   },
+   "pests": [
+    "mealybugs",
+    "thrips",
+    "scale"
+   ],
+   "tags": [
+    "variegation_needs_light",
+    "draft_sensitive"
+   ],
+   "watchFor": [
+    "Standing water causes root rot",
+    "Low light fades the spots",
+    "Protect from drafts"
+   ],
+   "inferred": [
+    "winter"
+   ],
+   "sources": [
+    "ncsu:dracaena-surculosa"
+   ],
+   "evidence": {
+    "light": "needs bright but not direct light; Deep shade listed",
+    "water": "Keep the soil moist during the regular growing season",
+    "toxicity": "Poison Severity: Low; Saponins"
+   }
+  },
+  {
+   "id": "scindapsus-pictus",
+   "latin": "Scindapsus pictus",
+   "common": [
+    "Satin Pothos",
+    "Silver Pothos",
+    "Silk Pothos"
+   ],
+   "ru": [
+    "сциндапсус расписной",
+    "сциндапсус пиктус",
+    "сциндапсус"
+   ],
+   "light": {
+    "best": "bright",
+    "min": "medium",
+    "max": "bright",
+    "note": "Bright light without direct sun. Does not like cold air."
+   },
+   "water": {
+    "rule": "top_inch_dry",
+    "winter": "some",
+    "note": "Likes moist, well-drained soil. Water when the top 2-3 cm is dry; never leave it soggy."
+   },
+   "temperature": "18–29 °C",
+   "toxicity": {
+    "pets": "unknown",
+    "note": "Listed as poisonous to cats and dogs; how severe is not stated."
+   },
+   "pests": [
+    "scale",
+    "spider mites",
+    "mealybugs",
+    "thrips"
+   ],
+   "tags": [],
+   "watchFor": [
+    "Yellow leaves can mean too much water",
+    "Curling leaves can mean too little water",
+    "Root rot in wet soil"
+   ],
+   "inferred": [
+    "winter",
+    "water"
+   ],
+   "sources": [
+    "ncsu:scindapsus-pictus"
+   ],
+   "evidence": {
+    "light": "Partial Shade ... prefer bright indirect light",
+    "water": "keep the potting soil moist but well-drained",
+    "toxicity": "tagged poisonous, problem for cats, dogs; no severity given"
+   }
+  },
+  {
+   "id": "crassula-perforata",
+   "latin": "Crassula perforata",
+   "common": [
+    "String of Buttons",
+    "Necklace Vine",
+    "Pagoda Plant",
+    "Stacked Crassula"
+   ],
+   "ru": [
+    "крассула перфората",
+    "толстянка пронзённолистная"
+   ],
+   "light": {
+    "best": "direct",
+    "min": "medium",
+    "max": "direct",
+    "note": "Likes lots of sun; best color in full sun. Shield from harsh midday sun."
+   },
+   "water": {
+    "rule": "fully_dry",
+    "winter": "some",
+    "note": "Water well, then wait until soil is dry. Stores water in leaves."
+   },
+   "coldLimitC": 0,
+   "toxicity": {
+    "pets": "low",
+    "note": "Mild poison: drooling, stomach pain. Sap can irritate skin."
+   },
+   "pests": [
+    "mealybugs",
+    "vine weevils",
+    "aphids"
+   ],
+   "tags": [],
+   "watchFor": [
+    "Overwatering causes root rot",
+    "Too much sun can sunburn leaves",
+    "Shriveled leaves mean too little water"
+   ],
+   "inferred": [
+    "winter"
+   ],
+   "sources": [
+    "ncsu:crassula-perforata"
+   ],
+   "evidence": {
+    "light": "Full sun; Partial Shade ... full sun to partial shade",
+    "water": "soak-and-dry: wait until the soil is dry before watering again",
+    "toxicity": "Poison Severity: Low; pyrrolizidine alkaloids"
+   }
+  },
+  {
+   "id": "curio-rowleyanus",
+   "latin": "Curio rowleyanus",
+   "common": [
+    "String of Pearls",
+    "String of Beads",
+    "Rosary Vine",
+    "Necklace Plant"
+   ],
+   "ru": [
+    "крестовник роули",
+    "сенецио роули",
+    "зелёные бусы",
+    "нитка жемчуга"
+   ],
+   "light": {
+    "best": "bright",
+    "min": "medium",
+    "max": "bright",
+    "note": "Bright light without direct sun."
+   },
+   "water": {
+    "rule": "dry_between",
+    "winter": "some",
+    "note": "Let soil dry partly, but never fully. Soggy soil kills it."
+   },
+   "coldLimitC": 10,
+   "temperature": "21–27 °C summer, 10–16 °C winter",
+   "toxicity": {
+    "pets": "low",
+    "note": "Mild poison to pets and people: vomiting, diarrhea. Sap can irritate skin."
+   },
+   "pests": [
+    "aphids",
+    "whiteflies",
+    "fungus gnats",
+    "ants",
+    "mealybugs"
+   ],
+   "tags": [],
+   "watchFor": [
+    "Soggy soil causes root rot",
+    "Never let it dry out completely",
+    "Likes a cooler winter"
+   ],
+   "inferred": [
+    "winter"
+   ],
+   "sources": [
+    "ncsu:curio-rowleyanus"
+   ],
+   "evidence": {
+    "light": "Partial Shade ... bright, indirect sunlight",
+    "water": "Never allow your plant to completely dry out between watering",
+    "toxicity": "Poison Severity: Low; Pyrrolizideine alkaloid"
+   }
+  },
+  {
+   "id": "curio-radicans",
+   "latin": "Curio radicans",
+   "common": [
+    "String of Bananas",
+    "String of Fishhooks",
+    "Banana Vine",
+    "Creeping Berry"
+   ],
+   "ru": [
+    "крестовник радиканс",
+    "сенецио радиканс",
+    "сенецио бананы"
+   ],
+   "light": {
+    "best": "bright",
+    "min": "medium",
+    "max": "bright",
+    "note": "Bright filtered light on the whole plant. Not for full sun."
+   },
+   "water": {
+    "rule": "dry_between",
+    "winter": "some",
+    "note": "Water only when the top half of the soil is dry."
+   },
+   "toxicity": {
+    "pets": "low",
+    "note": "Poisonous if eaten: nausea, vomiting; large amounts can harm the liver. Sap can irritate skin."
+   },
+   "pests": [
+    "aphids",
+    "mealybugs",
+    "scale",
+    "spider mites"
+   ],
+   "tags": [],
+   "watchFor": [
+    "Overwatering causes root rot",
+    "Brown or reddish leaves usually mean sunburn"
+   ],
+   "inferred": [
+    "winter"
+   ],
+   "sources": [
+    "ncsu:curio-radicans"
+   ],
+   "evidence": {
+    "light": "Partial Shade ... filtered bright sunlight",
+    "water": "Water only when the top half of the soil feels dry",
+    "toxicity": "Poison Severity: Low; pyrrolizidine alkaloids"
+   }
+  },
+  {
+   "id": "ceropegia-woodii",
+   "latin": "Ceropegia woodii",
+   "common": [
+    "String of Hearts",
+    "Chain of Hearts",
+    "Rosary Vine",
+    "Sweetheart Vine"
+   ],
+   "ru": [
+    "церопегия вуда",
+    "церопегия",
+    "цепочка сердец"
+   ],
+   "light": {
+    "best": "bright",
+    "min": "bright",
+    "max": "bright",
+    "note": "Bright light without direct sun. Too much sun scorches leaves."
+   },
+   "water": {
+    "rule": "fully_dry",
+    "winter": "strong",
+    "note": "Let soil dry out fully. Water even less in winter rest."
+   },
+   "toxicity": {
+    "pets": "unknown",
+    "note": "Not stated on the source page."
+   },
+   "pests": [
+    "aphids",
+    "mealybugs",
+    "scale"
+   ],
+   "tags": [],
+   "watchFor": [
+    "Overwatering causes root rot and yellow leaves",
+    "Wilted leaves mean too little water",
+    "Too much sun scorches leaves"
+   ],
+   "inferred": [],
+   "sources": [
+    "ncsu:ceropegia-woodii"
+   ],
+   "evidence": {
+    "light": "Dappled Sunlight ... bright, indirect sunlight",
+    "water": "allowed to dry out completely between waterings; in winter watering should be reduced even further",
+    "toxicity": "not stated"
+   }
+  },
+  {
+   "id": "kalanchoe-blossfeldiana",
+   "latin": "Kalanchoe blossfeldiana",
+   "common": [
+    "Christmas kalanchoe",
+    "florist kalanchoe",
+    "flaming Katy"
+   ],
+   "ru": [
+    "каланхоэ",
+    "каланхоэ блоссфельда"
+   ],
+   "light": {
+    "best": "bright",
+    "min": "medium",
+    "max": "bright",
+    "note": "Bright light without hot afternoon sun. Needs 6 to 8 hours of bright light to flower."
+   },
+   "water": {
+    "rule": "dry_between",
+    "winter": "some",
+    "note": "Let the soil dry, then water deeply."
+   },
+   "coldLimitC": 7,
+   "temperature": "16–21 °C",
+   "toxicity": {
+    "pets": "medium",
+    "note": "Toxic to cats and dogs; can be fatal if eaten."
+   },
+   "pests": [
+    "aphids",
+    "mealybugs",
+    "spider mites"
+   ],
+   "tags": [
+    "afternoon_sun_burns"
+   ],
+   "watchFor": [
+    "Long direct sun can burn the leaves",
+    "Too much water causes root and stem rot",
+    "Powdery mildew; give good air flow"
+   ],
+   "inferred": [
+    "winter"
+   ],
+   "sources": [
+    "ncsu:kalanchoe-blossfeldiana"
+   ],
+   "evidence": {
+    "light": "Partial Shade (Direct sunlight only part of the day, 2-6 hours); bright indirect sunlight or partial shade",
+    "water": "dry out between waterings and then water them deeply",
+    "toxicity": "Poison Severity: Medium; Poison Toxic Principle: Bufadienolides; problem for cats, problem for dogs"
+   }
+  },
+  {
+   "id": "kalanchoe-tomentosa",
+   "latin": "Kalanchoe tomentosa",
+   "common": [
+    "panda plant",
+    "pussy ears",
+    "teddy bear cactus",
+    "plush plant"
+   ],
+   "ru": [
+    "каланхоэ войлочное",
+    "каланхоэ томентоза",
+    "кошачьи ушки"
+   ],
+   "light": {
+    "best": "bright",
+    "min": "medium",
+    "max": "direct",
+    "note": "Bright light for at least 6 hours a day. Too little light makes it stretch."
+   },
+   "water": {
+    "rule": "dry_between",
+    "winter": "some",
+    "note": "Let the soil dry out between waterings."
+   },
+   "humidity": "low",
+   "temperature": "16–24 °C",
+   "toxicity": {
+    "pets": "medium",
+    "note": "Toxic to cats, dogs and children if eaten."
+   },
+   "pests": [
+    "mealybugs",
+    "spider mites"
+   ],
+   "tags": [],
+   "watchFor": [
+    "Yellow or soft leaves mean too much water",
+    "Wrinkled leaves mean too little water",
+    "Long thin stems mean too little light"
+   ],
+   "inferred": [
+    "winter"
+   ],
+   "sources": [
+    "ncsu:kalanchoe-tomentosa"
+   ],
+   "evidence": {
+    "light": "prefers bright, indirect sunlight for at least 6 hours per day; Full sun; Partial Shade",
+    "water": "The soil should be allowed to dry out between waterings.",
+    "toxicity": "Poison Severity: Medium; Bufadienolides; problem for cats, problem for dogs"
+   }
+  },
+  {
+   "id": "kalanchoe-daigremontiana",
+   "latin": "Kalanchoe daigremontiana",
+   "common": [
+    "mother of thousands",
+    "devil's backbone",
+    "alligator plant",
+    "Mexican hat plant"
+   ],
+   "ru": [
+    "каланхоэ дегремона",
+    "бриофиллум",
+    "каланхоэ живородящее"
+   ],
+   "light": {
+    "best": "bright",
+    "min": "medium",
+    "max": "direct",
+    "note": "Bright light. Some direct sun is fine, but avoid hot midday sun."
+   },
+   "water": {
+    "rule": "dry_between",
+    "winter": "some",
+    "note": "Water little. Let the soil dry between waterings; water less when it rests."
+   },
+   "temperature": "18–24 °C",
+   "toxicity": {
+    "pets": "medium",
+    "note": "Toxic; if pets eat it, it can be a life-threatening emergency."
+   },
+   "pests": [
+    "mealybugs",
+    "aphids",
+    "spider mites"
+   ],
+   "tags": [
+    "afternoon_sun_burns"
+   ],
+   "watchFor": [
+    "Too much water causes root rot",
+    "Strong afternoon sun can burn the leaves",
+    "Powdery mildew and rust"
+   ],
+   "inferred": [],
+   "sources": [
+    "ncsu:kalanchoe-daigremontiana"
+   ],
+   "evidence": {
+    "light": "prefers bright indirect sunlight or partial shade; can tolerate some direct sunlight, but it is best to avoid the hot midday sun",
+    "water": "Water this plant sparingly. Allow the soil to dry out between waterings; reduce during the plant's dormant stage",
+    "toxicity": "Poison Severity: Medium; bufadienolides; If pets ingest this plant, it can be a life threatening emergency and possibly fatal"
+   }
+  },
+  {
+   "id": "lithops",
+   "latin": "Lithops",
+   "common": [
+    "living stones"
+   ],
+   "ru": [
+    "литопс",
+    "живые камни"
+   ],
+   "light": {
+    "best": "direct",
+    "min": "medium",
+    "max": "direct",
+    "note": "4 to 5 hours of morning sun, some shade in the afternoon."
+   },
+   "water": {
+    "rule": "fully_dry",
+    "winter": "strong",
+    "note": "No water in summer rest and in winter. Water about every 2 weeks from late summer while it grows and flowers."
+   },
+   "coldLimitC": 4,
+   "temperature": "18–27 °C",
+   "toxicity": {
+    "pets": "none",
+    "note": "Non-toxic for cats and dogs."
+   },
+   "pests": [
+    "spider mites",
+    "thrips",
+    "scale",
+    "mealybugs",
+    "aphids",
+    "root-knot nematodes"
+   ],
+   "tags": [],
+   "watchFor": [
+    "Too much water makes leaves yellow, soft or split, and roots rot",
+    "Do not water in winter or in summer rest"
+   ],
+   "inferred": [],
+   "sources": [
+    "ncsu:lithops"
+   ],
+   "evidence": {
+    "light": "grow best in 4 to 5 hours of sunlight in the morning and partial shade in the afternoon",
+    "water": "Stop watering during the summer months while it is dormant; once every 2 weeks while they are actively growing; in winter and early spring, do not water them at all",
+    "toxicity": "non-toxic for cats, non-toxic for dogs"
+   }
+  },
+  {
+   "id": "mammillaria",
+   "latin": "Mammillaria",
+   "common": [
+    "pincushion cactus"
+   ],
+   "ru": [
+    "маммиллярия",
+    "кактус"
+   ],
+   "light": {
+    "best": "direct",
+    "min": "medium",
+    "max": "direct",
+    "note": "Full sun or bright direct light; a little shade on very hot afternoons."
+   },
+   "water": {
+    "rule": "fully_dry",
+    "winter": "strong",
+    "note": "Let the soil dry completely between waterings. Stop watering in winter rest."
+   },
+   "temperature": "21–27 °C; winter rest 7–13 °C",
+   "toxicity": {
+    "pets": "none",
+    "note": "Non-toxic to people and pets."
+   },
+   "pests": [
+    "mealybugs",
+    "spider mites",
+    "scale"
+   ],
+   "tags": [],
+   "watchFor": [
+    "Too much water or poor air flow can cause rot"
+   ],
+   "inferred": [],
+   "sources": [
+    "ncsu:mammillaria"
+   ],
+   "evidence": {
+    "light": "full sun or bright direct light",
+    "water": "Allow the soil to completely dry out between waterings; watering suspended during winter dormancy",
+    "toxicity": "Mammillarias are non-toxic to humans and pets"
+   }
+  },
+  {
+   "id": "opuntia-microdasys",
+   "latin": "Opuntia microdasys",
+   "common": [
+    "bunny ears cactus",
+    "polka dot cactus",
+    "angel's wings",
+    "golden bristle cactus"
+   ],
+   "ru": [
+    "опунция",
+    "опунция мелковолосистая",
+    "кактус заячьи уши"
+   ],
+   "light": {
+    "best": "direct",
+    "min": "medium",
+    "max": "direct",
+    "note": "Full sun to part shade."
+   },
+   "water": {
+    "rule": "fully_dry",
+    "winter": "strong",
+    "note": "Let the soil dry completely. Very little water in winter."
+   },
+   "humidity": "low",
+   "temperature": "winter 10–18 °C",
+   "toxicity": {
+    "pets": "none",
+    "note": "Non-toxic for cats and dogs."
+   },
+   "pests": [
+    "mealybugs",
+    "scale"
+   ],
+   "tags": [],
+   "watchFor": [
+    "Too much water or poor drainage causes root and stem rot",
+    "Not frost tolerant"
+   ],
+   "inferred": [],
+   "sources": [
+    "ncsu:opuntia-microdasys"
+   ],
+   "evidence": {
+    "light": "requires full sun to partial shade",
+    "water": "let the soil completely dry out between waterings; very little water in winter",
+    "toxicity": "non-toxic for cats, non-toxic for dogs"
+   }
+  },
+  {
+   "id": "epiphyllum-oxypetalum",
+   "latin": "Epiphyllum oxypetalum",
+   "common": [
+    "queen of the night",
+    "night-blooming cereus",
+    "orchid cactus",
+    "Dutchman's pipe cactus"
+   ],
+   "ru": [
+    "эпифиллум",
+    "королева ночи",
+    "лесной кактус"
+   ],
+   "light": {
+    "best": "bright",
+    "min": "medium",
+    "max": "bright",
+    "note": "Bright light out of hot afternoon sun."
+   },
+   "water": {
+    "rule": "top_inch_dry",
+    "winter": "some",
+    "note": "Let the top of the soil dry, then water. Water less in fall and winter."
+   },
+   "humidity": "high",
+   "coldLimitC": 10,
+   "temperature": "10–27 °C",
+   "toxicity": {
+    "pets": "unknown",
+    "note": "Not stated."
+   },
+   "pests": [
+    "mealybugs",
+    "spider mites",
+    "scale"
+   ],
+   "tags": [
+    "afternoon_sun_burns"
+   ],
+   "watchFor": [
+    "Too much water or poor drainage causes root rot",
+    "Direct sun can burn it",
+    "Powdery mildew with poor air flow"
+   ],
+   "inferred": [],
+   "sources": [
+    "ncsu:epiphyllum-oxypetalum"
+   ],
+   "evidence": {
+    "light": "requires bright, indirect light and protection from the harsh afternoon sun",
+    "water": "Allow the top of the soil to dry out between watering; Reduce the water schedule during the fall and winter",
+    "toxicity": "not stated"
+   }
+  },
+  {
+   "id": "beaucarnea-recurvata",
+   "latin": "Beaucarnea recurvata",
+   "common": [
+    "ponytail palm",
+    "elephant's foot",
+    "bottle palm"
+   ],
+   "ru": [
+    "бокарнея",
+    "нолина",
+    "слоновья нога",
+    "бутылочное дерево"
+   ],
+   "light": {
+    "best": "direct",
+    "min": "direct",
+    "max": "direct",
+    "note": "Give it a sunny window."
+   },
+   "water": {
+    "rule": "dry_between",
+    "winter": "strong",
+    "note": "In summer water deeply and let it dry out. Much less water in winter."
+   },
+   "coldLimitC": 10,
+   "toxicity": {
+    "pets": "none",
+    "note": "Non-toxic for cats and dogs."
+   },
+   "pests": [
+    "mealybugs",
+    "scale",
+    "spider mites"
+   ],
+   "tags": [],
+   "watchFor": [
+    "Stem rot",
+    "Leaf spots and leaf streaks"
+   ],
+   "inferred": [],
+   "sources": [
+    "ncsu:beaucarnea-recurvata"
+   ],
+   "evidence": {
+    "light": "Full sun (6 or more hours of direct sunlight a day); provide a sunny window",
+    "water": "water deeply and let dry out between waterings in summer; greatly reduce water in winter",
+    "toxicity": "non-toxic for cats, non-toxic for dogs"
+   }
+  },
+  {
+   "id": "cycas-revoluta",
+   "latin": "Cycas revoluta",
+   "common": [
+    "sago palm",
+    "Japanese sago palm",
+    "king sago palm",
+    "cycad"
+   ],
+   "ru": [
+    "цикас",
+    "саговник",
+    "саговая пальма"
+   ],
+   "light": {
+    "best": "bright",
+    "min": "medium",
+    "max": "bright",
+    "note": "Filtered sun for 4 to 6 hours a day."
+   },
+   "water": {
+    "rule": "top_inch_dry",
+    "winter": "some",
+    "note": "Soil lightly moist but never soggy; it hates too much water."
+   },
+   "toxicity": {
+    "pets": "high",
+    "note": "Very poisonous to pets and children; seeds are the worst."
+   },
+   "pests": [
+    "scale",
+    "mealybugs",
+    "spider mites"
+   ],
+   "tags": [],
+   "watchFor": [
+    "Too much water or poor drainage causes root rot",
+    "All parts are very poisonous, seeds most of all"
+   ],
+   "inferred": [
+    "water",
+    "winter"
+   ],
+   "sources": [
+    "ncsu:cycas-revoluta"
+   ],
+   "evidence": {
+    "light": "Partial Shade; filtered sunlight for 4-6 hours per day is recommended",
+    "water": "The soil should be moist and well-drained; intolerant to overwatering or poor drainage",
+    "toxicity": "Poison Severity: High; All parts of this plant contain the toxin cycasin, but the seeds have the highest concentration"
+   }
+  },
+  {
+   "id": "euphorbia-milii",
+   "latin": "Euphorbia milii",
+   "common": [
+    "crown of thorns",
+    "Christ plant",
+    "Christ thorn"
+   ],
+   "ru": [
+    "молочай миля",
+    "эуфорбия миля",
+    "терновый венец"
+   ],
+   "light": {
+    "best": "direct",
+    "min": "bright",
+    "max": "direct",
+    "note": "A sunny spot or a room with a lot of light."
+   },
+   "water": {
+    "rule": "dry_between",
+    "winter": "some",
+    "note": "Likes dry to medium moist soil that drains well."
+   },
+   "coldLimitC": 2,
+   "toxicity": {
+    "pets": "low",
+    "note": "Toxic if eaten; the milky sap irritates."
+   },
+   "pests": [
+    "scale",
+    "mealybugs",
+    "thrips",
+    "mites"
+   ],
+   "tags": [],
+   "watchFor": [
+    "Leaves may drop before its rest, usually in winter",
+    "Stem and root rot",
+    "Milky sap is toxic"
+   ],
+   "inferred": [
+    "winter"
+   ],
+   "sources": [
+    "ncsu:euphorbia-milii"
+   ],
+   "evidence": {
+    "light": "Full sun (6 or more hours of direct sunlight a day); prefers a sunny location; interiors with high light",
+    "water": "dry to medium moisture, well-drained soils",
+    "toxicity": "Poison Severity: Low; Diterpene esters in milky latex; problem for cats, problem for dogs"
+   }
+  },
+  {
+   "id": "euphorbia-trigona",
+   "latin": "Euphorbia trigona",
+   "common": [
+    "African milk tree",
+    "African milk bush",
+    "cathedral cactus",
+    "candelabra cactus",
+    "friendship cactus"
+   ],
+   "ru": [
+    "молочай треугольный",
+    "эуфорбия тригона",
+    "молочай"
+   ],
+   "light": {
+    "best": "bright",
+    "min": "medium",
+    "max": "bright",
+    "note": "Bright indirect light indoors."
+   },
+   "water": {
+    "rule": "top_inch_dry",
+    "winter": "some",
+    "note": "Water little, when the soil is dry 1 to 2 inches down."
+   },
+   "coldLimitC": 7,
+   "temperature": "18–29 °C",
+   "toxicity": {
+    "pets": "medium",
+    "note": "Toxic to cats and dogs; the sap is harmful."
+   },
+   "pests": [
+    "mealybugs",
+    "aphids",
+    "spider mites"
+   ],
+   "tags": [],
+   "watchFor": [
+    "Too much water causes root rot and fungus"
+   ],
+   "inferred": [
+    "winter"
+   ],
+   "sources": [
+    "ncsu:euphorbia-trigona"
+   ],
+   "evidence": {
+    "light": "bright indirect light when grown indoors",
+    "water": "water when the soil is dry at a depth of 1 to 2 inches; water sparingly",
+    "toxicity": "Poison Severity: Medium; Diterpenoid euphorbol esters; problem for cats, problem for dogs"
+   }
+  },
+  {
+   "id": "sedum-morganianum",
+   "latin": "Sedum morganianum",
+   "common": [
+    "burro's tail",
+    "donkey's tail",
+    "lamb's tail",
+    "horse's tail"
+   ],
+   "ru": [
+    "седум моргана",
+    "очиток моргана",
+    "ослиный хвост"
+   ],
+   "light": {
+    "best": "direct",
+    "min": "medium",
+    "max": "direct",
+    "note": "A windowsill with at least some direct sun."
+   },
+   "water": {
+    "rule": "dry_between",
+    "winter": "some",
+    "note": "Let the soil dry between waterings. Water less in winter. Use room-temperature water."
+   },
+   "coldLimitC": 4,
+   "toxicity": {
+    "pets": "none",
+    "note": "Non-toxic for cats and dogs."
+   },
+   "pests": [
+    "slugs",
+    "snails"
+   ],
+   "tags": [],
+   "watchFor": [
+    "Too much water leads to pest and disease problems"
+   ],
+   "inferred": [],
+   "sources": [
+    "ncsu:sedum-morganianum"
+   ],
+   "evidence": {
+    "light": "high light interior environments such as a windowsill with at least partial sun",
+    "water": "Allow the soil to dry out between watering; reduce watering in winter",
+    "toxicity": "non-toxic for cats, non-toxic for dogs"
+   }
+  },
+  {
+   "id": "hippeastrum",
+   "latin": "Hippeastrum",
+   "common": [
+    "amaryllis",
+    "Dutch amaryllis",
+    "knight's star lily"
+   ],
+   "ru": [
+    "гиппеаструм",
+    "амариллис"
+   ],
+   "light": {
+    "best": "direct",
+    "min": "medium",
+    "max": "direct",
+    "note": "Full sun or part shade; a light, warm spot to start growth."
+   },
+   "water": {
+    "rule": "top_inch_dry",
+    "winter": "some",
+    "note": "Keep some moisture while growing. Water less during its 8 to 10 week rest."
+   },
+   "coldLimitC": 2,
+   "temperature": "growth 21–24 °C; rest 10–13 °C",
+   "toxicity": {
+    "pets": "medium",
+    "note": "Especially harmful to pets."
+   },
+   "pests": [
+    "mealybugs",
+    "bulb mites"
+   ],
+   "tags": [],
+   "watchFor": [
+    "Needs a cool 8 to 10 week rest with less water to flower again",
+    "Harmful to pets"
+   ],
+   "inferred": [
+    "water"
+   ],
+   "sources": [
+    "ncsu:hippeastrum"
+   ],
+   "evidence": {
+    "light": "grow best in full sun or partial shade",
+    "water": "needs moisture during active growth but tolerates drought; reduced watering in dormancy",
+    "toxicity": "Poison Severity: Medium; Alkaloid lycorine; Especially harmful to pets"
+   }
+  },
+  {
+   "id": "clivia-miniata",
+   "latin": "Clivia miniata",
+   "common": [
+    "clivia",
+    "bush lily",
+    "Natal lily",
+    "flame lily"
+   ],
+   "ru": [
+    "кливия"
+   ],
+   "light": {
+    "best": "bright",
+    "min": "medium",
+    "max": "bright",
+    "note": "Morning sun is best indoors."
+   },
+   "water": {
+    "rule": "dry_between",
+    "winter": "some",
+    "note": "Handles drought. Water early in the day; do not wet the leaves."
+   },
+   "toxicity": {
+    "pets": "low",
+    "note": "Harmful to cats and dogs if eaten."
+   },
+   "pests": [
+    "mealybugs",
+    "scale",
+    "mites"
+   ],
+   "tags": [],
+   "watchFor": [
+    "Too much water causes crown rot",
+    "Water on leaves can cause rust",
+    "Needs 1 to 2 months with nights below 10 °C to flower"
+   ],
+   "inferred": [
+    "water",
+    "winter"
+   ],
+   "sources": [
+    "ncsu:clivia-miniata"
+   ],
+   "evidence": {
+    "light": "Dappled Sunlight; Partial Shade; morning sun is best",
+    "water": "drought tolerant; Water early in the day",
+    "toxicity": "Poison Severity: Low; Lycorine and other alkaloids; problem for cats, problem for dogs"
+   }
+  },
+  {
+   "id": "aphelandra-squarrosa",
+   "latin": "Aphelandra squarrosa",
+   "common": [
+    "zebra plant",
+    "saffron spike zebra"
+   ],
+   "ru": [
+    "афеландра",
+    "афеландра выпуклая"
+   ],
+   "light": {
+    "best": "bright",
+    "min": "medium",
+    "max": "bright",
+    "note": "Plenty of warm, bright, indirect light."
+   },
+   "water": {
+    "rule": "keep_moist",
+    "winter": "some",
+    "note": "Never let the soil dry out fully. Water often, a little at a time. Less in winter, but do not stop."
+   },
+   "humidity": "high",
+   "coldLimitC": 18,
+   "toxicity": {
+    "pets": "none",
+    "note": "Non-toxic for cats and dogs."
+   },
+   "pests": [
+    "aphids",
+    "scale",
+    "whiteflies",
+    "spider mites",
+    "mealybugs"
+   ],
+   "tags": [],
+   "watchFor": [
+    "Do not let the soil dry out",
+    "Keep it above 18 °C",
+    "Needs humid air: wet pebble tray or bathroom"
+   ],
+   "inferred": [],
+   "sources": [
+    "ncsu:aphelandra-squarrosa"
+   ],
+   "evidence": {
+    "light": "plenty of warm, bright, indirect light",
+    "water": "Do not allow the soil to dry out completely; Watering should be reduced but not stopped",
+    "toxicity": "non-toxic for cats, non-toxic for dogs"
+   }
+  },
+  {
+   "id": "crossandra-infundibuliformis",
+   "latin": "Crossandra infundibuliformis",
+   "common": [
+    "crossandra",
+    "firecracker flower"
+   ],
+   "ru": [
+    "кроссандра"
+   ],
+   "light": {
+    "best": "bright",
+    "min": "medium",
+    "max": "bright",
+    "note": "Bright indirect light. Keep out of direct sun. Low light stops flowers."
+   },
+   "water": {
+    "rule": "keep_moist",
+    "winter": "some",
+    "note": "Use warm water. Cold water can shock the roots."
+   },
+   "humidity": "high",
+   "coldLimitC": 13,
+   "toxicity": {
+    "pets": "none",
+    "note": "Non-toxic for cats and dogs."
+   },
+   "pests": [
+    "mealybugs",
+    "whiteflies",
+    "aphids",
+    "mites"
+   ],
+   "tags": [],
+   "watchFor": [
+    "Cold water can shock the roots.",
+    "Leaves fall below 13 °C.",
+    "Low light stops flowering.",
+    "Seed pods can burst open; cut stems back before seeds form."
+   ],
+   "inferred": [
+    "water",
+    "winter"
+   ],
+   "sources": [
+    "ncsu:crossandra-infundibuliformis"
+   ],
+   "evidence": {
+    "light": "bright indirect light; protection from direct sun; low light will stop flowering",
+    "water": "not stated (only: use warm water, cold water can shock the roots; pebble tray)",
+    "toxicity": "non-toxic for cats, non-toxic for dogs"
+   }
+  },
+  {
+   "id": "aeschynanthus-radicans",
+   "latin": "Aeschynanthus radicans",
+   "common": [
+    "lipstick plant",
+    "lipstick vine",
+    "basket vine"
+   ],
+   "ru": [
+    "эсхинантус"
+   ],
+   "light": {
+    "best": "bright",
+    "min": "low",
+    "max": "bright",
+    "note": "Bright indirect light, not full sun."
+   },
+   "water": {
+    "rule": "top_inch_dry",
+    "winter": "some",
+    "note": "Water often, but the soil must drain well. A bit cooler and drier in winter."
+   },
+   "humidity": "high",
+   "coldLimitC": 10,
+   "toxicity": {
+    "pets": "unknown",
+    "note": "Not stated."
+   },
+   "pests": [
+    "aphids",
+    "mealybugs",
+    "mites"
+   ],
+   "tags": [],
+   "watchFor": [
+    "Leaves fall below 10 °C.",
+    "Still, damp air brings fungus. Keep air moving and leaves dry."
+   ],
+   "inferred": [
+    "water"
+   ],
+   "sources": [
+    "ncsu:aeschynanthus-radicans"
+   ],
+   "evidence": {
+    "light": "bright indirect light (but not full sun)",
+    "water": "Water them often; well drained; can be kept a bit cooler and drier in winter",
+    "toxicity": "not stated"
+   }
+  },
+  {
+   "id": "nematanthus-gregarius",
+   "latin": "Nematanthus gregarius",
+   "common": [
+    "goldfish plant",
+    "clog plant",
+    "candycorn plant"
+   ],
+   "ru": [
+    "нематантус",
+    "гипоцирта",
+    "золотая рыбка"
+   ],
+   "light": {
+    "best": "bright",
+    "min": "medium",
+    "max": "bright",
+    "note": "Bright, filtered light near a sunny window, but not long hours of full sun."
+   },
+   "water": {
+    "rule": "top_inch_dry",
+    "winter": "some",
+    "note": "Use soft water."
+   },
+   "coldLimitC": 10,
+   "toxicity": {
+    "pets": "none",
+    "note": "Non-toxic for cats and dogs."
+   },
+   "pests": [
+    "aphids"
+   ],
+   "tags": [],
+   "watchFor": [
+    "Cannot take temperatures below 10 °C.",
+    "Use soft water."
+   ],
+   "inferred": [
+    "water",
+    "winter"
+   ],
+   "sources": [
+    "ncsu:nematanthus-gregarius"
+   ],
+   "evidence": {
+    "light": "bright, filtered light; south-facing window, but not in full sun for extended periods",
+    "water": "not stated (only: soft water)",
+    "toxicity": "non-toxic for cats, non-toxic for dogs"
+   }
+  },
+  {
+   "id": "oxalis-triangularis",
+   "latin": "Oxalis triangularis",
+   "common": [
+    "purple shamrock",
+    "false shamrock",
+    "love plant",
+    "purple wood sorrel"
+   ],
+   "ru": [
+    "оксалис",
+    "кислица",
+    "оксалис треугольный",
+    "кислица фиолетовая"
+   ],
+   "light": {
+    "best": "direct",
+    "min": "medium",
+    "max": "direct",
+    "note": "Full sun to part shade."
+   },
+   "water": {
+    "rule": "top_inch_dry",
+    "winter": "strong",
+    "note": "Let the top dry between waterings. If it rests, water much less and wait for new growth."
+   },
+   "toxicity": {
+    "pets": "low",
+    "note": "Mildly toxic to cats and dogs (oxalates)."
+   },
+   "pests": [],
+   "tags": [],
+   "watchFor": [
+    "It may rest in autumn or when too hot or dry. Water less and wait for new leaves.",
+    "Leaves close at night. This is normal."
+   ],
+   "inferred": [],
+   "sources": [
+    "ncsu:oxalis-triangularis"
+   ],
+   "evidence": {
+    "light": "Place in full sun to partial shade",
+    "water": "allow the surface to dry between waterings; may go dormant ... Cut back on watering and wait for new growth to appear",
+    "toxicity": "Poison Severity: Low; Soluble calcium oxylates; problem for cats, problem for dogs"
+   }
+  },
+  {
+   "id": "begonia-rex-types",
+   "latin": "Begonia rex (Rex Types)",
+   "common": [
+    "rex begonia",
+    "painted leaf begonia",
+    "fancy-leaf begonia"
+   ],
+   "ru": [
+    "бегония рекс",
+    "королевская бегония"
+   ],
+   "light": {
+    "best": "bright",
+    "min": "medium",
+    "max": "bright",
+    "note": "Bright but indirect light."
+   },
+   "water": {
+    "rule": "top_inch_dry",
+    "winter": "some",
+    "note": "Likes moist, well-drained soil. Water when the top 2-3 cm is dry; never leave it soggy."
+   },
+   "humidity": "high",
+   "toxicity": {
+    "pets": "low",
+    "note": "Mildly toxic to cats and dogs. Roots are the most toxic part."
+   },
+   "pests": [
+    "mealybugs"
+   ],
+   "tags": [],
+   "watchFor": [
+    "Too much water causes root rot.",
+    "Do not mist the leaves.",
+    "Watch for powdery mildew and leaf spots."
+   ],
+   "inferred": [
+    "winter",
+    "water"
+   ],
+   "sources": [
+    "ncsu:begonia-rex-types"
+   ],
+   "evidence": {
+    "light": "bright but indirect sunlight",
+    "water": "moist, well-drained; avoid overwatering",
+    "toxicity": "Poison Severity: Low; Calcium oxalate; problem for cats, dogs"
+   }
+  },
+  {
+   "id": "begonia-cane-types",
+   "latin": "Begonia (Cane Types)",
+   "common": [
+    "angel wing begonia",
+    "polka dot begonia",
+    "spotted begonia",
+    "cane begonia"
+   ],
+   "ru": [
+    "бегония крылья ангела",
+    "бегония коралловая",
+    "бегония пятнистая"
+   ],
+   "light": {
+    "best": "medium",
+    "min": "medium",
+    "max": "medium",
+    "note": "Part shade. Keep out of strong direct sun."
+   },
+   "water": {
+    "rule": "top_inch_dry",
+    "winter": "some",
+    "note": "Soil should stay lightly moist and drain well."
+   },
+   "humidity": "high",
+   "toxicity": {
+    "pets": "low",
+    "note": "Mildly toxic to cats and dogs. Sap can irritate skin."
+   },
+   "pests": [
+    "whiteflies",
+    "thrips",
+    "spider mites",
+    "mealybugs"
+   ],
+   "tags": [],
+   "watchFor": [
+    "Good air flow helps stop powdery mildew and rot.",
+    "Sap can irritate skin."
+   ],
+   "inferred": [
+    "water",
+    "winter"
+   ],
+   "sources": [
+    "ncsu:begonia-cane-types"
+   ],
+   "evidence": {
+    "light": "Partial Shade (Direct sunlight only part of the day, 2-6 hours)",
+    "water": "not stated (soil described as moist, well-drained, humus-rich)",
+    "toxicity": "Poison Severity: Low; calcium oxalate; problem for cats, problem for dogs"
+   }
+  },
+  {
+   "id": "begonia-masoniana",
+   "latin": "Begonia masoniana",
+   "common": [
+    "iron cross begonia"
+   ],
+   "ru": [
+    "бегония мэсона",
+    "бегония железный крест"
+   ],
+   "light": {
+    "best": "bright",
+    "min": "medium",
+    "max": "bright",
+    "note": "Bright but indirect or filtered light."
+   },
+   "water": {
+    "rule": "keep_moist",
+    "winter": "some",
+    "note": "Keep evenly moist while growing. When growth slows, let the top almost dry. Never overwater."
+   },
+   "humidity": "high",
+   "coldLimitC": 13,
+   "temperature": "21–23 °C",
+   "toxicity": {
+    "pets": "low",
+    "note": "Mildly toxic to cats and dogs. Sap can irritate skin."
+   },
+   "pests": [
+    "aphids",
+    "mealybugs",
+    "spider mites"
+   ],
+   "tags": [],
+   "watchFor": [
+    "Do not overwater.",
+    "Keep leaves dry to avoid powdery mildew.",
+    "Sap can irritate skin."
+   ],
+   "inferred": [],
+   "sources": [
+    "ncsu:begonia-masoniana"
+   ],
+   "evidence": {
+    "light": "bright but indirect or filtered light",
+    "water": "evenly moist during active growth; when growth slows, water slightly less, letting the surface nearly dry",
+    "toxicity": "Poison Severity: Low; soluble calcium oxalates; problem for cats, problem for dogs"
+   }
+  },
+  {
+   "id": "howea-forsteriana",
+   "latin": "Howea forsteriana",
+   "common": [
+    "kentia palm",
+    "sentry palm",
+    "paradise palm",
+    "thatch palm"
+   ],
+   "ru": [
+    "ховея",
+    "кентия",
+    "пальма ховея"
+   ],
+   "light": {
+    "best": "medium",
+    "min": "low",
+    "max": "bright",
+    "note": "Moderate light indoors. Takes little light. Can adapt to a sunny spot."
+   },
+   "water": {
+    "rule": "keep_moist",
+    "winter": "some",
+    "note": "Use a mix that drains well but does not dry out."
+   },
+   "toxicity": {
+    "pets": "none",
+    "note": "Non-toxic for cats and dogs."
+   },
+   "pests": [
+    "spider mites",
+    "mealybugs",
+    "scale"
+   ],
+   "tags": [],
+   "watchFor": [
+    "Lack of potassium is its most serious problem.",
+    "Leaf spot fungus can appear."
+   ],
+   "inferred": [
+    "winter"
+   ],
+   "sources": [
+    "ncsu:howea-forsteriana"
+   ],
+   "evidence": {
+    "light": "requires little light; requires moderate light indoors",
+    "water": "well-drained, humus-rich potting mix that does not dry out",
+    "toxicity": "non-toxic for cats, non-toxic for dogs"
+   }
+  },
+  {
+   "id": "phoenix-roebelenii",
+   "latin": "Phoenix roebelenii",
+   "common": [
+    "pygmy date palm",
+    "dwarf date palm",
+    "miniature date palm",
+    "roebelin palm"
+   ],
+   "ru": [
+    "финик робелена",
+    "финиковая пальма",
+    "карликовая финиковая пальма"
+   ],
+   "light": {
+    "best": "bright",
+    "min": "medium",
+    "max": "direct",
+    "note": "Medium to high light. Shield from hot afternoon sun."
+   },
+   "water": {
+    "rule": "keep_moist",
+    "winter": "some",
+    "note": "Keep slightly moist while growing. Do not overwater."
+   },
+   "humidity": "medium",
+   "toxicity": {
+    "pets": "none",
+    "note": "Non-toxic for cats and dogs."
+   },
+   "pests": [
+    "scale",
+    "thrips"
+   ],
+   "tags": [
+    "draft_sensitive",
+    "afternoon_sun_burns"
+   ],
+   "watchFor": [
+    "Too much water causes root rot.",
+    "Keep away from cold drafts in winter.",
+    "Lower leaflets have very sharp spines."
+   ],
+   "inferred": [
+    "winter"
+   ],
+   "sources": [
+    "ncsu:phoenix-roebelenii"
+   ],
+   "evidence": {
+    "light": "prefers medium to high light; protect from the hot afternoon sun",
+    "water": "Keep the growing medium slightly moist during the growing season but do not overwater",
+    "toxicity": "non-toxic for cats, non-toxic for dogs"
+   }
+  },
+  {
+   "id": "chamaedorea-seifrizii",
+   "latin": "Chamaedorea seifrizii",
+   "common": [
+    "bamboo palm",
+    "reed palm",
+    "parlor palm"
+   ],
+   "ru": [
+    "хамедорея",
+    "хамедорея зейфрица",
+    "бамбуковая пальма"
+   ],
+   "light": {
+    "best": "medium",
+    "min": "low",
+    "max": "bright",
+    "note": "Medium light is best. Survives low light."
+   },
+   "water": {
+    "rule": "keep_moist",
+    "winter": "some",
+    "note": "Keep the mix slightly moist. It must drain well."
+   },
+   "humidity": "medium",
+   "toxicity": {
+    "pets": "low",
+    "note": "Fruit flesh can irritate skin. Effect on pets not stated."
+   },
+   "pests": [
+    "mealybugs",
+    "scale",
+    "spider mites"
+   ],
+   "tags": [],
+   "watchFor": [
+    "Too much water causes root and stem rot."
+   ],
+   "inferred": [
+    "winter"
+   ],
+   "sources": [
+    "ncsu:chamaedorea-seifrizii"
+   ],
+   "evidence": {
+    "light": "Prefers medium light; will survive in low light conditions",
+    "water": "slightly moist potting mix; potting medium must be well-drained",
+    "toxicity": "Poison Severity: Low; Oxalic acid; Poison Part: Fruits"
+   }
+  },
+  {
+   "id": "rhapis-excelsa",
+   "latin": "Rhapis excelsa",
+   "common": [
+    "lady palm",
+    "broadleaf lady palm",
+    "bamboo palm",
+    "fan tufted palm"
+   ],
+   "ru": [
+    "рапис",
+    "рапис высокий",
+    "бамбуковая пальма"
+   ],
+   "light": {
+    "best": "medium",
+    "min": "low",
+    "max": "medium",
+    "note": "Indirect light. Copes with deep shade."
+   },
+   "water": {
+    "rule": "top_inch_dry",
+    "winter": "some",
+    "note": "Water regularly. Water less in winter."
+   },
+   "humidity": "low",
+   "coldLimitC": 10,
+   "toxicity": {
+    "pets": "none",
+    "note": "Non-toxic for cats and dogs."
+   },
+   "pests": [
+    "mites",
+    "mealybugs",
+    "scale"
+   ],
+   "tags": [],
+   "watchFor": [
+    "Bring indoors before it gets below 10 °C.",
+    "Mild leaf spot can appear."
+   ],
+   "inferred": [
+    "water"
+   ],
+   "sources": [
+    "ncsu:rhapis-excelsa"
+   ],
+   "evidence": {
+    "light": "indirect light; withstands deep shade",
+    "water": "regular watering except in the winter when watering can be reduced",
+    "toxicity": "non-toxic for cats, non-toxic for dogs"
+   }
+  },
+  {
+   "id": "pachira-aquatica",
+   "latin": "Pachira aquatica",
+   "common": [
+    "money tree",
+    "guiana chestnut",
+    "malabar chestnut",
+    "french peanut"
+   ],
+   "ru": [
+    "пахира",
+    "пахира водная",
+    "денежное дерево"
+   ],
+   "light": {
+    "best": "bright",
+    "min": "medium",
+    "max": "bright",
+    "note": "Indirect sun or a mix of sun and shade. Direct sun can burn leaves."
+   },
+   "water": {
+    "rule": "top_inch_dry",
+    "winter": "some",
+    "note": "Likes moist, well-drained soil. Water when the top 2-3 cm is dry; never leave it soggy."
+   },
+   "humidity": "high",
+   "coldLimitC": 7,
+   "temperature": "18–24 °C",
+   "toxicity": {
+    "pets": "low",
+    "note": "May upset a cat's stomach. Seeds are toxic."
+   },
+   "pests": [
+    "aphids",
+    "mealybugs",
+    "scale",
+    "fungus gnats"
+   ],
+   "tags": [],
+   "watchFor": [
+    "Direct sun can burn the leaves.",
+    "Standing water causes root rot.",
+    "Leaves drop if the soil gets too dry.",
+    "Dry air can turn leaves yellow."
+   ],
+   "inferred": [
+    "winter",
+    "water"
+   ],
+   "sources": [
+    "ncsu:pachira-aquatica"
+   ],
+   "evidence": {
+    "light": "prefers indirect sun or a mix of sun and shade",
+    "water": "moist, well-drained potting mix; standing water causes root rot",
+    "toxicity": "Poison Severity: Low; cyclopropenoid fatty acids; Problem for Cats"
+   }
+  },
+  {
+   "id": "codiaeum-variegatum",
+   "latin": "Codiaeum variegatum",
+   "common": [
+    "croton",
+    "joseph's coat",
+    "garden croton",
+    "fire croton"
+   ],
+   "ru": [
+    "кротон",
+    "кодиеум"
+   ],
+   "light": {
+    "best": "bright",
+    "min": "medium",
+    "max": "direct",
+    "note": "Bright light with some direct sun for the best leaf color."
+   },
+   "water": {
+    "rule": "top_inch_dry",
+    "winter": "some",
+    "note": "Water well from spring to autumn. Water little in winter."
+   },
+   "humidity": "medium",
+   "coldLimitC": 10,
+   "toxicity": {
+    "pets": "low",
+    "note": "Sap irritates skin. Toxic if eaten in large amounts."
+   },
+   "pests": [
+    "spider mites",
+    "thrips"
+   ],
+   "tags": [
+    "variegation_needs_light"
+   ],
+   "watchFor": [
+    "Too much shade makes lower leaves fall.",
+    "Sap irritates skin and stains cloth. Wash hands after.",
+    "Spider mites are common."
+   ],
+   "inferred": [],
+   "sources": [
+    "ncsu:codiaeum-variegatum"
+   ],
+   "evidence": {
+    "light": "bright light for the best leaf color",
+    "water": "Water liberally from spring to autumn, sparingly in winter; occasionally dry",
+    "toxicity": "Poison Severity: Low; Diterpene esters"
+   }
+  },
+  {
+   "id": "cordyline-fruticosa",
+   "latin": "Cordyline fruticosa",
+   "common": [
+    "ti plant",
+    "hawaiian ti plant",
+    "good-luck plant",
+    "cabbage palm"
+   ],
+   "ru": [
+    "кордилина",
+    "кордилина кустарниковая"
+   ],
+   "light": {
+    "best": "bright",
+    "min": "low",
+    "max": "bright",
+    "note": "Bright indirect light keeps the leaf colors bright."
+   },
+   "water": {
+    "rule": "top_inch_dry",
+    "winter": "some",
+    "note": "Let it dry a little between waterings. Water less from late fall to late winter."
+   },
+   "humidity": "high",
+   "coldLimitC": 10,
+   "temperature": "18–35 °C",
+   "toxicity": {
+    "pets": "low",
+    "note": "Toxic to cats and dogs. Sap can irritate skin."
+   },
+   "pests": [
+    "aphids",
+    "scale",
+    "spider mites",
+    "fungus gnats",
+    "thrips",
+    "mealybugs"
+   ],
+   "tags": [
+    "variegation_needs_light"
+   ],
+   "watchFor": [
+    "Leaf tips turn brown if the air is too dry.",
+    "Avoid soggy soil.",
+    "Sap can irritate skin."
+   ],
+   "inferred": [],
+   "sources": [
+    "ncsu:cordyline-fruticosa"
+   ],
+   "evidence": {
+    "light": "requires bright indirect light to maintain its bright foliage colors",
+    "water": "allow the plant to dry out a bit between watering; reduce watering from late fall to late winter",
+    "toxicity": "Poison Severity: Low; saponins; toxic to dogs, cats, and horses"
+   }
+  },
+  {
+   "id": "coffea-arabica",
+   "latin": "Coffea arabica",
+   "common": [
+    "coffee plant",
+    "arabian coffee",
+    "coffee"
+   ],
+   "ru": [
+    "кофейное дерево",
+    "кофе арабика"
+   ],
+   "light": {
+    "best": "bright",
+    "min": "medium",
+    "max": "bright",
+    "note": "Bright light indoors. Some shade if outside."
+   },
+   "water": {
+    "rule": "keep_moist",
+    "winter": "some",
+    "note": "Keep soil moist but not soggy."
+   },
+   "humidity": "high",
+   "coldLimitC": 13,
+   "temperature": "21–27 °C by day, 16–18 °C at night",
+   "toxicity": {
+    "pets": "unknown",
+    "note": "Not stated."
+   },
+   "pests": [
+    "scale",
+    "mealybugs",
+    "thrips",
+    "caterpillars",
+    "mites"
+   ],
+   "tags": [],
+   "watchFor": [
+    "Leaves can fall below 13 °C."
+   ],
+   "inferred": [
+    "winter"
+   ],
+   "sources": [
+    "ncsu:coffea-arabica"
+   ],
+   "evidence": {
+    "light": "bright light (houseplants in temperate climates)",
+    "water": "kept consistently moist but not soggy",
+    "toxicity": "not stated"
+   }
+  },
+  {
+   "id": "citrus-x-limon-meyer",
+   "latin": "Citrus x limon 'Meyer'",
+   "common": [
+    "meyer lemon"
+   ],
+   "ru": [
+    "лимон мейера",
+    "комнатный лимон",
+    "лимон"
+   ],
+   "light": {
+    "best": "direct",
+    "min": "medium",
+    "max": "direct",
+    "note": "Sunny spot. A south window gives the most sun."
+   },
+   "water": {
+    "rule": "dry_between",
+    "winter": "some",
+    "note": "Water deeply, then let it dry out. Water less in winter."
+   },
+   "toxicity": {
+    "pets": "unknown",
+    "note": "Not stated."
+   },
+   "pests": [
+    "mites",
+    "scale",
+    "whiteflies",
+    "aphids",
+    "mealybugs",
+    "caterpillars"
+   ],
+   "tags": [],
+   "watchFor": [
+    "Cannot survive frost."
+   ],
+   "inferred": [],
+   "sources": [
+    "ncsu:citrus-x-limon-meyer"
+   ],
+   "evidence": {
+    "light": "sunny location, south-facing windows providing the most sun",
+    "water": "prefers to dry out between a thorough watering; reduce watering in winter",
+    "toxicity": "not stated"
+   }
+  },
+  {
+   "id": "musa-acuminata",
+   "latin": "Musa acuminata",
+   "common": [
+    "banana",
+    "banana plant",
+    "dessert banana",
+    "edible banana",
+    "plantain"
+   ],
+   "ru": [
+    "банан",
+    "банан комнатный",
+    "муса"
+   ],
+   "light": {
+    "best": "direct",
+    "min": "medium",
+    "max": "direct",
+    "note": "Likes full sun; takes some part shade or filtered sun."
+   },
+   "water": {
+    "rule": "keep_moist",
+    "winter": "some",
+    "note": "Do not let the soil dry out."
+   },
+   "toxicity": {
+    "pets": "none",
+    "note": "Listed as non-toxic for cats and dogs."
+   },
+   "pests": [
+    "aphids",
+    "spider mites",
+    "mealybugs",
+    "scale"
+   ],
+   "tags": [],
+   "watchFor": [
+    "Leaf spots, wilt or mottled leaves from plant diseases"
+   ],
+   "inferred": [
+    "winter"
+   ],
+   "sources": [
+    "ncsu:musa-acuminata"
+   ],
+   "evidence": {
+    "light": "Full sun (6 or more hours of direct sunlight a day); Partial Shade; tolerate some part shade, especially filtered sun",
+    "water": "Do not allow the soil to dry out",
+    "toxicity": "non-toxic for cats, non-toxic for dogs"
+   }
+  },
+  {
+   "id": "cissus-antarctica",
+   "latin": "Cissus antarctica",
+   "common": [
+    "kangaroo vine"
+   ],
+   "ru": [
+    "циссус антарктический",
+    "комнатный виноград",
+    "циссус"
+   ],
+   "light": {
+    "best": "bright",
+    "min": "low",
+    "max": "bright",
+    "note": "Diffused sun to part shade; copes with low light."
+   },
+   "water": {
+    "rule": "dry_between",
+    "winter": "some",
+    "note": "Little to moderate water; let soil dry between waterings."
+   },
+   "temperature": "16–24 °C",
+   "toxicity": {
+    "pets": "unknown",
+    "note": "No toxicity info on the source page."
+   },
+   "pests": [
+    "mealybugs",
+    "spider mites",
+    "scale"
+   ],
+   "tags": [],
+   "watchFor": [
+    "Leaves fall if the soil is too wet or too dry",
+    "Root rot",
+    "Leaf spots and mildew"
+   ],
+   "inferred": [
+    "winter"
+   ],
+   "sources": [
+    "ncsu:cissus-antarctica"
+   ],
+   "evidence": {
+    "light": "thrives in bright to low-light situations; diffused sunshine to partial shade",
+    "water": "little to moderate watering; allow the soil to dry between watering",
+    "toxicity": "not stated"
+   }
+  },
+  {
+   "id": "coleus-scutellarioides",
+   "latin": "Coleus scutellarioides",
+   "common": [
+    "coleus",
+    "painted nettle",
+    "trailing coleus"
+   ],
+   "ru": [
+    "колеус",
+    "крапивка"
+   ],
+   "light": {
+    "best": "bright",
+    "min": "medium",
+    "max": "direct",
+    "note": "Needs bright light indoors for good color."
+   },
+   "water": {
+    "rule": "keep_moist",
+    "winter": "some",
+    "note": "Likes moist, rich, loose soil."
+   },
+   "toxicity": {
+    "pets": "low",
+    "note": "Low toxicity if eaten; can irritate skin."
+   },
+   "pests": [
+    "aphids",
+    "whiteflies",
+    "spider mites"
+   ],
+   "tags": [],
+   "watchFor": [
+    "Pests are worse on indoor plants"
+   ],
+   "inferred": [
+    "winter"
+   ],
+   "sources": [
+    "ncsu:coleus-scutellarioides"
+   ],
+   "evidence": {
+    "light": "If grown as a houseplant, it requires bright light",
+    "water": "grows best in moist, rich, loose soil",
+    "toxicity": "Poison Severity: Low; Diterpene coleonol, coleon O; Causes Contact Dermatitis: Yes"
+   }
+  },
+  {
+   "id": "hoya-kerrii",
+   "latin": "Hoya kerrii",
+   "common": [
+    "sweetheart hoya",
+    "valentine hoya",
+    "lucky heart plant",
+    "wax hearts",
+    "sweetheart plant"
+   ],
+   "ru": [
+    "хойя керри",
+    "хойя сердечко",
+    "восковой плющ"
+   ],
+   "light": {
+    "best": "bright",
+    "min": "bright",
+    "max": "bright",
+    "note": "Bright, filtered light."
+   },
+   "water": {
+    "rule": "dry_between",
+    "winter": "some",
+    "note": "Let it dry somewhat between waterings. Use room-temperature water."
+   },
+   "humidity": "high",
+   "temperature": "18–27 °C",
+   "toxicity": {
+    "pets": "none",
+    "note": "Listed as non-toxic for cats and dogs."
+   },
+   "pests": [
+    "aphids",
+    "spider mites",
+    "mealybugs"
+   ],
+   "tags": [],
+   "watchFor": [
+    "Cold water can shock the plant",
+    "Root rot from too much water in a big pot",
+    "Cool rooms slow growth and flowers"
+   ],
+   "inferred": [
+    "winter"
+   ],
+   "sources": [
+    "ncsu:hoya-kerrii"
+   ],
+   "evidence": {
+    "light": "Dappled Sunlight (Shade through upper canopy all day); bright light",
+    "water": "good drainage to allow the plant to dry somewhat between watering",
+    "toxicity": "non-toxic for cats, non-toxic for dogs"
+   }
+  },
+  {
+   "id": "hoya-pubicalyx",
+   "latin": "Hoya pubicalyx",
+   "common": [
+    "wax plant",
+    "pink silver",
+    "porcelain flower",
+    "silver pink vine"
+   ],
+   "ru": [
+    "хойя пубикаликс",
+    "восковой плющ",
+    "хойя"
+   ],
+   "light": {
+    "best": "bright",
+    "min": "medium",
+    "max": "bright",
+    "note": "Bright, indirect light. Up to 2 hours of morning sun is fine; harsh sun burns leaves."
+   },
+   "water": {
+    "rule": "dry_between",
+    "winter": "some",
+    "note": "Let the mix dry between waterings; less water in fall and winter. Filtered or rain water."
+   },
+   "humidity": "high",
+   "coldLimitC": 10,
+   "toxicity": {
+    "pets": "none",
+    "note": "Listed as non-toxic for cats and dogs."
+   },
+   "pests": [
+    "mealybugs",
+    "aphids",
+    "whiteflies"
+   ],
+   "tags": [
+    "afternoon_sun_burns",
+    "draft_sensitive"
+   ],
+   "watchFor": [
+    "Overwatering causes root rot and leaf drop",
+    "Keep away from vents and heaters",
+    "Cold below 10 °C damages leaves"
+   ],
+   "inferred": [],
+   "sources": [
+    "ncsu:hoya-pubicalyx"
+   ],
+   "evidence": {
+    "light": "Bright, indirect light; morning direct sun no more than 2 hours; avoid harsh direct sun, which scorches leaves",
+    "water": "let the potting medium dry out between waterings; in fall and winter it needs less water",
+    "toxicity": "non-toxic for cats, non-toxic for dogs"
+   }
+  },
+  {
+   "id": "callisia-repens",
+   "latin": "Callisia repens",
+   "common": [
+    "turtle vine",
+    "creeping inch plant",
+    "inch plant",
+    "creeping basket plant"
+   ],
+   "ru": [
+    "каллизия ползучая",
+    "каллизия"
+   ],
+   "light": {
+    "best": "bright",
+    "min": "medium",
+    "max": "bright",
+    "note": "Bright, indirect light."
+   },
+   "water": {
+    "rule": "top_inch_dry",
+    "winter": "some",
+    "note": "Use well-drained soil; do not overwater."
+   },
+   "temperature": "16–27 °C",
+   "toxicity": {
+    "pets": "medium",
+    "note": "Toxic to pets and children if eaten (oxalate crystals)."
+   },
+   "pests": [
+    "spider mites",
+    "aphids",
+    "mealybugs"
+   ],
+   "tags": [],
+   "watchFor": [
+    "Overwatering causes root rot or fungus"
+   ],
+   "inferred": [
+    "water",
+    "winter"
+   ],
+   "sources": [
+    "ncsu:callisia-repens"
+   ],
+   "evidence": {
+    "light": "prefers bright, indirect sunlight",
+    "water": "not stated (only: moist, sandy, well-drained; Overwatering can cause root rot or fungal diseases)",
+    "toxicity": "Poison Severity: Medium; Calcium oxalate crystals; toxic to pets and children, if ingested"
+   }
+  },
+  {
+   "id": "hedera-helix",
+   "latin": "Hedera helix",
+   "common": [
+    "english ivy",
+    "common ivy",
+    "ivy",
+    "needlepoint ivy",
+    "glacier ivy",
+    "baltic ivy"
+   ],
+   "ru": [
+    "плющ",
+    "плющ обыкновенный",
+    "хедера"
+   ],
+   "light": {
+    "best": "medium",
+    "min": "low",
+    "max": "direct",
+    "note": "Grows from deep shade to full sun."
+   },
+   "water": {
+    "rule": "top_inch_dry",
+    "winter": "some",
+    "note": "No watering advice on the source page."
+   },
+   "toxicity": {
+    "pets": "medium",
+    "note": "Harmful to cats and dogs if eaten."
+   },
+   "pests": [
+    "aphids",
+    "mealybugs",
+    "caterpillars",
+    "mites",
+    "scale"
+   ],
+   "tags": [],
+   "watchFor": [
+    "Leaf spots",
+    "Stem rot",
+    "Powdery mildew"
+   ],
+   "inferred": [
+    "light",
+    "water",
+    "winter"
+   ],
+   "sources": [
+    "ncsu:hedera-helix"
+   ],
+   "evidence": {
+    "light": "Dappled Sunlight, Deep shade, Full sun, Partial Shade (no indoor advice)",
+    "water": "not stated",
+    "toxicity": "Poison Severity: Medium; Triterpenoid saponins and polyacetylene compounds; Problem for Cats, Problem for Dogs"
+   }
+  },
+  {
+   "id": "soleirolia-soleirolii",
+   "latin": "Soleirolia soleirolii",
+   "common": [
+    "baby's tears",
+    "angel's tears",
+    "corsican carpet",
+    "irish moss",
+    "mind-your-own-business"
+   ],
+   "ru": [
+    "солейролия",
+    "гельксина",
+    "детские слёзы"
+   ],
+   "light": {
+    "best": "bright",
+    "min": "low",
+    "max": "bright",
+    "note": "Bright, indirect light; direct sun can scorch leaves."
+   },
+   "water": {
+    "rule": "keep_moist",
+    "winter": "some",
+    "note": "No watering advice on the source page."
+   },
+   "humidity": "high",
+   "toxicity": {
+    "pets": "none",
+    "note": "Listed as non-toxic for cats and dogs."
+   },
+   "pests": [
+    "aphids",
+    "whiteflies",
+    "scale"
+   ],
+   "tags": [],
+   "watchFor": [
+    "Direct sun can scorch the leaves"
+   ],
+   "inferred": [
+    "water",
+    "winter"
+   ],
+   "sources": [
+    "ncsu:soleirolia-soleirolii"
+   ],
+   "evidence": {
+    "light": "bright, indirect lighting; Direct sunlight can scorch the leaves",
+    "water": "not stated",
+    "toxicity": "non-toxic for cats, non-toxic for dogs"
+   }
+  },
+  {
+   "id": "aechmea-fasciata",
+   "latin": "Aechmea fasciata",
+   "common": [
+    "urn plant",
+    "silver vase bromeliad",
+    "silver vase plant"
+   ],
+   "ru": [
+    "эхмея",
+    "эхмея полосатая",
+    "бромелия"
+   ],
+   "light": {
+    "best": "bright",
+    "min": "medium",
+    "max": "bright",
+    "note": "Bright, indirect light to part shade."
+   },
+   "water": {
+    "rule": "keep_moist",
+    "winter": "some",
+    "note": "Keep mix evenly moist. Keep about 2–3 cm of water in the center cup; change it monthly."
+   },
+   "temperature": "18–24 °C",
+   "toxicity": {
+    "pets": "none",
+    "note": "Listed as non-toxic for cats and dogs."
+   },
+   "pests": [
+    "scale",
+    "mealybugs"
+   ],
+   "tags": [],
+   "watchFor": [
+    "Overwatering causes root rot and crown rot",
+    "Brown leaf tips from too little water or cold",
+    "Insects can breed in old cup water"
+   ],
+   "inferred": [],
+   "sources": [
+    "ncsu:aechmea-fasciata"
+   ],
+   "evidence": {
+    "light": "prefers bright, indirect light to partial shade",
+    "water": "consistently moist, well-drained; Reduce watering in winter",
+    "toxicity": "non-toxic for cats, non-toxic for dogs"
+   }
+  },
+  {
+   "id": "neoregelia",
+   "latin": "Neoregelia",
+   "common": [
+    "blushing bromeliad",
+    "bromeliad",
+    "painted fingernail plant"
+   ],
+   "ru": [
+    "неорегелия",
+    "бромелия"
+   ],
+   "light": {
+    "best": "bright",
+    "min": "medium",
+    "max": "bright",
+    "note": "A sunny spot gives the best leaf color, but direct sun burns leaves."
+   },
+   "water": {
+    "rule": "fully_dry",
+    "winter": "some",
+    "note": "Let the mix dry completely; keep the center cup filled, best with rain water."
+   },
+   "coldLimitC": 10,
+   "temperature": "10–32 °C",
+   "toxicity": {
+    "pets": "none",
+    "note": "Listed as non-toxic for cats and dogs."
+   },
+   "pests": [
+    "mealybugs",
+    "spider mites",
+    "scale"
+   ],
+   "tags": [],
+   "watchFor": [
+    "Overwatering causes root or crown rot",
+    "Leaf spot spreads fast in humid air"
+   ],
+   "inferred": [
+    "winter"
+   ],
+   "sources": [
+    "ncsu:neoregelia"
+   ],
+   "evidence": {
+    "light": "need a sunny spot in the house for the best leaf color; direct sunlight will burn the leaves",
+    "water": "allow the potting medium to dry completely between waterings",
+    "toxicity": "non-toxic for cats, non-toxic for dogs"
+   }
+  },
+  {
+   "id": "cryptanthus-bivittatus",
+   "latin": "Cryptanthus bivittatus",
+   "common": [
+    "earth star",
+    "earth star bromeliad",
+    "starfish plant",
+    "red star bromeliad",
+    "pink starlite"
+   ],
+   "ru": [
+    "криптантус",
+    "земляная звезда"
+   ],
+   "light": {
+    "best": "bright",
+    "min": "medium",
+    "max": "direct",
+    "note": "Morning and evening sun is best; midday sun is too strong."
+   },
+   "water": {
+    "rule": "top_inch_dry",
+    "winter": "some",
+    "note": "Water when the soil is dry to the touch."
+   },
+   "toxicity": {
+    "pets": "none",
+    "note": "Listed as non-toxic for cats and dogs."
+   },
+   "pests": [
+    "mealybugs",
+    "scale",
+    "mites"
+   ],
+   "tags": [
+    "afternoon_sun_burns"
+   ],
+   "watchFor": [
+    "Midday sun is too strong"
+   ],
+   "inferred": [
+    "winter"
+   ],
+   "sources": [
+    "ncsu:cryptanthus-bivittatus"
+   ],
+   "evidence": {
+    "light": "Morning and evening sun is best; the midday sun is too strong for these plants",
+    "water": "Watering should be done when the soil is dry to the touch",
+    "toxicity": "non-toxic for cats, non-toxic for dogs"
+   }
+  },
+  {
+   "id": "guzmania",
+   "latin": "Guzmania",
+   "common": [
+    "bromeliad",
+    "guzmania"
+   ],
+   "ru": [
+    "гузмания",
+    "бромелия"
+   ],
+   "light": {
+    "best": "bright",
+    "min": "medium",
+    "max": "direct",
+    "note": "Light needs vary from full sun to shade by type."
+   },
+   "water": {
+    "rule": "top_inch_dry",
+    "winter": "some",
+    "note": "Keep the center cup full of water; misting daily usually keeps it filled."
+   },
+   "humidity": "high",
+   "toxicity": {
+    "pets": "unknown",
+    "note": "No toxicity info on the source page."
+   },
+   "pests": [],
+   "tags": [],
+   "watchFor": [
+    "Standing water in the cup can breed mosquitoes outdoors"
+   ],
+   "inferred": [
+    "light",
+    "water",
+    "winter"
+   ],
+   "sources": [
+    "ncsu:guzmania"
+   ],
+   "evidence": {
+    "light": "Full sun (6 or more hours of direct sunlight a day); full sun to shade, depending on the species",
+    "water": "central tank should be kept full of water (no soil guidance)",
+    "toxicity": "not stated"
+   }
+  },
+  {
+   "id": "tillandsia",
+   "latin": "Tillandsia",
+   "common": [
+    "air plant"
+   ],
+   "ru": [
+    "тилландсия",
+    "воздушное растение"
+   ],
+   "light": {
+    "best": "direct",
+    "min": "medium",
+    "max": "direct",
+    "note": "Needs high light to flower; the sunniest window is not too much. Grow lights help."
+   },
+   "water": {
+    "rule": "dry_between",
+    "winter": "some",
+    "note": "Soak or rinse the whole plant at least once a week."
+   },
+   "toxicity": {
+    "pets": "unknown",
+    "note": "No toxicity info on the source page."
+   },
+   "pests": [
+    "mealybugs",
+    "scale"
+   ],
+   "tags": [],
+   "watchFor": [
+    "Crown rot"
+   ],
+   "inferred": [
+    "water",
+    "winter"
+   ],
+   "sources": [
+    "ncsu:tillandsia"
+   ],
+   "evidence": {
+    "light": "demand high light levels if they are to flower; the sunniest window is not too much sun",
+    "water": "soak the whole plant or rinse it under a shower; at least once a week",
+    "toxicity": "not stated"
+   }
+  },
+  {
+   "id": "dendrobium",
+   "latin": "Dendrobium",
+   "common": [
+    "orchid",
+    "dendrobium orchid"
+   ],
+   "ru": [
+    "дендробиум",
+    "орхидея дендробиум"
+   ],
+   "light": {
+    "best": "bright",
+    "min": "medium",
+    "max": "bright",
+    "note": "Bright, indirect light, ideally a west or south window."
+   },
+   "water": {
+    "rule": "orchid_bark",
+    "winter": "strong",
+    "note": "Let the mix dry partly, never fully. Types that drop leaves need almost no water in late fall and early winter."
+   },
+   "humidity": "high",
+   "toxicity": {
+    "pets": "unknown",
+    "note": "No toxicity info on the source page."
+   },
+   "pests": [
+    "mealybugs"
+   ],
+   "tags": [],
+   "watchFor": [
+    "Too little light means no flowers"
+   ],
+   "inferred": [],
+   "sources": [
+    "ncsu:dendrobium"
+   ],
+   "evidence": {
+    "light": "bright, indirect light, ideally in a west- or south-facing window",
+    "water": "potting medium should dry partially between waterings but never fully dry; withhold water in late fall and early winter (deciduous species)",
+    "toxicity": "not stated"
+   }
+  },
+  {
+   "id": "oncidium",
+   "latin": "Oncidium",
+   "common": [
+    "dancing lady orchid",
+    "butterfly orchid",
+    "oncidium orchid"
+   ],
+   "ru": [
+    "онцидиум",
+    "орхидея онцидиум"
+   ],
+   "light": {
+    "best": "medium",
+    "min": "medium",
+    "max": "medium",
+    "note": "Part shade."
+   },
+   "water": {
+    "rule": "orchid_bark",
+    "winter": "strong",
+    "note": "Water with room-temperature water when the mix is half dry, about every 2–10 days. In winter, water twice a month or less."
+   },
+   "humidity": "medium",
+   "temperature": "day 21–29 °C, night 13–18 °C",
+   "toxicity": {
+    "pets": "unknown",
+    "note": "No toxicity info on the source page."
+   },
+   "pests": [
+    "mealybugs",
+    "aphids",
+    "spider mites",
+    "thrips",
+    "scale"
+   ],
+   "tags": [],
+   "watchFor": [
+    "Overwatering causes root rot",
+    "Dark leaf spots can mean a bacterial infection"
+   ],
+   "inferred": [],
+   "sources": [
+    "ncsu:oncidium"
+   ],
+   "evidence": {
+    "light": "Partial Shade (Direct sunlight only part of the day, 2-6 hours)",
+    "water": "every 2 to 10 days or when the orchid mix is half dry; During the winter months, only water the plant bimonthly or less",
+    "toxicity": "not stated"
+   }
+  },
+  {
+   "id": "paphiopedilum",
+   "latin": "Paphiopedilum",
+   "common": [
+    "lady slipper orchid",
+    "slipper orchid"
+   ],
+   "ru": [
+    "пафиопедилум",
+    "венерин башмачок",
+    "орхидея башмачок"
+   ],
+   "light": {
+    "best": "medium",
+    "min": "low",
+    "max": "bright",
+    "note": "Needs much less light than most orchids; keep out of direct sun."
+   },
+   "water": {
+    "rule": "keep_moist",
+    "winter": "some",
+    "note": "Keep the mix moist; do not let it dry out."
+   },
+   "humidity": "high",
+   "temperature": "16–27 °C",
+   "toxicity": {
+    "pets": "unknown",
+    "note": "No toxicity info on the source page."
+   },
+   "pests": [],
+   "tags": [],
+   "watchFor": [],
+   "inferred": [
+    "winter"
+   ],
+   "sources": [
+    "ncsu:paphiopedilum"
+   ],
+   "evidence": {
+    "light": "Dappled Sunlight; Deep shade; 500 to 2,500 fc (full direct sunlight about 10,000 fc)",
+    "water": "kept moist and not allowed to dry out",
+    "toxicity": "not stated"
+   }
+  },
+  {
+   "id": "cymbidium",
+   "latin": "Cymbidium",
+   "common": [
+    "boat orchid",
+    "cymbidium"
+   ],
+   "ru": [
+    "цимбидиум",
+    "орхидея цимбидиум"
+   ],
+   "light": {
+    "best": "bright",
+    "min": "medium",
+    "max": "bright",
+    "note": "Bright indirect light, mainly in the growing season. Direct sun can burn leaves."
+   },
+   "water": {
+    "rule": "keep_moist",
+    "winter": "some",
+    "note": "Water a lot in the growing season. Water less from fall. Use lukewarm water."
+   },
+   "humidity": "medium",
+   "temperature": "Summer: day 24–29 °C, night 10–16 °C",
+   "toxicity": {
+    "pets": "unknown",
+    "note": "No pet safety info on the page."
+   },
+   "pests": [
+    "aphids",
+    "spider mites",
+    "scale insects"
+   ],
+   "tags": [],
+   "watchFor": [
+    "Direct sun can burn the leaves.",
+    "Too much water or soggy soil causes root rot.",
+    "Brown spots can come from wrong watering or a virus.",
+    "Wet leaves and still air can cause fungus."
+   ],
+   "inferred": [],
+   "sources": [
+    "ncsu:cymbidium"
+   ],
+   "evidence": {
+    "light": "Partial Shade (Direct sunlight only part of the day, 2-6 hours); bright, indirect sunlight especially during their growing season",
+    "water": "needs to be watered heavily during its growing season, but reduce watering in the fall",
+    "toxicity": "not stated"
+   }
+  },
+  {
+   "id": "dionaea-muscipula",
+   "latin": "Dionaea muscipula",
+   "common": [
+    "venus flytrap",
+    "venus fly trap",
+    "meadow clams"
+   ],
+   "ru": [
+    "венерина мухоловка",
+    "дионея",
+    "мухоловка"
+   ],
+   "light": {
+    "best": "direct",
+    "min": "medium",
+    "max": "direct",
+    "note": "Needs full sun to part shade. A sunny window is best."
+   },
+   "water": {
+    "rule": "keep_moist",
+    "winter": "some",
+    "note": "Never let the soil dry out. Use rainwater or distilled water only."
+   },
+   "humidity": "high",
+   "toxicity": {
+    "pets": "none",
+    "note": "Not toxic to cats or dogs."
+   },
+   "pests": [
+    "aphids",
+    "spider mites"
+   ],
+   "tags": [],
+   "watchFor": [
+    "Tap water or hard water can kill it. Use rainwater or distilled water.",
+    "Needs high humidity.",
+    "Watch for black spot."
+   ],
+   "inferred": [
+    "winter"
+   ],
+   "sources": [
+    "ncsu:dionaea-muscipula"
+   ],
+   "evidence": {
+    "light": "Full sun (6 or more hours of direct sunlight a day); Partial Shade",
+    "water": "Do not allow the soil to dry out",
+    "toxicity": "non-toxic for cats, non-toxic for dogs"
+   }
+  },
+  {
+   "id": "nepenthes",
+   "latin": "Nepenthes",
+   "common": [
+    "monkey cups",
+    "pitcher plant",
+    "tropical pitcher plant"
+   ],
+   "ru": [
+    "непентес",
+    "кувшиночник",
+    "насекомоядное растение кувшинчики"
+   ],
+   "light": {
+    "best": "bright",
+    "min": "medium",
+    "max": "bright",
+    "note": "Likes bright light. Some direct sun for part of the day is fine."
+   },
+   "water": {
+    "rule": "keep_moist",
+    "winter": "some",
+    "note": "Keep the soil moist but well drained. Use rainwater or distilled water, not tap water."
+   },
+   "humidity": "high",
+   "temperature": "Lowland types 21–35 °C; highland types 24–29 °C by day, about 16 °C at night",
+   "toxicity": {
+    "pets": "none",
+    "note": "Not toxic to cats or dogs."
+   },
+   "pests": [
+    "aphids",
+    "mealybugs",
+    "thrips",
+    "scale insects"
+   ],
+   "tags": [],
+   "watchFor": [
+    "Low humidity stops pitchers from growing or makes them die back.",
+    "Do not use tap water or garden soil.",
+    "Do not feed it meat.",
+    "Still air can cause fungus."
+   ],
+   "inferred": [
+    "winter"
+   ],
+   "sources": [
+    "ncsu:nepenthes"
+   ],
+   "evidence": {
+    "light": "Partial Shade (Direct sunlight only part of the day, 2-6 hours); prefer bright light",
+    "water": "moist but well-drained",
+    "toxicity": "non-toxic for cats, non-toxic for dogs"
+   }
+  },
+  {
+   "id": "peperomia-caperata",
+   "latin": "Peperomia caperata",
+   "common": [
+    "ripple peperomia",
+    "emerald ripple peperomia",
+    "silver heart",
+    "metallic peperomia",
+    "ivy-leaf peperomia"
+   ],
+   "ru": [
+    "пеперомия каперата",
+    "пеперомия морщинистая",
+    "пеперомия"
+   ],
+   "light": {
+    "best": "medium",
+    "min": "low",
+    "max": "bright",
+    "note": "Medium light is best, like sun through a thin curtain. Can live in low light for months."
+   },
+   "water": {
+    "rule": "dry_between",
+    "winter": "some",
+    "note": "Let the soil dry between waterings. It does not like wet soil or very dry soil."
+   },
+   "humidity": "medium",
+   "toxicity": {
+    "pets": "none",
+    "note": "Not toxic to cats or dogs."
+   },
+   "pests": [
+    "whiteflies",
+    "mealybugs",
+    "spider mites"
+   ],
+   "tags": [
+    "draft_sensitive"
+   ],
+   "watchFor": [
+    "Wet soil causes root rot. Use loose, well-draining soil.",
+    "Does not like very drafty places.",
+    "Leaf spot can happen sometimes."
+   ],
+   "inferred": [
+    "winter"
+   ],
+   "sources": [
+    "ncsu:peperomia-caperata"
+   ],
+   "evidence": {
+    "light": "Medium light conditions such as sun filtered through a thin curtain are ideal; tolerates low light for several months",
+    "water": "dries between watering; will not tolerate wet soil, very dry soil",
+    "toxicity": "non-toxic for cats, non-toxic for dogs"
+   }
+  },
+  {
+   "id": "peperomia-argyraea",
+   "latin": "Peperomia argyraea",
+   "common": [
+    "watermelon peperomia",
+    "watermelon plant",
+    "watermelon begonia"
+   ],
+   "ru": [
+    "пеперомия арбузная",
+    "пеперомия аргирея",
+    "арбузная пеперомия"
+   ],
+   "light": {
+    "best": "bright",
+    "min": "medium",
+    "max": "bright",
+    "note": "Bright indirect light is best."
+   },
+   "water": {
+    "rule": "top_inch_dry",
+    "winter": "some",
+    "note": "Water when the top of the soil feels dry. Water less in winter."
+   },
+   "toxicity": {
+    "pets": "none",
+    "note": "Not toxic to cats or dogs."
+   },
+   "pests": [
+    "mealybugs",
+    "scale",
+    "aphids"
+   ],
+   "tags": [
+    "draft_sensitive"
+   ],
+   "watchFor": [
+    "Too much water quickly causes root rot.",
+    "Does not like wet soil, very dry soil, or cold drafts."
+   ],
+   "inferred": [],
+   "sources": [
+    "ncsu:peperomia-argyraea"
+   ],
+   "evidence": {
+    "light": "Partial Shade (Direct sunlight only part of the day, 2-6 hours); prefers bright indirect sunlight",
+    "water": "Allow the soil to dry to the touch at the top before watering and reduce watering in the winter months",
+    "toxicity": "This houseplant is not toxic to cats or dogs"
+   }
+  },
+  {
+   "id": "peperomia-prostrata",
+   "latin": "Peperomia prostrata",
+   "common": [
+    "string of turtles",
+    "trailing peperomia"
+   ],
+   "ru": [
+    "пеперомия простерта",
+    "пеперомия черепашка",
+    "нить черепашек"
+   ],
+   "light": {
+    "best": "bright",
+    "min": "low",
+    "max": "bright",
+    "note": "Bright indirect light is best. Low light is OK, but leaf color fades."
+   },
+   "water": {
+    "rule": "top_inch_dry",
+    "winter": "some",
+    "note": "Likes moist, well-drained soil. Water when the top 2-3 cm is dry; never leave it soggy."
+   },
+   "humidity": "medium",
+   "temperature": "20–24 °C",
+   "toxicity": {
+    "pets": "none",
+    "note": "Not toxic to cats or dogs. Pet friendly."
+   },
+   "pests": [
+    "mealybugs",
+    "spider mites",
+    "aphids",
+    "scale",
+    "whiteflies"
+   ],
+   "tags": [
+    "draft_sensitive"
+   ],
+   "watchFor": [
+    "Too much water causes root rot.",
+    "Keep away from cold drafts.",
+    "Likes average to higher humidity. A humidifier or pebble tray helps."
+   ],
+   "inferred": [
+    "winter",
+    "water"
+   ],
+   "sources": [
+    "ncsu:peperomia-prostrata"
+   ],
+   "evidence": {
+    "light": "Dappled Sunlight; Partial Shade; prefers bright, indirect light and tolerates low light",
+    "water": "Prefers evenly moist soil; can suffer from overwatering",
+    "toxicity": "non-toxic for cats, non-toxic for dogs, pet friendly"
+   }
+  },
+  {
+   "id": "peperomia-polybotrya",
+   "latin": "Peperomia polybotrya",
+   "common": [
+    "raindrop peperomia",
+    "raindrop plant",
+    "raindrop"
+   ],
+   "ru": [
+    "пеперомия полиботрия",
+    "пеперомия капля дождя",
+    "пеперомия"
+   ],
+   "light": {
+    "best": "bright",
+    "min": "medium",
+    "max": "bright",
+    "note": "Bright indirect light is best."
+   },
+   "water": {
+    "rule": "top_inch_dry",
+    "winter": "some",
+    "note": "Likes moist, well-drained soil. Water when the top 2-3 cm is dry; never leave it soggy."
+   },
+   "humidity": "medium",
+   "temperature": "18–24 °C",
+   "toxicity": {
+    "pets": "unknown",
+    "note": "No pet safety info on the page."
+   },
+   "pests": [
+    "spider mites",
+    "mealybugs",
+    "fungus gnats",
+    "scale"
+   ],
+   "tags": [],
+   "watchFor": [
+    "Too much water causes root rot.",
+    "Do not wet the leaves. It can cause leaf spots.",
+    "Likes high humidity, but normal home air is OK."
+   ],
+   "inferred": [
+    "winter",
+    "water"
+   ],
+   "sources": [
+    "ncsu:peperomia-polybotrya"
+   ],
+   "evidence": {
+    "light": "Partial Shade (Direct sunlight only part of the day, 2-6 hours); prefers bright, indirect sunlight",
+    "water": "moist, well-drained soil",
+    "toxicity": "not stated"
+   }
+  },
+  {
+   "id": "peperomia-rotundifolia",
+   "latin": "Peperomia rotundifolia",
+   "common": [
+    "round leaf peperomia",
+    "trailing jade",
+    "jade necklace",
+    "creeping buttons"
+   ],
+   "ru": [
+    "пеперомия ротундифолия",
+    "пеперомия круглолистная",
+    "пеперомия"
+   ],
+   "light": {
+    "best": "bright",
+    "min": "medium",
+    "max": "bright",
+    "note": "Bright indirect light is best. Keep out of direct sun."
+   },
+   "water": {
+    "rule": "top_inch_dry",
+    "winter": "some",
+    "note": "Likes moist, well-drained soil. Water when the top 2-3 cm is dry; never leave it soggy."
+   },
+   "humidity": "medium",
+   "toxicity": {
+    "pets": "none",
+    "note": "Not toxic to cats or dogs."
+   },
+   "pests": [
+    "mealybugs"
+   ],
+   "tags": [
+    "draft_sensitive"
+   ],
+   "watchFor": [
+    "Yellow leaves mean too much water.",
+    "Curling leaves can mean dry air or dry soil.",
+    "Keep away from cold drafts and direct sun.",
+    "Can get root rot."
+   ],
+   "inferred": [
+    "winter",
+    "water"
+   ],
+   "sources": [
+    "ncsu:peperomia-rotundifolia"
+   ],
+   "evidence": {
+    "light": "Dappled Sunlight; Partial Shade; prefers bright, indirect sunlight",
+    "water": "moist and well-drained soil; yellow leaves result from overwatering",
+    "toxicity": "non-toxic for cats, non-toxic for dogs"
+   }
+  },
+  {
+   "id": "platycerium-bifurcatum",
+   "latin": "Platycerium bifurcatum",
+   "common": [
+    "staghorn fern",
+    "common staghorn fern",
+    "elkhorn fern"
+   ],
+   "ru": [
+    "платицериум",
+    "олений рог",
+    "папоротник олений рог"
+   ],
+   "light": {
+    "best": "bright",
+    "min": "medium",
+    "max": "bright",
+    "note": "Soft, filtered light to part shade."
+   },
+   "water": {
+    "rule": "top_inch_dry",
+    "winter": "some",
+    "note": "Water the center often. Let the roots dry a little between waterings, but never fully dry."
+   },
+   "toxicity": {
+    "pets": "none",
+    "note": "Not toxic to cats or dogs. Pet friendly."
+   },
+   "pests": [
+    "spider mites",
+    "aphids",
+    "mealybugs",
+    "scale"
+   ],
+   "tags": [],
+   "watchFor": [
+    "Never let the roots dry out completely.",
+    "Black spots can appear if the air is too humid."
+   ],
+   "inferred": [
+    "winter"
+   ],
+   "sources": [
+    "ncsu:platycerium-bifurcatum"
+   ],
+   "evidence": {
+    "light": "Dappled Sunlight (Shade through upper canopy all day); Partial Shade; takes dappled sunlight to partial shade",
+    "water": "let the roots dry slightly between waterings, but never let them dry out completely",
+    "toxicity": "non-toxic for cats, non-toxic for dogs, pet friendly"
+   }
+  },
+  {
+   "id": "polyscias-fruticosa",
+   "latin": "Polyscias fruticosa",
+   "common": [
+    "ming aralia",
+    "ming tree"
+   ],
+   "ru": [
+    "полисциас",
+    "аралия минг",
+    "полисциас кустарниковый"
+   ],
+   "light": {
+    "best": "bright",
+    "min": "medium",
+    "max": "bright",
+    "note": "Needs bright indirect light."
+   },
+   "water": {
+    "rule": "top_inch_dry",
+    "winter": "some",
+    "note": "Let the top 5 cm of soil dry, then water."
+   },
+   "humidity": "high",
+   "toxicity": {
+    "pets": "unknown",
+    "note": "Listed as a problem for cats and dogs. How harmful is not given."
+   },
+   "pests": [
+    "aphids",
+    "scale",
+    "mealybugs",
+    "whiteflies",
+    "nematodes",
+    "mites"
+   ],
+   "tags": [],
+   "watchFor": [
+    "Wet soil causes root rot.",
+    "Dry air brings mites. A humidifier or wet pebble tray helps.",
+    "Likes warm air."
+   ],
+   "inferred": [
+    "winter"
+   ],
+   "sources": [
+    "ncsu:polyscias-fruticosa"
+   ],
+   "evidence": {
+    "light": "Partial Shade (Direct sunlight only part of the day, 2-6 hours); needs bright indirect light",
+    "water": "Allow the top 2 inches of soil to dry before watering",
+    "toxicity": "Problem for Cats, Problem for Dogs (no severity given)"
+   }
+  },
+  {
+   "id": "ficus-pumila",
+   "latin": "Ficus pumila",
+   "common": [
+    "creeping fig",
+    "climbing fig"
+   ],
+   "ru": [
+    "фикус пумила",
+    "фикус карликовый",
+    "фикус ползучий"
+   ],
+   "light": {
+    "best": "bright",
+    "min": "medium",
+    "max": "direct",
+    "note": "Bright indirect light or part shade. Keep out of afternoon sun."
+   },
+   "water": {
+    "rule": "keep_moist",
+    "winter": "some",
+    "note": "Water regularly in the growing season. Water less from fall to late winter."
+   },
+   "humidity": "high",
+   "toxicity": {
+    "pets": "unknown",
+    "note": "Listed as a problem for cats and dogs. How harmful is not given."
+   },
+   "pests": [
+    "scale",
+    "aphids",
+    "mealybugs",
+    "thrips",
+    "spider mites"
+   ],
+   "tags": [
+    "afternoon_sun_burns"
+   ],
+   "watchFor": [
+    "Protect from afternoon sun.",
+    "Does best in high humidity.",
+    "Strong cold can kill it."
+   ],
+   "inferred": [
+    "water"
+   ],
+   "sources": [
+    "ncsu:ficus-pumila"
+   ],
+   "evidence": {
+    "light": "Dappled Sunlight; Full sun; Partial Shade; bright indirect light or part shade and protection from afternoon sun",
+    "water": "Water regularly during the growing season and reduce watering from fall to late winter",
+    "toxicity": "Problem for Cats, Problem for Dogs (no severity given)"
+   }
+  },
+  {
+   "id": "ficus-microcarpa",
+   "latin": "Ficus microcarpa",
+   "common": [
+    "chinese banyan",
+    "indian laurel",
+    "laurel fig",
+    "curtain fig",
+    "malayan banyan",
+    "gajumaru"
+   ],
+   "ru": [
+    "фикус микрокарпа",
+    "фикус гинзенг",
+    "фикус"
+   ],
+   "light": {
+    "best": "direct",
+    "min": "medium",
+    "max": "direct",
+    "note": "Full sun to part shade. A sunny window works."
+   },
+   "water": {
+    "rule": "top_inch_dry",
+    "winter": "some",
+    "note": "Keep the soil lightly moist with good drainage. Too much water causes root rot."
+   },
+   "humidity": "high",
+   "temperature": "Above 20 °C all year",
+   "toxicity": {
+    "pets": "unknown",
+    "note": "No pet safety info on the page."
+   },
+   "pests": [
+    "aphids",
+    "spider mites",
+    "mealybugs",
+    "scale insects"
+   ],
+   "tags": [],
+   "watchFor": [
+    "Too much water causes root rot.",
+    "Likes high humidity. It helps air roots grow.",
+    "Can get leaf spot and gray mold."
+   ],
+   "inferred": [
+    "water",
+    "winter"
+   ],
+   "sources": [
+    "ncsu:ficus-microcarpa"
+   ],
+   "evidence": {
+    "light": "Full sun (6 or more hours of direct sunlight a day); Partial Shade",
+    "water": "not stated (soil: Moist, Good Drainage; Root rot can occur from overwatering)",
+    "toxicity": "not stated"
+   }
+  },
+  {
+   "id": "dracaena-reflexa-var-reflexa",
+   "latin": "Dracaena reflexa var. reflexa",
+   "common": [
+    "dracaena reflexa",
+    "pleomele"
+   ],
+   "ru": [
+    "драцена рефлекса",
+    "драцена отогнутая",
+    "плеомеле"
+   ],
+   "light": {
+    "best": "bright",
+    "min": "medium",
+    "max": "bright",
+    "note": "Bright indirect light is best. Direct sun can burn or fade leaves."
+   },
+   "water": {
+    "rule": "keep_moist",
+    "winter": "some",
+    "note": "Keep the soil moist, but do not overwater. Use room temperature filtered water."
+   },
+   "humidity": "high",
+   "temperature": "18–24 °C",
+   "toxicity": {
+    "pets": "low",
+    "note": "Mildly toxic to cats and dogs if eaten (saponins)."
+   },
+   "pests": [
+    "spider mites",
+    "mealybugs",
+    "scale",
+    "thrips"
+   ],
+   "tags": [
+    "fluoride_sensitive",
+    "draft_sensitive",
+    "change_sensitive"
+   ],
+   "watchFor": [
+    "Fluoride and chlorine in tap water hurt it. Use filtered water.",
+    "Avoid cold drafts and sudden temperature changes.",
+    "Direct sun can burn or fade leaves.",
+    "Yellow leaves mean too much or too little water."
+   ],
+   "inferred": [
+    "winter"
+   ],
+   "sources": [
+    "ncsu:dracaena-reflexa-var-reflexa"
+   ],
+   "evidence": {
+    "light": "Partial Shade (Direct sunlight only part of the day, 2-6 hours); prefers bright, indirect sunlight",
+    "water": "Keep the soil moist, but avoid overwatering",
+    "toxicity": "Poison Severity: Low; Poison Toxic Principle: saponin"
+   }
+  }
+ ]
+}

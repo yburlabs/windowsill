@@ -1,0 +1,331 @@
+{
+  "species": [
+    {
+      "id": "echeveria-elegans",
+      "latin": "Echeveria elegans",
+      "common": ["Mexican snowball", "Mexican gem", "Mexican hens and chicks", "white Mexican rose"],
+      "ru": ["эхеверия", "эхеверия изящная", "каменная роза"],
+      "light": { "best": "direct", "min": "medium", "max": "direct", "note": "Full sun is best; a few hours of direct sun a day is the least." },
+      "water": { "rule": "fully_dry", "winter": "some", "note": "Likes dry soil. Too much water is the most common problem." },
+      "toxicity": { "pets": "none", "note": "Non-toxic for cats and dogs." },
+      "pests": ["mealybugs", "aphids", "vine weevils"],
+      "tags": [],
+      "watchFor": ["Too much water is the most common problem"],
+      "inferred": ["winter"],
+      "sources": ["ncsu:echeveria-elegans"],
+      "evidence": {
+        "light": "Full sun (6 or more hours of direct sunlight a day); Partial Shade (Direct sunlight only part of the day, 2-6 hours)",
+        "water": "they prefer dry, well-drained soil; overwatering is the most common problem",
+        "toxicity": "non-toxic for cats, non-toxic for dogs"
+      }
+    },
+    {
+      "id": "kalanchoe-blossfeldiana",
+      "latin": "Kalanchoe blossfeldiana",
+      "common": ["Christmas kalanchoe", "florist kalanchoe", "flaming Katy"],
+      "ru": ["каланхоэ", "каланхоэ блоссфельда"],
+      "light": { "best": "bright", "min": "medium", "max": "bright", "note": "Bright light without hot afternoon sun. Needs 6 to 8 hours of bright light to flower." },
+      "water": { "rule": "dry_between", "winter": "some", "note": "Let the soil dry, then water deeply." },
+      "coldLimitC": 7,
+      "temperature": "16–21 °C",
+      "toxicity": { "pets": "medium", "note": "Toxic to cats and dogs; can be fatal if eaten." },
+      "pests": ["aphids", "mealybugs", "spider mites"],
+      "tags": ["afternoon_sun_burns"],
+      "watchFor": ["Long direct sun can burn the leaves", "Too much water causes root and stem rot", "Powdery mildew; give good air flow"],
+      "inferred": ["winter"],
+      "sources": ["ncsu:kalanchoe-blossfeldiana"],
+      "evidence": {
+        "light": "Partial Shade (Direct sunlight only part of the day, 2-6 hours); bright indirect sunlight or partial shade",
+        "water": "dry out between waterings and then water them deeply",
+        "toxicity": "Poison Severity: Medium; Poison Toxic Principle: Bufadienolides; problem for cats, problem for dogs"
+      }
+    },
+    {
+      "id": "kalanchoe-tomentosa",
+      "latin": "Kalanchoe tomentosa",
+      "common": ["panda plant", "pussy ears", "teddy bear cactus", "plush plant"],
+      "ru": ["каланхоэ войлочное", "каланхоэ томентоза", "кошачьи ушки"],
+      "light": { "best": "bright", "min": "medium", "max": "direct", "note": "Bright light for at least 6 hours a day. Too little light makes it stretch." },
+      "water": { "rule": "dry_between", "winter": "some", "note": "Let the soil dry out between waterings." },
+      "humidity": "low",
+      "temperature": "16–24 °C",
+      "toxicity": { "pets": "medium", "note": "Toxic to cats, dogs and children if eaten." },
+      "pests": ["mealybugs", "spider mites"],
+      "tags": [],
+      "watchFor": ["Yellow or soft leaves mean too much water", "Wrinkled leaves mean too little water", "Long thin stems mean too little light"],
+      "inferred": ["winter"],
+      "sources": ["ncsu:kalanchoe-tomentosa"],
+      "evidence": {
+        "light": "prefers bright, indirect sunlight for at least 6 hours per day; Full sun; Partial Shade",
+        "water": "The soil should be allowed to dry out between waterings.",
+        "toxicity": "Poison Severity: Medium; Bufadienolides; problem for cats, problem for dogs"
+      }
+    },
+    {
+      "id": "kalanchoe-daigremontiana",
+      "latin": "Kalanchoe daigremontiana",
+      "common": ["mother of thousands", "devil's backbone", "alligator plant", "Mexican hat plant"],
+      "ru": ["каланхоэ дегремона", "бриофиллум", "каланхоэ живородящее"],
+      "light": { "best": "bright", "min": "medium", "max": "direct", "note": "Bright light. Some direct sun is fine, but avoid hot midday sun." },
+      "water": { "rule": "dry_between", "winter": "some", "note": "Water little. Let the soil dry between waterings; water less when it rests." },
+      "temperature": "18–24 °C",
+      "toxicity": { "pets": "medium", "note": "Toxic; if pets eat it, it can be a life-threatening emergency." },
+      "pests": ["mealybugs", "aphids", "spider mites"],
+      "tags": ["afternoon_sun_burns"],
+      "watchFor": ["Too much water causes root rot", "Strong afternoon sun can burn the leaves", "Powdery mildew and rust"],
+      "inferred": [],
+      "sources": ["ncsu:kalanchoe-daigremontiana"],
+      "evidence": {
+        "light": "prefers bright indirect sunlight or partial shade; can tolerate some direct sunlight, but it is best to avoid the hot midday sun",
+        "water": "Water this plant sparingly. Allow the soil to dry out between waterings; reduce during the plant's dormant stage",
+        "toxicity": "Poison Severity: Medium; bufadienolides; If pets ingest this plant, it can be a life threatening emergency and possibly fatal"
+      }
+    },
+    {
+      "id": "lithops",
+      "latin": "Lithops",
+      "common": ["living stones"],
+      "ru": ["литопс", "живые камни"],
+      "light": { "best": "direct", "min": "medium", "max": "direct", "note": "4 to 5 hours of morning sun, some shade in the afternoon." },
+      "water": { "rule": "fully_dry", "winter": "strong", "note": "No water in summer rest and in winter. Water about every 2 weeks from late summer while it grows and flowers." },
+      "coldLimitC": 4,
+      "temperature": "18–27 °C",
+      "toxicity": { "pets": "none", "note": "Non-toxic for cats and dogs." },
+      "pests": ["spider mites", "thrips", "scale", "mealybugs", "aphids", "root-knot nematodes"],
+      "tags": [],
+      "watchFor": ["Too much water makes leaves yellow, soft or split, and roots rot", "Do not water in winter or in summer rest"],
+      "inferred": [],
+      "sources": ["ncsu:lithops"],
+      "evidence": {
+        "light": "grow best in 4 to 5 hours of sunlight in the morning and partial shade in the afternoon",
+        "water": "Stop watering during the summer months while it is dormant; once every 2 weeks while they are actively growing; in winter and early spring, do not water them at all",
+        "toxicity": "non-toxic for cats, non-toxic for dogs"
+      }
+    },
+    {
+      "id": "mammillaria",
+      "latin": "Mammillaria",
+      "common": ["pincushion cactus"],
+      "ru": ["маммиллярия", "кактус"],
+      "light": { "best": "direct", "min": "medium", "max": "direct", "note": "Full sun or bright direct light; a little shade on very hot afternoons." },
+      "water": { "rule": "fully_dry", "winter": "strong", "note": "Let the soil dry completely between waterings. Stop watering in winter rest." },
+      "temperature": "21–27 °C; winter rest 7–13 °C",
+      "toxicity": { "pets": "none", "note": "Non-toxic to people and pets." },
+      "pests": ["mealybugs", "spider mites", "scale"],
+      "tags": [],
+      "watchFor": ["Too much water or poor air flow can cause rot"],
+      "inferred": [],
+      "sources": ["ncsu:mammillaria"],
+      "evidence": {
+        "light": "full sun or bright direct light",
+        "water": "Allow the soil to completely dry out between waterings; watering suspended during winter dormancy",
+        "toxicity": "Mammillarias are non-toxic to humans and pets"
+      }
+    },
+    {
+      "id": "opuntia-microdasys",
+      "latin": "Opuntia microdasys",
+      "common": ["bunny ears cactus", "polka dot cactus", "angel's wings", "golden bristle cactus"],
+      "ru": ["опунция", "опунция мелковолосистая", "кактус заячьи уши"],
+      "light": { "best": "direct", "min": "medium", "max": "direct", "note": "Full sun to part shade." },
+      "water": { "rule": "fully_dry", "winter": "strong", "note": "Let the soil dry completely. Very little water in winter." },
+      "humidity": "low",
+      "temperature": "winter 10–18 °C",
+      "toxicity": { "pets": "none", "note": "Non-toxic for cats and dogs." },
+      "pests": ["mealybugs", "scale"],
+      "tags": [],
+      "watchFor": ["Too much water or poor drainage causes root and stem rot", "Not frost tolerant"],
+      "inferred": [],
+      "sources": ["ncsu:opuntia-microdasys"],
+      "evidence": {
+        "light": "requires full sun to partial shade",
+        "water": "let the soil completely dry out between waterings; very little water in winter",
+        "toxicity": "non-toxic for cats, non-toxic for dogs"
+      }
+    },
+    {
+      "id": "epiphyllum-oxypetalum",
+      "latin": "Epiphyllum oxypetalum",
+      "common": ["queen of the night", "night-blooming cereus", "orchid cactus", "Dutchman's pipe cactus"],
+      "ru": ["эпифиллум", "королева ночи", "лесной кактус"],
+      "light": { "best": "bright", "min": "medium", "max": "bright", "note": "Bright light out of hot afternoon sun." },
+      "water": { "rule": "top_inch_dry", "winter": "some", "note": "Let the top of the soil dry, then water. Water less in fall and winter." },
+      "humidity": "high",
+      "coldLimitC": 10,
+      "temperature": "10–27 °C",
+      "toxicity": { "pets": "unknown", "note": "Not stated." },
+      "pests": ["mealybugs", "spider mites", "scale"],
+      "tags": ["afternoon_sun_burns"],
+      "watchFor": ["Too much water or poor drainage causes root rot", "Direct sun can burn it", "Powdery mildew with poor air flow"],
+      "inferred": [],
+      "sources": ["ncsu:epiphyllum-oxypetalum"],
+      "evidence": {
+        "light": "requires bright, indirect light and protection from the harsh afternoon sun",
+        "water": "Allow the top of the soil to dry out between watering; Reduce the water schedule during the fall and winter",
+        "toxicity": "not stated"
+      }
+    },
+    {
+      "id": "beaucarnea-recurvata",
+      "latin": "Beaucarnea recurvata",
+      "common": ["ponytail palm", "elephant's foot", "bottle palm"],
+      "ru": ["бокарнея", "нолина", "слоновья нога", "бутылочное дерево"],
+      "light": { "best": "direct", "min": "direct", "max": "direct", "note": "Give it a sunny window." },
+      "water": { "rule": "dry_between", "winter": "strong", "note": "In summer water deeply and let it dry out. Much less water in winter." },
+      "coldLimitC": 10,
+      "toxicity": { "pets": "none", "note": "Non-toxic for cats and dogs." },
+      "pests": ["mealybugs", "scale", "spider mites"],
+      "tags": [],
+      "watchFor": ["Stem rot", "Leaf spots and leaf streaks"],
+      "inferred": [],
+      "sources": ["ncsu:beaucarnea-recurvata"],
+      "evidence": {
+        "light": "Full sun (6 or more hours of direct sunlight a day); provide a sunny window",
+        "water": "water deeply and let dry out between waterings in summer; greatly reduce water in winter",
+        "toxicity": "non-toxic for cats, non-toxic for dogs"
+      }
+    },
+    {
+      "id": "cycas-revoluta",
+      "latin": "Cycas revoluta",
+      "common": ["sago palm", "Japanese sago palm", "king sago palm", "cycad"],
+      "ru": ["цикас", "саговник", "саговая пальма"],
+      "light": { "best": "bright", "min": "medium", "max": "bright", "note": "Filtered sun for 4 to 6 hours a day." },
+      "water": { "rule": "top_inch_dry", "winter": "some", "note": "Soil lightly moist but never soggy; it hates too much water." },
+      "toxicity": { "pets": "high", "note": "Very poisonous to pets and children; seeds are the worst." },
+      "pests": ["scale", "mealybugs", "spider mites"],
+      "tags": [],
+      "watchFor": ["Too much water or poor drainage causes root rot", "All parts are very poisonous, seeds most of all"],
+      "inferred": ["water", "winter"],
+      "sources": ["ncsu:cycas-revoluta"],
+      "evidence": {
+        "light": "Partial Shade; filtered sunlight for 4-6 hours per day is recommended",
+        "water": "The soil should be moist and well-drained; intolerant to overwatering or poor drainage",
+        "toxicity": "Poison Severity: High; All parts of this plant contain the toxin cycasin, but the seeds have the highest concentration"
+      }
+    },
+    {
+      "id": "euphorbia-milii",
+      "latin": "Euphorbia milii",
+      "common": ["crown of thorns", "Christ plant", "Christ thorn"],
+      "ru": ["молочай миля", "эуфорбия миля", "терновый венец"],
+      "light": { "best": "direct", "min": "bright", "max": "direct", "note": "A sunny spot or a room with a lot of light." },
+      "water": { "rule": "dry_between", "winter": "some", "note": "Likes dry to medium moist soil that drains well." },
+      "coldLimitC": 2,
+      "toxicity": { "pets": "low", "note": "Toxic if eaten; the milky sap irritates." },
+      "pests": ["scale", "mealybugs", "thrips", "mites"],
+      "tags": [],
+      "watchFor": ["Leaves may drop before its rest, usually in winter", "Stem and root rot", "Milky sap is toxic"],
+      "inferred": ["winter"],
+      "sources": ["ncsu:euphorbia-milii"],
+      "evidence": {
+        "light": "Full sun (6 or more hours of direct sunlight a day); prefers a sunny location; interiors with high light",
+        "water": "dry to medium moisture, well-drained soils",
+        "toxicity": "Poison Severity: Low; Diterpene esters in milky latex; problem for cats, problem for dogs"
+      }
+    },
+    {
+      "id": "euphorbia-trigona",
+      "latin": "Euphorbia trigona",
+      "common": ["African milk tree", "African milk bush", "cathedral cactus", "candelabra cactus", "friendship cactus"],
+      "ru": ["молочай треугольный", "эуфорбия тригона", "молочай"],
+      "light": { "best": "bright", "min": "medium", "max": "bright", "note": "Bright indirect light indoors." },
+      "water": { "rule": "top_inch_dry", "winter": "some", "note": "Water little, when the soil is dry 1 to 2 inches down." },
+      "coldLimitC": 7,
+      "temperature": "18–29 °C",
+      "toxicity": { "pets": "medium", "note": "Toxic to cats and dogs; the sap is harmful." },
+      "pests": ["mealybugs", "aphids", "spider mites"],
+      "tags": [],
+      "watchFor": ["Too much water causes root rot and fungus"],
+      "inferred": ["winter"],
+      "sources": ["ncsu:euphorbia-trigona"],
+      "evidence": {
+        "light": "bright indirect light when grown indoors",
+        "water": "water when the soil is dry at a depth of 1 to 2 inches; water sparingly",
+        "toxicity": "Poison Severity: Medium; Diterpenoid euphorbol esters; problem for cats, problem for dogs"
+      }
+    },
+    {
+      "id": "sedum-morganianum",
+      "latin": "Sedum morganianum",
+      "common": ["burro's tail", "donkey's tail", "lamb's tail", "horse's tail"],
+      "ru": ["седум моргана", "очиток моргана", "ослиный хвост"],
+      "light": { "best": "direct", "min": "medium", "max": "direct", "note": "A windowsill with at least some direct sun." },
+      "water": { "rule": "dry_between", "winter": "some", "note": "Let the soil dry between waterings. Water less in winter. Use room-temperature water." },
+      "coldLimitC": 4,
+      "toxicity": { "pets": "none", "note": "Non-toxic for cats and dogs." },
+      "pests": ["slugs", "snails"],
+      "tags": [],
+      "watchFor": ["Too much water leads to pest and disease problems"],
+      "inferred": [],
+      "sources": ["ncsu:sedum-morganianum"],
+      "evidence": {
+        "light": "high light interior environments such as a windowsill with at least partial sun",
+        "water": "Allow the soil to dry out between watering; reduce watering in winter",
+        "toxicity": "non-toxic for cats, non-toxic for dogs"
+      }
+    },
+    {
+      "id": "hippeastrum",
+      "latin": "Hippeastrum",
+      "common": ["amaryllis", "Dutch amaryllis", "knight's star lily"],
+      "ru": ["гиппеаструм", "амариллис"],
+      "light": { "best": "direct", "min": "medium", "max": "direct", "note": "Full sun or part shade; a light, warm spot to start growth." },
+      "water": { "rule": "top_inch_dry", "winter": "some", "note": "Keep some moisture while growing. Water less during its 8 to 10 week rest." },
+      "coldLimitC": 2,
+      "temperature": "growth 21–24 °C; rest 10–13 °C",
+      "toxicity": { "pets": "medium", "note": "Especially harmful to pets." },
+      "pests": ["mealybugs", "bulb mites"],
+      "tags": [],
+      "watchFor": ["Needs a cool 8 to 10 week rest with less water to flower again", "Harmful to pets"],
+      "inferred": ["water"],
+      "sources": ["ncsu:hippeastrum"],
+      "evidence": {
+        "light": "grow best in full sun or partial shade",
+        "water": "needs moisture during active growth but tolerates drought; reduced watering in dormancy",
+        "toxicity": "Poison Severity: Medium; Alkaloid lycorine; Especially harmful to pets"
+      }
+    },
+    {
+      "id": "clivia-miniata",
+      "latin": "Clivia miniata",
+      "common": ["clivia", "bush lily", "Natal lily", "flame lily"],
+      "ru": ["кливия"],
+      "light": { "best": "bright", "min": "medium", "max": "bright", "note": "Morning sun is best indoors." },
+      "water": { "rule": "dry_between", "winter": "some", "note": "Handles drought. Water early in the day; do not wet the leaves." },
+      "toxicity": { "pets": "low", "note": "Harmful to cats and dogs if eaten." },
+      "pests": ["mealybugs", "scale", "mites"],
+      "tags": [],
+      "watchFor": ["Too much water causes crown rot", "Water on leaves can cause rust", "Needs 1 to 2 months with nights below 10 °C to flower"],
+      "inferred": ["water", "winter"],
+      "sources": ["ncsu:clivia-miniata"],
+      "evidence": {
+        "light": "Dappled Sunlight; Partial Shade; morning sun is best",
+        "water": "drought tolerant; Water early in the day",
+        "toxicity": "Poison Severity: Low; Lycorine and other alkaloids; problem for cats, problem for dogs"
+      }
+    },
+    {
+      "id": "aphelandra-squarrosa",
+      "latin": "Aphelandra squarrosa",
+      "common": ["zebra plant", "saffron spike zebra"],
+      "ru": ["афеландра", "афеландра выпуклая"],
+      "light": { "best": "bright", "min": "medium", "max": "bright", "note": "Plenty of warm, bright, indirect light." },
+      "water": { "rule": "keep_moist", "winter": "some", "note": "Never let the soil dry out fully. Water often, a little at a time. Less in winter, but do not stop." },
+      "humidity": "high",
+      "coldLimitC": 18,
+      "toxicity": { "pets": "none", "note": "Non-toxic for cats and dogs." },
+      "pests": ["aphids", "scale", "whiteflies", "spider mites", "mealybugs"],
+      "tags": [],
+      "watchFor": ["Do not let the soil dry out", "Keep it above 18 °C", "Needs humid air: wet pebble tray or bathroom"],
+      "inferred": [],
+      "sources": ["ncsu:aphelandra-squarrosa"],
+      "evidence": {
+        "light": "plenty of warm, bright, indirect light",
+        "water": "Do not allow the soil to dry out completely; Watering should be reduced but not stopped",
+        "toxicity": "non-toxic for cats, non-toxic for dogs"
+      }
+    }
+  ],
+  "skipped": []
+}

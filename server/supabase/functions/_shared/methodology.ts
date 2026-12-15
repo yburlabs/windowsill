@@ -238,6 +238,7 @@ export function carePlan(p: PlantInput, events: CareEvent[], ctx: Context): Care
     };
   }
   if (!light.level) assumptions.push("Light unknown — assumed medium.");
+  if (sp.inferred?.includes("water")) assumptions.push("Our source gives no specific watering advice for this plant — the rule is the usual one for its type.");
   if (!p.pot_material) assumptions.push("Pot material unknown — assumed plastic.");
   if (!p.pot_size) assumptions.push("Pot size unknown — assumed medium (12–25 cm).");
 
@@ -269,6 +270,7 @@ export function carePlan(p: PlantInput, events: CareEvent[], ctx: Context): Care
   const verdict = lightVerdict(sp, light.level);
   if (p.has_drainage === false) warnings.push("Pot has no drainage hole — water collects at the bottom and rots roots. Repot or use it as a cover pot over a draining one.");
   if (sp.toxicity.pets === "high" || sp.toxicity.pets === "medium") warnings.push(`Toxicity: ${sp.toxicity.note}`);
+  if (sp.toxicity.pets === "unknown") warnings.push("Pet safety is not confirmed by our source — keep it out of reach of pets and kids.");
   warnings.push(...light.notes.filter((n) => n.startsWith("West") && sp.light.max !== "direct"));
   if (sp.tags.includes("draft_sensitive")) warnings.push("Keep away from heating vents, radiators and cold drafts.");
 

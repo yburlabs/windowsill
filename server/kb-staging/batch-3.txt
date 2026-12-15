@@ -1,0 +1,16 @@
+echeveria-elegans
+kalanchoe-blossfeldiana
+kalanchoe-tomentosa
+kalanchoe-daigremontiana
+lithops
+mammillaria
+opuntia-microdasys
+epiphyllum-oxypetalum
+beaucarnea-recurvata
+cycas-revoluta
+euphorbia-milii
+euphorbia-trigona
+sedum-morganianum
+hippeastrum
+clivia-miniata
+aphelandra-squarrosa

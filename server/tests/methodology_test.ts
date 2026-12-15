@@ -202,3 +202,30 @@ Deno.test("a wet soil check with no watering logged pushes the next check out", 
   const plan = carePlan(p, [{ kind: "checked", soil: "wet", occurred_at: "2026-12-14T09:00:00Z" }], winter);
   assert(plan.next_check_on! > "2026-12-14", String(plan.next_check_on));
 });
+
+Deno.test("extended knowledge base (NC State) loads with valid enums and no duplicate ids", () => {
+  assert(SPECIES.length >= 120, `expected 120+ species, got ${SPECIES.length}`);
+  const ids = new Set<string>();
+  const rules = ["keep_moist", "top_third_dry", "top_inch_dry", "dry_between", "fully_dry", "orchid_bark"];
+  for (const s of SPECIES) {
+    assert(!ids.has(s.id), `duplicate id ${s.id}`);
+    ids.add(s.id);
+    assert(rules.includes(s.water.rule), `${s.id} rule`);
+    assert(["none", "some", "strong"].includes(s.water.winter), `${s.id} winter`);
+    assert(["none", "low", "medium", "high", "unknown"].includes(s.toxicity.pets), `${s.id} tox`);
+    assert(s.ru.length > 0 && s.common.length > 0, `${s.id} names`);
+    // every species must produce a plan without throwing
+    carePlan({ id: "x", nickname: "x", species_id: s.id }, [], summer);
+  }
+});
+
+Deno.test("Russian everyday names find the extended species", () => {
+  for (const [q, id] of [["маранта", "maranta-leuconeura"], ["литопс", "lithops"], ["венерина мухоловка", "dionaea-muscipula"], ["кротон", "codiaeum-variegatum"], ["плющ", "hedera-helix"]]) {
+    assertEquals(findSpecies(q)[0]?.species.id, id, q);
+  }
+});
+
+Deno.test("unknown pet toxicity is flagged, never presented as safe", () => {
+  const plan = carePlan({ id: "x", nickname: "x", species_id: "adiantum-raddianum" }, [], summer);
+  assert(JSON.stringify(plan).toLowerCase().includes("pet safety is not confirmed"), "plan should flag unknown pet safety");
+});
