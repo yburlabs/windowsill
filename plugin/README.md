@@ -16,7 +16,7 @@ care methodology. Replies are short, in your language, with one tap-to-answer qu
 - **Skill `windowsill`** (`skills/windowsill/SKILL.md`): tells Claude how to run the conversation —
   check what is already saved, recognise plants, save them, give a compact plan, ask one question,
   log watering, diagnose problems, and always ask before removing a plant, deleting data or sending
-  feedback. Evals for the skill live in `skills/windowsill/evals/`.
+  feedback. Evals for the skill live in the repository's `evals/` folder.
 - **Connector reference** (`.mcp.json`): the remote Windowsill MCP server at
   `https://alsgrrjdyvaeizrqvxkk.supabase.co/functions/v1/mcp` (OAuth sign-in with Google or Apple).
 

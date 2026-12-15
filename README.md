@@ -14,7 +14,8 @@ extension-service sources, through a deterministic, tested methodology.
 ## Repo layout
 | Path | What |
 |---|---|
-| `plugin/` | Plugin: skill (`plugin/skills/windowsill/`, with evals) + `.mcp.json` reference to the remote MCP server |
+| `evals/` | 35 eval cases for the skill (live connector, see `evals/README.md`) |
+| `plugin/` | Plugin: skill (`plugin/skills/windowsill/`) + `.mcp.json` reference to the remote MCP server |
 | `.claude-plugin/marketplace.json` | Claude Code marketplace pointing at `plugin/` |
 | `docs/` | GitHub Pages: docs, privacy policy, OAuth sign-in/consent page |
 | `server/supabase/functions/_shared/kb.ts` | Species knowledge base with citations (120+ species) |

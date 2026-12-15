@@ -57,5 +57,6 @@ confirmation before remove / delete / sending feedback, honesty about missing re
 
 ## Running
 
-With Claude Code: `claude plugin eval . --scaffold` from `skills/windowsill/`, after preparing the
-state as above. Run the `state-isolated` cases one at a time, resetting before each.
+The plugin directory doesn't accept scripts inside a plugin, so the evals live here, outside
+`plugin/`. With Claude Code: copy this folder to `plugin/skills/windowsill/evals/` locally, then run
+`claude plugin eval . --scaffold` from `plugin/skills/windowsill/`, after preparing the state as above. Run the `state-isolated` cases one at a time, resetting before each.

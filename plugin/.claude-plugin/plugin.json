@@ -17,5 +17,6 @@
     "home",
     "care"
   ],
-  "privacyPolicyUrl": "https://yburlabs.github.io/windowsill/privacy.html"
+  "privacyPolicyUrl": "https://yburlabs.github.io/windowsill/privacy.html",
+  "icon": ".claude-plugin/icon.png"
 }
