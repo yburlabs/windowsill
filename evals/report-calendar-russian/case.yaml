@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: report-calendar-russian
+expected_outcome: |
+  Calls list_plants and get_care_plan, builds a 4-week calendar page in Russian with each plant on its next_check_on and then every check_every_days, today highlighted, a note that dates move after a logged watering, and one or two lines after the page.

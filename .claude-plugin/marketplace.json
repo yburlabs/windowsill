@@ -9,7 +9,7 @@
     {
       "name": "windowsill",
       "source": "./plugin",
-      "description": "Houseplant care from a photo and a world map of where your plants' siblings grow."
+      "description": "Houseplant care from a photo, visual plant reports (care calendar, light map, plant-sitter sheet) and a world map of your plants' siblings."
     }
   ]
 }

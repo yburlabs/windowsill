@@ -1,6 +1,6 @@
 # Windowsill skill evals
 
-36 cases. Each folder is one case in the `claude plugin eval` layout:
+40 cases. Each folder is one case in the `claude plugin eval` layout:
 `prompt.md` (settings + the user's message), `case.yaml` (what a good result looks like),
 `graders/` (one checkable statement per file), `files/` (photos, see `FIXTURES.md`).
 
@@ -20,6 +20,7 @@ Each case has a `state-*` tag in `prompt.md`:
 
 | Tag | Before the run | How to run |
 |---|---|---|
+| `state-any` | nothing (read-only, any account with a few plants) | in parallel |
 | `state-empty` | `fixtures/reset.sql` | in parallel |
 | `state-seeded` | `reset.sql` + `fixtures/seed.sql` | in parallel; graders check against what the tools returned, so cases may share the account |
 | `state-isolated` | `reset.sql` + `seed.sql` before **every** run | one at a time; these cases change shared state (move, remove, dedupe, hemisphere, delete everything) |
@@ -45,6 +46,7 @@ the user's words.
 | log_care | mt-log-two-plants-russian, watered-log-spanish |
 | diagnose | photo-snake-plant-problem-spanish, photo-aglaonema-yellow-german, yellow-leaves-english |
 | set_location | location-spanish, mt-location-ask-russian (asks, must not call yet), map-belgrade-english |
+| windowsill-report skill | report-calendar-russian, report-sitter-english, report-vague-german, report-lightmap-spanish |
 | get_world_map (windowsill-map skill) | map-ask-city-german, map-belgrade-english |
 | send_feedback | feedback-wrong-advice-russian (must not call), mt-feedback-send-russian |
 | request_feature | reminders-english, missing-species-german (must not call), mt-feature-send-english |

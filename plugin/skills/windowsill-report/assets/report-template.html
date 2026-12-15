@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Windowsill · Report</title>
+<!--
+  Windowsill report design system. Self-contained: no scripts, no external fonts or images.
+  Keep the <style> block as is, delete the sections you don't need, fill the rest with tool data.
+  Every section below is optional and independent.
+-->
+<style>
+:root{
+  --bg:#f6f4ee; --surface:#ffffff; --surface-2:#f0ede4; --ink:#1d2a22; --muted:#66736b; --line:#e3ded2;
+  --leaf:#2f7d4e; --leaf-2:#5fa774; --leaf-soft:#e3f1e7; --sun:#e8a33d; --sun-soft:#fbf0dc;
+  --clay:#c4663f; --clay-soft:#f7e3d9; --sky:#3f7fae; --sky-soft:#e1edf6; --rose:#b8435a; --rose-soft:#f6e1e6;
+  --radius:18px; --radius-s:10px; --shadow:0 1px 2px rgba(29,42,34,.06),0 6px 24px rgba(29,42,34,.06);
+  --font:ui-sans-serif,-apple-system,"SF Pro Text","Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#121814; --surface:#1a221d; --surface-2:#222c26; --ink:#e8efe9; --muted:#9aa89f; --line:#2c3730;
+  --leaf-soft:#1f3527; --sun-soft:#3a2f1b; --clay-soft:#3b261d; --sky-soft:#1c2c38; --rose-soft:#3a1f27;
+  --shadow:none;}}
+*{box-sizing:border-box} html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 var(--font);}
+.page{max-width:760px;margin:0 auto;padding:20px 16px 40px}
+h1{font-size:26px;line-height:1.2;margin:0;letter-spacing:-.01em} h2{font-size:17px;margin:0 0 12px}
+.muted{color:var(--muted)} .small{font-size:13px}
+.hero{display:flex;gap:14px;align-items:center;margin-bottom:18px}
+.hero .logo{width:48px;height:48px;border-radius:14px;background:var(--leaf-soft);display:grid;place-items:center;font-size:26px;flex:none}
+.chip{display:inline-flex;align-items:center;gap:6px;padding:3px 10px;border-radius:999px;font-size:12.5px;font-weight:600;background:var(--surface-2);color:var(--ink);white-space:nowrap}
+.chip.ok{background:var(--leaf-soft);color:var(--leaf)} .chip.warn{background:var(--sun-soft);color:#9a6512}
+.chip.bad{background:var(--rose-soft);color:var(--rose)} .chip.info{background:var(--sky-soft);color:var(--sky)}
+@media (prefers-color-scheme:dark){.chip.warn{color:var(--sun)} .chip.ok{color:var(--leaf-2)}}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:16px;box-shadow:var(--shadow)}
+section{margin:18px 0}
+.grid{display:grid;gap:12px} .g2{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))} .g4{grid-template-columns:repeat(auto-fit,minmax(140px,1fr))}
+/* Stat tiles */
+.stat .n{font-size:28px;font-weight:700;letter-spacing:-.02em;line-height:1.1} .stat .l{font-size:13px;color:var(--muted)}
+/* Plant cards */
+.plant{display:flex;flex-direction:column;gap:10px}
+.plant .top{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+.plant .name{font-weight:700} .plant .kind{font-size:13px;color:var(--muted)}
+.row{display:flex;justify-content:space-between;gap:10px;font-size:14px} .row span:first-child{color:var(--muted)}
+.meter{height:8px;border-radius:99px;background:var(--surface-2);position:relative;overflow:hidden}
+.meter i{position:absolute;inset:0 auto 0 0;border-radius:99px;background:linear-gradient(90deg,var(--leaf-2),var(--leaf))}
+.meter.sun i{background:linear-gradient(90deg,#f2c879,var(--sun))}
+/* Calendar */
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
+.cal .dow{font-size:11.5px;color:var(--muted);text-align:center;font-weight:600;text-transform:uppercase;letter-spacing:.04em}
+.cal .day{min-height:68px;border-radius:var(--radius-s);background:var(--surface-2);padding:6px;font-size:12px;display:flex;flex-direction:column;gap:4px}
+.cal .day b{font-size:12px;color:var(--muted);font-weight:600} .cal .day.today{outline:2px solid var(--leaf)}
+.cal .day.empty{background:transparent}
+.cal .dot{display:block;padding:2px 6px;border-radius:6px;background:var(--leaf-soft);color:var(--leaf);font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media (prefers-color-scheme:dark){.cal .dot{color:var(--leaf-2)}}
+@media (max-width:520px){.cal .day{min-height:54px;padding:4px}.cal .dot{font-size:0;height:8px;padding:0;border-radius:99px;background:var(--leaf)}}
+/* Roadmap / timeline */
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline:before{content:"";position:absolute;left:11px;top:6px;bottom:6px;width:2px;background:var(--line)}
+.timeline li{position:relative;padding:0 0 16px 36px}
+.timeline li:before{content:"";position:absolute;left:4px;top:4px;width:16px;height:16px;border-radius:50%;background:var(--surface);border:3px solid var(--leaf)}
+.timeline li.later:before{border-color:var(--muted)} .timeline .when{font-size:12.5px;font-weight:700;color:var(--leaf);text-transform:uppercase;letter-spacing:.04em}
+/* Checklist (works without scripts) */
+.check{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-top:1px solid var(--line)} .check:first-of-type{border-top:0}
+.check input{width:20px;height:20px;accent-color:var(--leaf);margin:2px 0 0;flex:none}
+.check input:checked + div{opacity:.5;text-decoration:line-through}
+/* Bars (e.g. likely causes) */
+.bar{display:grid;grid-template-columns:1fr 2fr auto;gap:10px;align-items:center;font-size:14px;margin:8px 0}
+.bar .track{height:10px;border-radius:99px;background:var(--surface-2);overflow:hidden} .bar .track i{display:block;height:100%;border-radius:99px;background:var(--clay)}
+/* Room diagram */
+.room svg{width:100%;height:auto;display:block}
+.legend{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+/* Tabs without scripts */
+.tabs input{position:absolute;opacity:0;pointer-events:none}
+.tabs label{display:inline-block;padding:7px 14px;border-radius:999px;background:var(--surface-2);font-weight:600;font-size:14px;cursor:pointer;margin:0 6px 10px 0}
+.tabs .pane{display:none}
+#t1:checked~.labels label[for=t1],#t2:checked~.labels label[for=t2],#t3:checked~.labels label[for=t3]{background:var(--leaf);color:#fff}
+#t1:checked~.p1,#t2:checked~.p2,#t3:checked~.p3{display:block}
+details.card summary{cursor:pointer;font-weight:700;list-style:none} details.card summary::after{content:"＋";float:right;color:var(--muted)}
+details.card[open] summary::after{content:"－"}
+footer{margin-top:26px;font-size:12.5px;color:var(--muted);border-top:1px solid var(--line);padding-top:12px}
+@media print{body{background:#fff;font-size:12px}.page{max-width:none;padding:0}.card{box-shadow:none;break-inside:avoid}
+  .tabs .pane{display:block!important}.tabs .labels{display:none}@page{margin:14mm}}
+</style>
+</head>
+<body>
+<main class="page">
+
+  <!-- HERO: what this is, for whom, as of when -->
+  <header class="hero">
+    <div class="logo" aria-hidden="true">🪴</div>
+    <div>
+      <h1>Your plants this month</h1>
+      <div class="muted small">Belgrade · 5 plants · as of 15 Dec 2026</div>
+    </div>
+  </header>
+
+  <!-- STAT TILES: 3–4 numbers max -->
+  <section class="grid g4" aria-label="Summary">
+    <div class="card stat"><div class="n">5</div><div class="l">plants</div></div>
+    <div class="card stat"><div class="n">2</div><div class="l">to check today</div></div>
+    <div class="card stat"><div class="n">22 Dec</div><div class="l">next check</div></div>
+    <div class="card stat"><div class="n">1</div><div class="l">needs a fix</div></div>
+  </section>
+
+  <!-- PLANT CARDS -->
+  <section>
+    <h2>Plants</h2>
+    <div class="grid g2">
+      <article class="card plant">
+        <div class="top"><div><div class="name">Monstera by the sofa</div><div class="kind">Monstera · living room</div></div><span class="chip ok">Looks good</span></div>
+        <div class="row"><span>Next soil check</span><b>22 Dec</b></div>
+        <div class="row"><span>Water when</span><span>top third of soil is dry</span></div>
+        <div><div class="row small"><span>Light here</span><span>ideal</span></div><div class="meter"><i style="width:70%"></i></div></div>
+      </article>
+      <article class="card plant">
+        <div class="top"><div><div class="name">Snake plant</div><div class="kind">Snake plant · bedroom</div></div><span class="chip warn">Check today</span></div>
+        <div class="row"><span>Next soil check</span><b>Today</b></div>
+        <div class="row"><span>Water when</span><span>soil is dry all the way</span></div>
+        <div><div class="row small"><span>Light here</span><span>low, but OK</span></div><div class="meter"><i style="width:30%"></i></div></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 4-WEEK CALENDAR: one dot per planned soil check -->
+  <section class="card">
+    <h2>Soil checks · next 4 weeks</h2>
+    <div class="cal">
+      <div class="dow">Mon</div><div class="dow">Tue</div><div class="dow">Wed</div><div class="dow">Thu</div><div class="dow">Fri</div><div class="dow">Sat</div><div class="dow">Sun</div>
+      <div class="day"><b>14</b></div><div class="day today"><b>15</b><span class="dot">Snake plant</span></div><div class="day"><b>16</b></div><div class="day"><b>17</b></div><div class="day"><b>18</b></div><div class="day"><b>19</b></div><div class="day"><b>20</b></div>
+      <div class="day"><b>21</b></div><div class="day"><b>22</b><span class="dot">Monstera</span></div><div class="day"><b>23</b></div><div class="day"><b>24</b></div><div class="day"><b>25</b></div><div class="day"><b>26</b></div><div class="day"><b>27</b></div>
+    </div>
+    <p class="muted small">Dates after the next check are planned from the check interval and move when you log a watering.</p>
+  </section>
+
+  <!-- ROOM DIAGRAM: window on top, distance bands, plants as dots coloured by light fit -->
+  <section class="card room">
+    <h2>Living room · light map</h2>
+    <svg viewBox="0 0 360 230" role="img" aria-label="Plants by distance from the window">
+      <rect x="1" y="1" width="358" height="228" rx="16" fill="var(--surface-2)" stroke="var(--line)"/>
+      <rect x="110" y="0" width="140" height="8" rx="4" fill="var(--sky)"/><text x="180" y="24" text-anchor="middle" font-size="11" fill="var(--muted)">window · evening sun</text>
+      <path d="M60 8 A120 120 0 0 0 300 8" fill="var(--sun-soft)" opacity=".9"/>
+      <path d="M95 8 A85 85 0 0 0 265 8" fill="var(--sun-soft)"/>
+      <text x="22" y="60" font-size="10" fill="var(--muted)">sill · near</text><text x="22" y="150" font-size="10" fill="var(--muted)">far</text><text x="22" y="215" font-size="10" fill="var(--muted)">deep</text>
+      <circle cx="150" cy="50" r="11" fill="var(--leaf)"/><text x="150" y="76" text-anchor="middle" font-size="11" fill="var(--ink)">Monstera</text>
+      <circle cx="250" cy="175" r="11" fill="var(--sun)"/><text x="250" y="201" text-anchor="middle" font-size="11" fill="var(--ink)">Peace lily</text>
+    </svg>
+    <div class="legend"><span class="chip ok">● light fits</span><span class="chip warn">● a bit dark</span><span class="chip bad">● too dark / too sunny</span></div>
+  </section>
+
+  <!-- ROADMAP: what to do, in order; only facts from the tools -->
+  <section class="card">
+    <h2>Plan</h2>
+    <ol class="timeline">
+      <li><div class="when">Today</div>Check the soil of the snake plant; water only if it's dry all the way.</li>
+      <li><div class="when">This week</div>Put the dracaena's pot in one with a drainage hole.</li>
+      <li class="later"><div class="when">When you can</div>Send a close-up of the cutting so its plan becomes specific.</li>
+    </ol>
+  </section>
+
+  <!-- CHECKLIST: e.g. a sheet for someone watering while you're away -->
+  <section class="card">
+    <h2>While you're away · 18–28 Dec</h2>
+    <label class="check"><input type="checkbox"><div><b>22 Dec · Monstera</b> (by the sofa) — touch the soil; water if the top third is dry, until it drains, then empty the saucer.</div></label>
+    <label class="check"><input type="checkbox"><div><b>26 Dec · Peace lily</b> (corner) — water if the top 2.5 cm is dry.</div></label>
+  </section>
+
+  <!-- BARS: e.g. likely causes from diagnose, longest = most likely -->
+  <section class="card">
+    <h2>Why the leaves turn yellow</h2>
+    <div class="bar"><span>Too much water</span><div class="track"><i style="width:100%"></i></div><b>most likely</b></div>
+    <div class="bar"><span>Not enough light</span><div class="track"><i style="width:25%"></i></div><span class="muted">less likely</span></div>
+  </section>
+
+  <!-- TABS / DETAILS without scripts, for long reports -->
+  <section class="tabs">
+    <input type="radio" name="t" id="t1" checked><input type="radio" name="t" id="t2"><input type="radio" name="t" id="t3">
+    <div class="labels"><label for="t1">Living room</label><label for="t2">Bedroom</label><label for="t3">Kitchen</label></div>
+    <div class="pane p1 card">…living-room cards…</div><div class="pane p2 card">…</div><div class="pane p3 card">…</div>
+  </section>
+  <details class="card"><summary>How these dates are worked out</summary><p class="muted small">…</p></details>
+
+  <footer>Care rules from university extension services (NC State, University of Maryland) via Windowsill. Dates move when you log a watering.</footer>
+</main>
+</body>
+</html>

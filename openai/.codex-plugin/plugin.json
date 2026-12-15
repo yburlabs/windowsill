@@ -1,7 +1,7 @@
 {
   "name": "windowsill",
-  "version": "0.3.0",
-  "description": "Houseplant care from a photo: saves your plants with their condition and next watering date, answers care questions, and maps where their siblings grow worldwide.",
+  "version": "0.4.0",
+  "description": "Houseplant care from a photo: saves your plants with their condition and next watering date, makes care calendars and plant-sitter sheets, and maps where their siblings grow.",
   "author": {
     "name": "Ybur AI Labs",
     "email": "hello@yburlabs.com",
@@ -22,7 +22,7 @@
   "interface": {
     "displayName": "Windowsill",
     "shortDescription": "Houseplant care from a photo",
-    "longDescription": "Windowsill keeps your houseplants alive. Send a photo of your plants: it identifies each one, tells you how it looks and anything wrong that's visible, and saves it with the date to check the soil next (not a rigid watering schedule). Pick names for your plants, ask care questions whenever you like, log watering in plain words, and ask why leaves turn yellow or brown. Tell it your city once and see an anonymous world map of where the same plants grow for other people. Care norms come from university extension services and other published sources, with links. Your data stays yours: ask to delete everything at any time.",
+    "longDescription": "Windowsill keeps your houseplants alive. Send a photo of your plants: it identifies each one, tells you how it looks and anything wrong that's visible, and saves it with the date to check the soil next (not a rigid watering schedule). Pick names for your plants, ask care questions whenever you like, log watering in plain words, and ask why leaves turn yellow or brown. Ask for a beautiful page about your plants: a four-week care calendar, a dashboard, a room light map, a care plan or a printable sheet for whoever waters them while you're away. Tell it your city once and see an anonymous world map of where the same plants grow for other people. Care norms come from university extension services and other published sources, with links. Your data stays yours: ask to delete everything at any time.",
     "developerName": "Ybur AI Labs",
     "category": "Productivity",
     "capabilities": [
@@ -35,7 +35,7 @@
     "termsOfServiceURL": "https://yburlabs.github.io/windowsill/terms.html",
     "defaultPrompt": [
       "Here's a photo of my plants, set them up in Windowsill",
-      "Which of my plants need a soil check today?",
+      "Make me a care calendar for my plants",
       "Show me where in the world my plants' siblings grow"
     ],
     "brandColor": "#3F7D4E",
@@ -60,10 +60,10 @@
               "expected_behavior": "Returns a short per-plant plan from get_care_plan: when to check the soil, light notes and warnings. No every-N-days watering schedule."
             },
             {
-              "description": "Log care in plain words",
-              "prompt": "I watered the monstera yesterday, the soil was completely dry.",
-              "tools_triggered": "list_plants, log_care",
-              "expected_behavior": "Finds the monstera and logs a watering event dated yesterday with soil dry, then confirms briefly."
+              "description": "Visual care calendar",
+              "prompt": "Make me a care calendar for my plants for the next four weeks.",
+              "tools_triggered": "list_plants, get_care_plan",
+              "expected_behavior": "Builds a calendar page (canvas or text version) with each plant's next soil check from get_care_plan and later checks every check_every_days, today highlighted, and a note that dates move when a watering is logged. No invented fertilising or repotting dates."
             },
             {
               "description": "Diagnose a symptom",

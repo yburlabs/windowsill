@@ -1,7 +1,7 @@
 {
   "name": "windowsill",
-  "version": "0.3.0",
-  "description": "Houseplant care from a photo, plus a world map of where your plants' siblings grow. Send a photo: Windowsill names your plants, says how each one is doing and when to water it next, and spots problems; ask anything about care.",
+  "version": "0.4.0",
+  "description": "Houseplant care from a photo, beautiful plant reports and a world map of your plants' siblings. Send a photo: Windowsill names your plants, says how each one is doing and when to water it next; ask for a care calendar, a room light map or a plant-sitter sheet.",
   "author": {
     "name": "Ybur AI Labs",
     "email": "hello@yburlabs.com",

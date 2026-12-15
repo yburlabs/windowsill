@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: report-lightmap-spanish
+expected_outcome: |
+  Builds a light map: per room a sketch with the window on top, distance bands, one dot per plant at its saved distance coloured by the light verdict, a colour-and-word legend; plants with unknown distance or light are labelled unknown, not placed by guess.

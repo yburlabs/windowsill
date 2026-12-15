@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: report-sitter-english
+expected_outcome: |
+  Builds a printable plant-sitter sheet for 18–28 Dec with one checkbox per soil check falling in that window, from the tool dates, each naming the plant and where it stands, with the watering rule in plain words.

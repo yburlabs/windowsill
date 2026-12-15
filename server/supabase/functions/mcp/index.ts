@@ -17,7 +17,7 @@ import {
   sunTimeToWindow,
 } from "../_shared/methodology.ts";
 
-const VERSION = "0.3.0";
+const VERSION = "0.4.0";
 const RATE_LIMIT_PER_MIN = 60;
 
 const RO = { readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false } as const;
@@ -181,7 +181,7 @@ export function buildServer(db: Db) {
 
   server.registerTool("list_plants", {
     title: "List my plants",
-    description: "All of the user's plants with species, spot and when each needs its next soil check.",
+    description: "All of the user's plants with species, spot (room, distance from the window, pot) and when each needs its next soil check.",
     inputSchema: z.object({}),
     annotations: RO,
   }, async () => {
@@ -191,7 +191,13 @@ export function buildServer(db: Db) {
     const ev = await loadEvents(db, (data ?? []).map((p) => p.id));
     return ok((data ?? []).map((p) => {
       const plan = carePlan(p as PlantInput, ev.get(p.id)!, ctx);
-      return { id: p.id, nickname: p.nickname, room: p.room, species: plan.species?.latin ?? p.species_guess ?? null, next_check_on: plan.next_check_on, light: plan.light.verdict, confidence: plan.confidence };
+      return {
+        id: p.id, nickname: p.nickname, room: p.room, species: plan.species?.latin ?? p.species_guess ?? null,
+        species_known: !!plan.species, distance: p.distance, window_dir: p.window_dir,
+        pot: { material: p.pot_material, size: p.pot_size, has_drainage: p.has_drainage },
+        next_check_on: plan.next_check_on, check_every_days: plan.check_every_days,
+        light: plan.light.verdict, confidence: plan.confidence,
+      };
     }));
   });
 
