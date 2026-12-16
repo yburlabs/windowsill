@@ -13,7 +13,7 @@ tools; you only draw them.
 
 1. If the user has no plants saved yet (`list_plants` is empty), say they need to send a plant photo
    first and stop.
-2. Call `get_world_map`. If `me.city` is empty, ask in one line which city their plants live in,
+2. Call `get_world_map`. If the result has no city for the user, ask in one line which city their plants live in,
    save it with `set_location` (city, country, the city's approximate coordinates), then call
    `get_world_map` again.
 3. **Draw the infographic** with the richest visual your app supports, in this order of preference:

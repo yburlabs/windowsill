@@ -41,9 +41,43 @@ offer one alternative in a line after.
 Use the richest visual your app supports: an artifact or canvas (a self-contained HTML page) first,
 an inline visual second, a short text version only if neither exists.
 
-Build the page from **`assets/report-template.html`** (read it first): copy its `<style>` block
-unchanged, keep only the sections you need, fill them with the user's data. That gives every
-report the same modern look — soft cards, plant colours, dark mode, mobile-first, clean print.
+Build every report with the same design system below, so all reports look alike: calm, modern,
+plant-coloured, mobile-first, with dark mode and a clean print version. Write the page as one
+self-contained document with its styles inline at the top.
+
+**Design system**
+- Colours (light): page background warm sand #f6f4ee; cards white with a 1 px border #e3ded2; text
+  deep green-black #1d2a22; secondary text #66736b; leaf green #2f7d4e (accent, "good"), soft leaf
+  #e3f1e7; sun amber #e8a33d with soft #fbf0dc ("check / a bit dark"); clay #c4663f with soft #f7e3d9
+  (causes, fixes); sky blue #3f7fae (windows); rose #b8435a with soft #f6e1e6 ("needs a fix").
+- Dark mode (when the device prefers it): background #121814, cards #1a221d, borders #2c3730, text
+  #e8efe9, secondary #9aa89f; keep the accents, darken the soft fills.
+- Type: the system sans-serif font; body 15 px, line height 1.5; page title 26 px bold; section
+  titles 17 px; small labels 12–13 px. No web fonts.
+- Layout: content column at most 760 px wide, 16 px side padding; cards with 18 px rounded corners,
+  16 px padding and a very soft shadow; 12 px gaps; grids that collapse to one column on a phone.
+- Parts to use:
+  - **Hero**: a rounded square with a plant emoji, the title, and one muted line (city or room,
+    plant count, "as of" date).
+  - **Stat tiles**: big number (28 px bold) over a small muted label; 3–4 in a row, two per row on
+    a phone.
+  - **Chips**: small rounded pills with a word — green "looks good", amber "check today", rose
+    "needs a fix", blue for info.
+  - **Plant card**: name in bold, kind and room muted, a status chip on the right, then label/value
+    rows (next check, water when) and an 8 px rounded light meter filled in green.
+  - **Calendar**: a 7-column grid, weekday initials on top, each day a small rounded tile with its
+    number; plant names as small green pills inside; today outlined in leaf green. On a phone the
+    pills shrink to short green bars and a day-by-day list below gives the names.
+  - **Timeline**: a vertical line with round markers; "Today / This week / This month / When you
+    can" as small uppercase green labels.
+  - **Checklist**: native checkboxes in leaf green; a ticked item fades and is struck through.
+  - **Bars**: a label, a rounded track and a clay-coloured fill whose length shows how likely.
+  - **Room sketch**: an SVG with the window as a blue bar on top, soft amber arcs for the light, faint
+    dashed lines between distance bands and one coloured dot plus name per plant.
+  - **Tabs** for rooms made from radio buttons and labels, and collapsible details sections — both
+    work without scripts.
+  - **Footer**: small muted text with the sources and "Dates move when you log a watering".
+- Print: white background, no shadows, cards don't split across pages, all tabs expanded.
 
 Design rules:
 - **One screen tells the story.** Hero (title, city or room, plant count, "as of" date) → 3–4 stat
@@ -58,8 +92,8 @@ Design rules:
   everyday words, plus "water until it drains, then empty the saucer" once. At most three tiles
   about the visits (visit days, checks, first visit); no plant-status dashboard or light meters.
 - **Long reports**: one tab per room (CSS tabs from the template), or collapsible sections.
-- Interactive bits only with HTML/CSS (checkboxes, tabs, details). No scripts, no external
-  fonts, images or links except the sources.
+- Interactive parts only with HTML and CSS (checkboxes, tabs, details). No scripts and nothing
+  loaded from elsewhere; name the sources in the footer.
 - Footer: sources named by the tools, and "Dates move when you log a watering".
 
 ## 4. After the page
