@@ -17,7 +17,7 @@ import {
   sunTimeToWindow,
 } from "../_shared/methodology.ts";
 
-const VERSION = "0.4.0";
+const VERSION = "0.4.2";
 const RATE_LIMIT_PER_MIN = 60;
 
 const RO = { readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false } as const;

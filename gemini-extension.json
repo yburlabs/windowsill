@@ -1,6 +1,6 @@
 {
   "name": "windowsill",
-  "version": "0.4.1",
+  "version": "0.4.2",
   "description": "Houseplant care from a photo: names your plants, checks the light, tells you when to check the soil and what's wrong, from university extension-service sources.",
   "mcpServers": {
     "windowsill": {

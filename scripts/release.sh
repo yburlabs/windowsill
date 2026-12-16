@@ -24,7 +24,7 @@ python3 ../bootstrap/scripts/check_marketplace_rules.py . 2>/dev/null || python3
   && deno check --config supabase/functions/mcp/deno.json supabase/functions/mcp/index.ts)
 (cd plugin && claude plugin validate .)
 
-mkdir -p dist && sh openai/build.sh "dist/windowsill-openai-$V.zip"
+mkdir -p dist && sh openai/build.sh "$PWD/dist/windowsill-openai-$V.zip"
 
 git add -A && git commit -m "release $V" && git tag "v$V" && git push origin main "v$V"
 echo
