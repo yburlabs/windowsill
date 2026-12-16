@@ -4,7 +4,7 @@
 |---|---|
 | Claude connectors directory | live (community connector) |
 | Claude plugins directory | live (skill + connector) |
-| ChatGPT plugin directory | in review |
+| ChatGPT plugin directory | 0.4.0 in review (submitted 2026-12-16; 0.2.0 withdrawn) |
 | Official MCP Registry (`io.github.yburlabs/windowsill`) | active |
 | Glama | listed automatically from the registry |
 | Gemini CLI extensions | `gemini-extension.json` in the repo root |
