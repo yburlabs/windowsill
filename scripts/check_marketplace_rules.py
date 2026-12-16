@@ -214,6 +214,12 @@ def check_consistency(repo: pathlib.Path) -> None:
         warn("no test checks tool annotations (title, readOnlyHint, destructiveHint)")
 
 
+def check_registry(repo: pathlib.Path) -> None:
+    sj = load_json(repo / "server.json")
+    if sj and len(sj.get("description", "")) > 100:
+        err("server.json: description must be at most 100 characters (MCP Registry rejects longer)")
+
+
 def check_placeholders(repo: pathlib.Path) -> None:
     skip = {".git", "node_modules", "vendor"}
     for f in repo.rglob("*"):
@@ -235,6 +241,7 @@ def main() -> int:
     check_openai(repo)
     check_pages(repo)
     check_consistency(repo)
+    check_registry(repo)
     check_placeholders(repo)
     for w in warnings:
         print(f"WARN  {w}")
