@@ -3,3 +3,4 @@
 server/supabase/.branches
 server/supabase/.temp
 node_modules
+dist/

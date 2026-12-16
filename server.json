@@ -2,11 +2,17 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.yburlabs/windowsill",
   "title": "Windowsill",
-  "description": "Houseplant care from a photo: sourced care plans, light check, care journal and diagnosis.",
+  "description": "Houseplant care from a photo: plants saved with condition and next watering, visual care reports, world map.",
   "version": "0.2.0",
   "websiteUrl": "https://yburlabs.github.io/windowsill/",
-  "repository": { "url": "https://github.com/yburlabs/windowsill", "source": "github" },
+  "repository": {
+    "url": "https://github.com/yburlabs/windowsill",
+    "source": "github"
+  },
   "remotes": [
-    { "type": "streamable-http", "url": "https://alsgrrjdyvaeizrqvxkk.supabase.co/functions/v1/mcp" }
+    {
+      "type": "streamable-http",
+      "url": "https://alsgrrjdyvaeizrqvxkk.supabase.co/functions/v1/mcp"
+    }
   ]
 }
