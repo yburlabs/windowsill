@@ -45,6 +45,16 @@ const plantFields = {
 
 type Db = SupabaseClient;
 
+// Usage log: never lets a logging problem break the tool call itself.
+async function logToolCall(db: Db, tool: string, ok: boolean, ms: number) {
+  try {
+    const { error } = await db.rpc("log_tool_call", { p_tool: tool, p_ok: ok, p_ms: ms });
+    if (error) console.error("log_tool_call failed", error.message);
+  } catch (e) {
+    console.error("log_tool_call failed", e instanceof Error ? e.message : e);
+  }
+}
+
 async function sendFeedback(db: Db, row: Record<string, unknown>) {
   for (const k of Object.keys(row)) if (row[k] === undefined) delete row[k];
   const { data, error } = await db.from("feedback").insert(row).select("id").single();
@@ -85,11 +95,24 @@ function normalize(args: Record<string, unknown>, ctx: Context) {
 
 export function buildServer(db: Db) {
   const server = new McpServer({ name: "windowsill", version: VERSION });
-  // Mirror each tool's title into annotations.title too (the directory reads it from there).
+  // Mirror each tool's title into annotations.title too (the directory reads it from there),
+  // and record each call as tool name + outcome + duration (no arguments, no results) so we can
+  // see which tools people use and where they get stuck. Kept 30 days, see log_tool_call.
   const register = server.registerTool.bind(server);
   // deno-lint-ignore no-explicit-any
   (server as any).registerTool = (name: string, cfg: any, cb: any) =>
-    register(name, { ...cfg, annotations: { ...cfg.annotations, title: cfg.title } }, cb);
+    register(name, { ...cfg, annotations: { ...cfg.annotations, title: cfg.title } }, async (...args: unknown[]) => {
+      const started = Date.now();
+      let isOk = false;
+      try {
+        const res = await cb(...args);
+        isOk = !res?.isError;
+        return res;
+      } finally {
+        // After "delete my data" nothing new is written about the user.
+        if (name !== "delete_my_data") await logToolCall(db, name, isOk, Date.now() - started);
+      }
+    });
 
   server.registerTool("find_species", {
     title: "Find plant species",
